@@ -186,10 +186,10 @@ PROGRAMMI = [
         'funzioni': {
             'it': [
                 'L\'elenco dei file come in Esplora risorse: copia, taglia e incolla anche con Esplora risorse, rinomina, cestino, versioni precedenti e Annulla.',
-                'Caricamenti e scaricamenti con una finestra dedicata che dice percentuale, velocità e tempo che manca; lo stato a voce anche mentre sei in un altro programma.',
+                'Caricamenti e scaricamenti, anche direttamente dal menu di Esplora risorse, con una finestra dedicata che dice percentuale, velocità e tempo che manca; lo stato a voce anche mentre sei in un altro programma.',
                 'Audio e video si ascoltano subito senza scaricarli; gli altri file si aprono con il loro programma e, se li salvi, tornano su pCloud da soli.',
                 'Schede, Indietro e Avanti, Preferiti e Recenti, raggiungibili con un tasto.',
-                'Link pubblici, link per farti mandare file, cartelle condivise e inviti, pCloud Transfer.',
+                'Link pubblici, link diretti della cartella pubblica, link per farti mandare file, cartelle condivise e inviti, pCloud Transfer.',
                 'Zip, raccolte musicali, ricerca in tutto il tuo pCloud e scaricamento da internet direttamente in pCloud.',
                 'L\'elenco si aggiorna da solo quando qualcosa cambia da un altro dispositivo.',
                 'Il tuo account: accesso anche con la verifica in due passaggi (SMS, app pCloud, app di autenticazione, codici di riserva), dispositivi collegati, password, email, inviti agli amici.',
@@ -198,10 +198,10 @@ PROGRAMMI = [
             ],
             'en': [
                 'The file list like in File Explorer: copy, cut and paste also with File Explorer, rename, trash, previous versions and Undo.',
-                'Uploads and downloads with their own window that tells you percentage, speed and time left; spoken status even while you are in another program.',
+                'Uploads and downloads, also straight from the File Explorer menu, with their own window that tells you percentage, speed and time left; spoken status even while you are in another program.',
                 'Audio and video play right away without downloading; other files open with their program and, if you save them, go back to pCloud by themselves.',
                 'Tabs, Back and Forward, Favorites and Recent items, one key away.',
-                'Public links, links to receive files, shared folders and invitations, pCloud Transfer.',
+                'Public links, direct links from the public folder, links to receive files, shared folders and invitations, pCloud Transfer.',
                 'Zip, music collections, search across your whole pCloud and downloading from the internet straight into pCloud.',
                 'The list updates by itself when something changes from another device.',
                 'Your account: sign-in also with two-factor authentication (SMS, pCloud app, authenticator app, backup codes), connected devices, password, email, inviting friends.',

@@ -29,6 +29,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><a href="#internet">Da internet direttamente in pCloud</a></li>
 <li><a href="#cercare">Cercare, il cestino, le versioni e la cronologia</a></li>
 <li><a href="#link">I link</a></li>
+<li><a href="#pubblica">La cartella pubblica e i link diretti</a></li>
 <li><a href="#altri">I link di altre persone</a></li>
 <li><a href="#condivisioni">Le cartelle condivise</a></li>
 <li><a href="#transfer">pCloud Transfer</a></li>
@@ -113,7 +114,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><kbd>Backspace</kbd> o <kbd>Alt+Freccia su</kbd>: la cartella superiore.</li>
 <li><kbd>Alt+Inizio</kbd>: la cartella principale del tuo pCloud.</li>
 <li><kbd>Alt+Freccia sinistra</kbd> (Vai, Indietro): torna alla cartella in cui eri prima, sulla riga che avevi scelto; <kbd>Alt+Freccia destra</kbd> (Vai, Avanti) ti riporta avanti. Funzionano come in Esplora risorse: se dopo Indietro apri un'altra cartella, la strada in avanti si perde.</li>
-<li><kbd>F5</kbd>: rilegge la cartella. Di solito non serve: l'elenco si aggiorna da solo quando qualcosa cambia (capitolo 16).</li>
+<li><kbd>F5</kbd>: rilegge la cartella. Di solito non serve: l'elenco si aggiorna da solo quando qualcosa cambia (capitolo 17).</li>
 </ul>
 
 <h3>Scegliere più righe</h3>
@@ -254,6 +255,16 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 </ul>
 <p>Un file è su pCloud solo quando è arrivato tutto: un caricamento interrotto o annullato non lascia pezzi.</p>
 
+<h3>Caricare direttamente da Esplora risorse</h3>
+<p>Nelle Impostazioni, Generale, puoi aggiungere PCloud Access a Esplora risorse in due modi (anche tutti e due):</p>
+<ul>
+<li><strong>"Invia a"</strong>: selezioni file e cartelle in Esplora risorse, apri il menu contestuale e scegli Invia a, PCloud Access;</li>
+<li><strong>una voce del menu contestuale</strong>, "Carica su pCloud con PCloud Access".</li>
+</ul>
+<p>In Windows 11 queste voci stanno nel menu contestuale completo: si apre con <kbd>Maiusc+F10</kbd> (o con "Mostra altre opzioni").</p>
+<p>Si apre la finestra "Carica su pCloud": in cima cosa stai caricando, poi la cartella di pCloud dove andrà e l'elenco delle sue sottocartelle. <kbd>Invio</kbd> entra in una sottocartella, <kbd>Backspace</kbd> torna su; "Nuova cartella" ne crea una e ci entra; "Carica qui" mette in coda il caricamento, che si segue nella finestra Trasferimenti come gli altri. La finestra parte dall'ultima cartella che hai scelto.</p>
+<p>Se PCloud Access è chiuso si apre da solo (serve aver già fatto l'accesso). Togliendo la spunta nelle Impostazioni, la voce sparisce da Esplora risorse; se sposti la cartella del programma, le voci si aggiornano da sole al primo avvio.</p>
+
 <h3>Scaricare</h3>
 <p><kbd>Ctrl+D</kbd> (File, Scarica): il programma chiede sempre la cartella del computer dove mettere le righe scelte (file e cartelle intere). Un file prende il suo nome vero solo quando è arrivato intero.</p>
 
@@ -291,6 +302,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 
 <h2 id="internet">8. Da internet direttamente in pCloud</h2>
 <p>File, Scarica da internet in pCloud (<kbd>Ctrl+Maiusc+D</kbd>): incolla uno o più indirizzi di file su internet, uno per riga (se negli appunti ci sono già, il campo è pronto). pCloud li scarica da sé nella cartella aperta, senza passare dal tuo computer e senza consumare la tua connessione. L'avanzamento si segue nella finestra Trasferimenti. Anche annullando, pCloud finisce quello che ha cominciato.</p>
+<p>Se un indirizzo non arriva, di solito è perché il sito non lascia scaricare ai server di pCloud: pagine che chiedono di entrare con un account, servizi come YouTube o Google Drive, oppure indirizzi di una pagina web invece che di un file. pCloud ha anche un limite mensile per gli scaricamenti da internet: quando lo raggiungi, il programma te lo dice.</p>
 
 <h2 id="cercare">9. Cercare, il cestino, le versioni e la cronologia</h2>
 
@@ -335,7 +347,27 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <p>Condividi, Richiedi file, su una cartella (o nella cartella aperta): crea un link di caricamento. Chi lo riceve può mandarti file in quella cartella, anche senza account pCloud, ma non vede cosa c'è dentro. Scrivi il messaggio per chi carica (è l'unica cosa che vedrà), e se vuoi una scadenza e un limite di file o di spazio. "Crea e copia" mette il link negli appunti.</p>
 <p>Condividi, I miei link di caricamento: i tuoi link di caricamento, con quanti file e quanti dati sono arrivati, "limite raggiunto" per quelli pieni, e l'indirizzo email del link (anche scrivendo a quell'indirizzo si possono mandare file). Il messaggio non si può cambiare dopo: pCloud non lo permette, per un messaggio diverso crea un link nuovo.</p>
 
-<h2 id="altri">11. I link di altre persone</h2>
+<h2 id="pubblica">11. La cartella pubblica e i link diretti</h2>
+<p>Con i piani Premium e Business di pCloud puoi attivare la <strong>cartella pubblica</strong>: ogni file e cartella che ci metti dentro ha un <strong>link diretto</strong>. Chi apre un link diretto non vede la pagina di pCloud con il pulsante Scarica: il file parte subito, oppure si apre direttamente nel browser (per esempio i PDF, le immagini, l'audio). Serve per i link di download da mettere su un sito, per immagini e audio da usare in una pagina web, e anche per pubblicare un piccolo sito: se in una cartella c'è un file index.html, il link della cartella mostra quella pagina.</p>
+<h3>Condividi, Cartella pubblica</h3>
+<p>La finestra dice se la cartella pubblica è attiva e qual è. Pulsanti:</p>
+<ul>
+<li><strong>Attiva</strong>: crea la cartella pubblica (una volta sola);</li>
+<li><strong>Apri</strong> (o Invio): ti porta dentro la cartella;</li>
+<li><strong>Copia il link</strong>: il link diretto della cartella;</li>
+<li><strong>Disattiva</strong>: dopo due domande (con il cursore su No), spegne TUTTI i link diretti insieme. I file restano, in una cartella normale.</li>
+</ul>
+<h3>Copia link diretto</h3>
+<p><kbd>Ctrl+Maiusc+L</kbd> (Condividi, Copia link diretto; c'è anche nel menu contestuale dentro la cartella pubblica) sulle righe scelte: il link diretto va negli appunti, uno per riga se ne hai scelte più di una. Funziona solo per quello che sta dentro la cartella pubblica. Il link diretto compare anche nelle Proprietà (<kbd>Alt+Invio</kbd>).</p>
+<h3>Attenzione</h3>
+<ul>
+<li>Tutto quello che metti nella cartella pubblica è pubblico: chi ha il link lo apre, e questi link non possono avere una password né una scadenza.</li>
+<li>Chi ha il link di un file può accorciarlo e vedere l'elenco della cartella che lo contiene. Per evitarlo, pCloud consiglia di mettere in ogni sottocartella un file index.html vuoto.</li>
+<li>Un link diretto smette di funzionare quando sposti il file fuori dalla cartella pubblica, lo rinomini o lo elimini.</li>
+<li>La cartella pubblica non è nella documentazione ufficiale di pCloud: il programma la usa come il sito di pCloud, e pCloud potrebbe cambiarla.</li>
+</ul>
+
+<h2 id="altri">12. I link di altre persone</h2>
 
 <h3>Aprire un link pCloud</h3>
 <p>File, Apri link pCloud (<kbd>Ctrl+O</kbd>): incolla un link pCloud che ti hanno mandato (se è già negli appunti, il campo è pronto) e premi Invio. L'elenco mostra cosa contiene, sottocartelle comprese; la prima riga è tutto il link. Se il link ha una password, il programma la chiede. Pulsanti:</p>
@@ -355,7 +387,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>Manda i file scelti nel mio pCloud</strong> (il pulsante dice quanti sono): se prima di aprire la finestra hai scelto dei file nell'elenco, li manda direttamente da pCloud, senza passare dal computer. Se non ne hai scelti, il pulsante si chiama "Manda file dal mio pCloud" e spiega come fare.</li>
 </ul>
 
-<h2 id="condivisioni">12. Le cartelle condivise</h2>
+<h2 id="condivisioni">13. Le cartelle condivise</h2>
 
 <h3>Condividere una cartella</h3>
 <p>Condividi, Condividi cartella, su una tua cartella: scrivi l'email della persona, scegli i permessi (solo vedere; aggiungere; aggiungere e modificare; tutto), il nome della condivisione e un messaggio. La persona riceve un invito; quando lo accetta, la cartella compare anche nel suo pCloud.</p>
@@ -372,10 +404,10 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <h3>Un invito arrivato per email</h3>
 <p>Condividi, Apri un invito arrivato per email: incolla il link dell'email d'invito e premi "Leggi l'invito": vedi la cartella, chi la condivide, i permessi, il messaggio e la scadenza; poi Accetta o Rifiuta.</p>
 
-<h2 id="transfer">13. pCloud Transfer</h2>
+<h2 id="transfer">14. pCloud Transfer</h2>
 <p>Condividi, Invia con pCloud Transfer: manda file del computer per email a fino a 20 persone, senza usare lo spazio del tuo account: ricevono un link per scaricarli. pCloud permette questo invio solo dal suo sito: la voce mostra un breve messaggio e poi apre la pagina di pCloud Transfer nel browser, dove scegli i file, scrivi gli indirizzi e invii. In alternativa puoi caricare i file su pCloud e mandare il link con Copia link (Ctrl+L), vedi il capitolo sui link.</p>
 
-<h2 id="raccolte">14. Le raccolte</h2>
+<h2 id="raccolte">15. Le raccolte</h2>
 <p>Le raccolte sono le playlist di pCloud: elenchi di file audio da ascoltare in ordine, senza spostarli dalle loro cartelle.</p>
 <ul>
 <li><strong>File, Aggiungi a una raccolta</strong>: i file audio scelti in una raccolta che c'è già o in una nuova.</li>
@@ -383,7 +415,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>Dentro una raccolta</strong>: Ascolta tutto; Invio su un brano ascolta da lì in poi; <kbd>Alt+Freccia su</kbd> e <kbd>Alt+Freccia giù</kbd> spostano il brano; <kbd>Canc</kbd> lo toglie dalla raccolta. Le raccolte create da pCloud si possono solo ascoltare.</li>
 </ul>
 
-<h2 id="account">15. Il tuo account</h2>
+<h2 id="account">16. Il tuo account</h2>
 <p>Nel menu Strumenti:</p>
 <ul>
 <li><strong>Dispositivi collegati</strong>: i computer, i telefoni e i programmi entrati nel tuo account; <kbd>Canc</kbd> o "Scollega" ne fa uscire uno.</li>
@@ -391,12 +423,12 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>Cambia email</strong>: in tre passi, spiegati nella finestra. pCloud manda un link all'indirizzo di adesso, poi uno al nuovo indirizzo; incolli i link nei loro campi e confermi con la password. Il programma ricorda da solo la nuova email.</li>
 <li><strong>Verifica email</strong>: dice se la tua email è verificata; se non lo è, fai mandare l'email di verifica e incolli il link. Alcune cose (creare link, condividere cartelle) pCloud le permette solo con l'email verificata: in quel caso il programma lo dice e propone di mandare l'email.</li>
 <li><strong>Lingua delle email di pCloud</strong>.</li>
-<li><strong>Newsletter di pCloud</strong>: iscriversi, cancellarsi, confermare con il link dell'email.</li>
+<li><strong>Newsletter di pCloud</strong>: iscriversi e cancellarsi. L'iscrizione si conferma aprendo nel browser il link dell'email (se lo incolli nel campo e premi Conferma il link, il programma lo apre per te).</li>
 <li><strong>Invita amici</strong>: il tuo link d'invito (pCloud regala spazio a chi invita) e chi si è registrato con il tuo link.</li>
 <li><strong>Elimina il mio account</strong>: elimina per sempre l'account e tutti i suoi file. Per sicurezza servono una prima conferma, il link che pCloud manda alla tua email, la password, la parola ELIMINA scritta a mano e un'ultima conferma. <kbd>Invio</kbd> da solo non elimina mai niente. Non si può annullare.</li>
 </ul>
 
-<h2 id="tempo">16. In tempo reale</h2>
+<h2 id="tempo">17. In tempo reale</h2>
 <p>PCloud Access resta in ascolto di pCloud: quando un file o una cartella cambia da un'altra parte (dal telefono, dal sito, da un altro computer, da chi ti manda file con un link di caricamento), l'elenco si aggiorna da solo, senza farti perdere la riga su cui sei. Il programma ti avvisa anche:</p>
 <ul>
 <li>quando arriva un invito a una cartella condivisa, o quando chi te l'aveva mandato lo ritira;</li>
@@ -404,7 +436,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li>quando il collegamento con pCloud si perde e quando ritorna.</li>
 </ul>
 
-<h2 id="impostazioni">17. Le impostazioni e l'area di notifica</h2>
+<h2 id="impostazioni">18. Le impostazioni e l'area di notifica</h2>
 <p>Strumenti, Impostazioni (<kbd>Ctrl+Virgola</kbd>). A sinistra l'elenco delle categorie (si sceglie con le frecce), a destra le scelte della categoria (si raggiungono con <kbd>Tab</kbd>). Le scelte valgono e si salvano subito.</p>
 
 <h3>Generale</h3>
@@ -415,6 +447,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>Chiudendo la finestra, riducila invece di uscire</strong>: la <kbd>X</kbd> e <kbd>Alt+F4</kbd> riducono; si esce da File, Esci.</li>
 <li><strong>Riduci nell'area di notifica invece che nella barra delle applicazioni</strong>.</li>
 <li><strong>Icona sul desktop</strong>.</li>
+<li><strong>Aggiungi PCloud Access a "Invia a" di Esplora risorse</strong> e <strong>Aggiungi "Carica su pCloud" al menu contestuale di Esplora risorse</strong>: vedi "Caricare direttamente da Esplora risorse" nel capitolo 6.</li>
 <li><strong>Controlla se ci sono aggiornamenti all'avvio</strong>.</li>
 <li><strong>Salva una copia di sicurezza delle impostazioni</strong> e <strong>Ripristina da una copia di sicurezza</strong>: tutte le scelte in un file, da conservare o da portare su un altro computer.</li>
 </ul>
@@ -450,7 +483,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <h3>L'area di notifica</h3>
 <p>File, Nascondi nell'area di notifica (<kbd>Ctrl+H</kbd>): la finestra sparisce e resta l'icona vicino all'orologio; i trasferimenti continuano e il suggerimento dell'icona dice come vanno. Per tornare: <kbd>Ctrl+Maiusc+Alt+P</kbd> da qualunque programma, oppure Invio o doppio clic sull'icona. Il tasto <kbd>Applicazioni</kbd> sull'icona apre il suo menu.</p>
 
-<h2 id="aiuto">18. Il menu Aiuto e gli aggiornamenti</h2>
+<h2 id="aiuto">19. Il menu Aiuto e gli aggiornamenti</h2>
 <ul>
 <li><strong>Guida</strong> (<kbd>F1</kbd>): questa guida.</li>
 <li><strong>Benvenuto</strong>: la finestra con le basi, che si apre all'avvio finché la sua casella "Mostra questa finestra all'avvio" è spuntata.</li>
@@ -468,7 +501,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <p>Il programma non si aggiorna mai mentre è occupato: con una finestra aperta, con trasferimenti in corso o con file aperti le cui modifiche devono ancora tornare su pCloud. In quel caso aspetta e lo propone appena ha finito.</p>
 <p>Per sicurezza ogni aggiornamento porta la firma digitale dell'autore, e il pacchetto scaricato viene controllato prima di installarlo: se qualcosa non torna, non si installa niente. Se l'installazione non riesce, i file di prima tornano al loro posto e il programma lo dice.</p>
 
-<h2 id="scorciatoie">19. Tutte le scorciatoie</h2>
+<h2 id="scorciatoie">20. Tutte le scorciatoie</h2>
 <p>Queste sono le scorciatoie di partenza: si possono cambiare nelle Impostazioni, Tastiera, dove si possono anche dare ai comandi che non ne hanno.</p>
 
 <h3>Nella finestra principale</h3>
@@ -497,6 +530,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <tr><td><kbd>Ctrl+Maiusc+D</kbd></td><td>Scarica da internet in pCloud</td></tr>
 <tr><td><kbd>Ctrl+O</kbd></td><td>Apri link pCloud</td></tr>
 <tr><td><kbd>Ctrl+L</kbd></td><td>Copia link</td></tr>
+<tr><td><kbd>Ctrl+Maiusc+L</kbd></td><td>Copia link diretto (cartella pubblica)</td></tr>
 <tr><td><kbd>Ctrl+F</kbd></td><td>Cerca</td></tr>
 <tr><td><kbd>Ctrl+Maiusc+T</kbd></td><td>Mostra trasferimenti</td></tr>
 <tr><td><kbd>Ctrl+T</kbd></td><td>Nuova scheda</td></tr>
@@ -533,7 +567,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <tr><td>Ogni finestra</td><td><kbd>Esc</kbd></td><td>Chiude o annulla</td></tr>
 </table>
 
-<h2 id="problemi">20. Problemi e domande</h2>
+<h2 id="problemi">21. Problemi e domande</h2>
 
 <h3>Il programma dice che il collegamento con pCloud si è perso</h3>
 <p>Di solito è internet che non va. Il programma riprova da solo e avvisa quando il collegamento ritorna; i trasferimenti interrotti si possono rifare.</p>
