@@ -247,7 +247,11 @@ def pagina_programma(p, lingua):
     if p['stato'] == 'disponibile':
         collegamenti = []
         if p.get('guida'):
-            collegamenti.append(f'<li><a href="{radice}guide/{p["id"]}.html">{e(t["leggi_guida"].format(p["nome"]))}</a></li>')
+            # Nella pagina inglese, la guida inglese se c'e' (en\guide\), se no quella italiana.
+            inglese = lingua == 'en' and p.get('guida_en')
+            dove = 'guide/' if inglese else f'{radice}guide/'
+            testo = t['leggi_guida_inglese' if inglese else 'leggi_guida'].format(p['nome'])
+            collegamenti.append(f'<li><a href="{dove}{p["id"]}.html">{e(testo)}</a></li>')
         if p.get('novita'):
             collegamenti.append(f'<li><a href="novita/{p["id"]}.html">{e(t["leggi_novita"])}</a></li>')
         collegamenti.append(f'<li><a href="{GITHUB}/{p["repository"]}/releases">{e(t["tutte_versioni"])}</a></li>')
@@ -459,16 +463,25 @@ def pagina_novita(p, lingua):
 
 # ---------------------------------------------------------------- le guide
 
-def guida(p):
-    """La guida del programma, cosi' com'e', con in cima il ritorno al sito."""
-    testo = open(p['guida'], encoding='utf-8').read()
+def guida(p, lingua='it'):
+    """La guida del programma, cosi' com'e', con in cima il ritorno al sito. In italiano sta in guide\\;
+    quella inglese (se il programma ne ha una: 'guida_en') in en\\guide\\."""
+    inglese = lingua == 'en'
+    testo = open(p['guida_en' if inglese else 'guida'], encoding='utf-8').read()
     # Il logo ASIO della guida sta accanto alla guida nel programma; qui tra le immagini del sito.
     if p.get('asio'):
-        testo = testo.replace(f'src="{LOGO_ASIO}"', f'src="../immagini/{LOGO_ASIO}"')
-    barra = (f'<div style="padding:10px 16px;border-bottom:2px solid #F0DDB0;background:#FFEFD1;color:#2B241B;'
-             f'font-family:Segoe UI,Arial,sans-serif"><a style="color:#0E6B63" href="../{p["pagina"]}">'
-             f'Torna a {e(p["nome"])} su andreadessolis.com</a> · '
-             f'<a style="color:#0E6B63" href="../en/{p["pagina"]}" lang="en" hreflang="en">Back to {e(p["nome"])} (English)</a></div>')
+        testo = testo.replace(f'src="{LOGO_ASIO}"', f'src="{"../../" if inglese else "../"}immagini/{LOGO_ASIO}"')
+    stile = ('<div style="padding:10px 16px;border-bottom:2px solid #F0DDB0;background:#FFEFD1;color:#2B241B;'
+             'font-family:Segoe UI,Arial,sans-serif">')
+    if inglese:
+        barra = (f'{stile}<a style="color:#0E6B63" href="../{p["pagina"]}">Back to {e(p["nome"])} on andreadessolis.com</a> · '
+                 f'<a style="color:#0E6B63" href="../../guide/{p["id"]}.html" lang="it" hreflang="it">Guida in italiano</a></div>')
+    else:
+        barra = (f'{stile}<a style="color:#0E6B63" href="../{p["pagina"]}">'
+                 f'Torna a {e(p["nome"])} su andreadessolis.com</a> · '
+                 f'<a style="color:#0E6B63" href="../en/{p["pagina"]}" lang="en" hreflang="en">Back to {e(p["nome"])} (English)</a>'
+                 + (f' · <a style="color:#0E6B63" href="../en/guide/{p["id"]}.html" lang="en" hreflang="en">Guide in English</a>'
+                    if p.get('guida_en') else '') + '</div>')
     return re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + '\n' + barra, testo, count=1)
 
 
@@ -539,6 +552,8 @@ def genera(uscita):
     for p in PROGRAMMI:
         if p['stato'] == 'disponibile' and p.get('guida'):
             scrivi(uscita, f'guide/{p["id"]}.html', guida(p))
+        if p['stato'] == 'disponibile' and p.get('guida_en'):
+            scrivi(uscita, f'en/guide/{p["id"]}.html', guida(p, 'en'))
     scrivi(uscita, 'addon-nvda.json', aggiornamenti_addon())
     shutil.copyfile(os.path.join(QUI, 'style.css'), os.path.join(uscita, 'style.css'))
     os.makedirs(os.path.join(uscita, 'immagini'), exist_ok=True)

@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Studio Player Guide</title>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; font-size: 1.1em; line-height: 1.55; max-width: 52em; margin: 1em auto; padding: 0 1em; }
+kbd { font-family: inherit; font-weight: bold; }
+h2 { margin-top: 2em; }
+</style>
+</head>
+<body>
+<div style="padding:10px 16px;border-bottom:2px solid #F0DDB0;background:#FFEFD1;color:#2B241B;font-family:Segoe UI,Arial,sans-serif"><a style="color:#0E6B63" href="../studio-player.html">Back to Studio Player on andreadessolis.com</a> · <a style="color:#0E6B63" href="../../guide/studio-player.html" lang="it" hreflang="it">Guida in italiano</a></div>
+
+<h1>Studio Player Guide</h1>
+<p>This guide explains how to use Studio Player, chapter by chapter. With your screen reader you move from one heading to the next with the <kbd>H</kbd> key (NVDA and JAWS), or from one chapter to the next with the <kbd>2</kbd> key.</p>
+<p>The shortcuts written here are the default ones: if you have changed them in Settings, Keyboard, yours apply. The list of the ones in use right now is in the Help menu, "Keyboard shortcuts guide" (<kbd>F1</kbd>).</p>
+
+<h2>Contents</h2>
+<ol>
+<li><a href="#cominciare">What Studio Player is and how to get started</a></li>
+<li><a href="#finestra">The main window and the menus</a></li>
+<li><a href="#scaletta">Opening tracks and the playlist</a></li>
+<li><a href="#ascoltare">Listening: moving around, volume, speed and pitch</a></li>
+<li><a href="#loop">Markers and loops</a></li>
+<li><a href="#metronomo">The metronome and the drums</a></li>
+<li><a href="#accordi">Chords, keys and scales</a></li>
+<li><a href="#stem">Stems: separating the parts of a track</a></li>
+<li><a href="#midi">MIDI files</a></li>
+<li><a href="#audio">Audio: equal volume, equalizer and effects</a></li>
+<li><a href="#video">Video</a></li>
+<li><a href="#impostazioni">The program settings</a></li>
+<li><a href="#problemi">Problems and frequently asked questions</a></li>
+</ol>
+
+<h2 id="cominciare">1. What Studio Player is and how to get started</h2>
+
+<h3>What it is</h3>
+<p>Studio Player is a player for listening to music and above all for studying it, designed to be used entirely with your screen reader (NVDA and JAWS). Besides playing tracks like a normal player, it helps you learn them:</p>
+<ul>
+<li>it slows down or speeds up a track without changing its pitch, or changes the pitch without changing its speed;</li>
+<li>it repeats a section of the track (the loop), even speeding up a little on each pass;</li>
+<li>it places markers at the important points;</li>
+<li>it has a complete metronome, to use on its own or following the beats of the track;</li>
+<li>it recognizes the chords, the key and the scales to improvise over;</li>
+<li>it separates a track into its parts (vocals, guitar, bass, drums...), so you can listen to them on their own or remove one and play along;</li>
+<li>it plays MIDI files with the sound banks you prefer;</li>
+<li>it also opens videos, with a choice of audio track and subtitles read by your screen reader.</li>
+</ul>
+<p>The sound is never touched unless you ask for it: at normal speed and pitch, with no effects and at full volume, the track comes out exactly as it is in the file.</p>
+
+<h3>A portable program</h3>
+<p>Studio Player is not installed and writes nothing outside its own folder. Everything it remembers is in the <strong>Dati</strong> (data) folder, next to the program:</p>
+<ul>
+<li><strong>impostazioni.json</strong>: your settings;</li>
+<li><strong>scaletta.json</strong>: the list of tracks from last time;</li>
+<li><strong>scalette.json</strong>: the recent playlists and the track you had reached in each one;</li>
+<li><strong>brani.json</strong>: what the program remembers about each track (markers, loops, speed, mixer...);</li>
+<li><strong>Stem</strong>: the separated parts of the tracks;</li>
+<li><strong>Accordi</strong>, <strong>Note</strong> and <strong>Tempi</strong>: the results of the analyses (chords, notes and tempos), so they are not redone every time;</li>
+<li><strong>SoundFont</strong>: the sound banks for MIDI files.</li>
+</ul>
+<p>If you copy the whole Studio Player folder to another computer or to a USB stick, you take everything with you: settings, loops, markers and stems.</p>
+
+<h3>The first time</h3>
+<ol>
+<li>Start <strong>Studio Player.exe</strong>. Your screen reader says "Studio Player opened" and you are on the track list, which is empty. A moment later the welcome window opens, with the basics of the program: you read it with the arrows. If you no longer want to see it at startup, uncheck "Show this window at startup"; you can always find it again in Help, Welcome.</li>
+<li>Press <kbd>Ctrl+O</kbd>, choose one or more audio or video files and press Enter: the first one starts right away.</li>
+<li>While it plays, the focus goes to the Pause button (if you would rather it stayed on the list: Settings, Playlist): with the Right and Left arrows you move by 5 seconds, with Up and Down you change the volume.</li>
+<li>Press <kbd>Ctrl+P</kbd> to pause and resume, <kbd>Ctrl+S</kbd> to stop.</li>
+</ol>
+<p>If you want audio files to open with Studio Player from a folder or from the desktop, see the chapter on settings, "Windows integration" category.</p>
+
+<h3>Updates</h3>
+<p>Studio Player updates itself. At startup it checks whether there is a new version and, if there is, it shows you what's new and asks whether to update: with "Update now" it downloads the new version, closes and reopens already updated. You can also check whenever you want, from Help, "Check for updates...", and read what's new in the version you have from Help, "What's new..." (even without internet).</p>
+<p>Updates are protected: the file is signed by the author and the downloaded package is checked before it is installed; if something is not right, nothing is installed. If a file cannot be replaced during the installation, the program puts everything back as it was. The Dati folder is never touched: settings, loops, markers, stems and sound banks stay. While it is separating stems, installing the stem engine, exporting a MIDI file or has a window open, the program does not offer the update: it waits until it is free.</p>
+<p>The check at startup is turned off in Settings, General, "Check for updates at startup".</p>
+
+<h3>The license</h3>
+<p>Studio Player is free, for personal use and for work, and is downloaded only from the official website. The full license is in the Documenti (documents) folder (Licenza.txt, in English License.txt, in Spanish Licencia.txt), with the privacy section: the program sends nothing to the author and connects to the internet only for updates, to download the stem engine, its models and the sound banks, and when you use Contact me. The components by other authors and their licenses are in the file Licenze.html, in the same folder.</p>
+
+<h3>Formats</h3>
+<p>Audio: MP3, FLAC, WAV, AIFF, M4A and AAC, OGG, Opus, WMA, ALAC, APE, WavPack, MKA, AC3, DTS and MPC. MIDI: MID, MIDI, KAR (karaoke) and RMI. Video: MP4, M4V, MKV, WebM, AVI, MOV, WMV, FLV, MPG and MPEG, TS and 3GP.</p>
+
+<h2 id="finestra">2. The main window and the menus</h2>
+
+<h3>The controls, in Tab order</h3>
+<ol>
+<li><strong>Tracks</strong>: the playlist. Enter plays the chosen track, Space pauses or resumes.</li>
+<li><strong>The player button</strong>: it says Play, Pause or Resume, depending on the state of the track.</li>
+<li><strong>Position</strong>: the bar showing where you are, for example "1:23 of 4:05".</li>
+<li><strong>Volume</strong>: the volume bar, as a percentage. All four arrows change it.</li>
+<li><strong>Speed</strong>: from 25% to 150%, in steps of 5.</li>
+<li><strong>Pitch</strong>: from 12 semitones down to 12 up.</li>
+<li><strong>Loop A-B</strong>: a check box that says the loop points and is turned on or off with Space.</li>
+<li><strong>Markers</strong>: the list of the track's markers.</li>
+</ol>
+<p>Speed and pitch change when you stop for a moment on a choice: you can scroll through the values with the arrows without hearing every step.</p>
+
+<h3>The player keys</h3>
+<p>The same keys work on the player button and on the position bar:</p>
+<ul>
+<li><kbd>Right arrow</kbd> and <kbd>Left arrow</kbd>: forward or back 5 seconds; with <kbd>Shift</kbd>, one minute;</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: raise or lower the volume;</li>
+<li><kbd>Home</kbd>: goes back to the start of the track;</li>
+<li><kbd>Page down</kbd> and <kbd>Page up</kbd>: the next track and the previous track;</li>
+<li><kbd>M</kbd>: adds a marker where you are.</li>
+</ul>
+<p>The position bar does not update while you are on it, so your screen reader does not keep talking: when you reach it, it says the position at that moment.</p>
+<p><kbd>Ctrl+L</kbd>, from anywhere, takes you back to the track list.</p>
+
+<h3>The menus</h3>
+<ul>
+<li><strong>File</strong>: opening and adding files and folders, the Playlist submenu, Go to the track list, Settings (<kbd>Ctrl+Comma</kbd>) and Exit (<kbd>Ctrl+Q</kbd>).</li>
+<li><strong>Playback</strong>: play, pause, stop, next and previous track, Repeat, Shuffle, moving around, the volume, the Speed and pitch submenu, the elapsed time and the audio quality. It shows only the items you can use at that moment: without an open track, for example, Pause and moving around are not there.</li>
+<li><strong>Study</strong>: the Loops, Markers, Metronome, Chords, Notes, Stems and MIDI submenus.</li>
+<li><strong>Audio</strong>: the Audio window and the before and after comparison.</li>
+<li><strong>Video</strong>: full screen, subtitles read aloud and audio track.</li>
+<li><strong>Help</strong>: this guide (<kbd>Ctrl+F1</kbd>), the keyboard shortcuts guide (<kbd>F1</kbd>), the welcome window, Check for updates, What's new, Translate the program, Contact me, the L'angolo di HDX group on Telegram, Donate via PayPal and About Studio Player.</li>
+</ul>
+<p>Every menu item shows its shortcut, if it has one.</p>
+
+<h3>The other windows</h3>
+<p>The Metronome, Mixer, Loops, Chords, Notes and Audio windows do not block the player: while they are open the track keeps playing and the program's shortcuts work there too. Esc closes them. With <kbd>Alt+Tab</kbd> you go back to the control you were on.</p>
+<p><kbd>F1</kbd> inside one of these windows opens the keyboard shortcuts guide right on the keys of that window.</p>
+
+<h3>Global shortcuts</h3>
+<p>Some commands work even while you are using another program, with <kbd>Ctrl+Alt+Shift</kbd> and a key:</p>
+<ul>
+<li><kbd>Ctrl+Alt+Shift+R</kbd>: play, pause or resume;</li>
+<li><kbd>Ctrl+Alt+Shift+F</kbd>: stop;</li>
+<li><kbd>Ctrl+Alt+Shift+Page down</kbd> and <kbd>Ctrl+Alt+Shift+Page up</kbd>: the next track and the previous track;</li>
+<li><kbd>Ctrl+Alt+Shift+I</kbd>: the title and where you are;</li>
+<li><kbd>Ctrl+Alt+Shift+M</kbd>: brings Studio Player to the front, even if it is minimized or in the notification area.</li>
+</ul>
+<p>They are on by default. In Settings, Keyboard, "Global shortcuts" branch, Space turns them off and on again, and you can change them like the others. If a combination is already used by another open program, Studio Player tells you.</p>
+
+<h3>The keyboard shortcuts guide</h3>
+<p>Help, "Keyboard shortcuts guide" (<kbd>F1</kbd>) opens the list of all the shortcuts in use, divided by menu, plus the keys of the windows. At the top there is a field to search for a command or a key: with <kbd>Tab</kbd> you go to the results. In the list, Right arrow opens a group and Left arrow closes it. If you opened it from the main window, Enter on a command runs it.</p>
+
+<h2 id="scaletta">3. Opening tracks and the playlist</h2>
+
+<h3>Opening and adding</h3>
+<ul>
+<li><kbd>Ctrl+O</kbd>, Open files: the chosen files replace the list and the first one starts.</li>
+<li><kbd>Alt+Shift+O</kbd>, Add files: the files are added at the end of the list.</li>
+<li><kbd>Ctrl+Shift+C</kbd>, Open folder: all the tracks in the folder, including subfolders, replace the list.</li>
+<li><kbd>Alt+Shift+C</kbd>, Add folder: the tracks in the folder are added at the end.</li>
+</ul>
+<p>The same file never goes into the list twice. The list remembers itself: the next time you open the program you find it as it was (you can change this in Settings, Playlist).</p>
+
+<h3>Saved playlists</h3>
+<p>A playlist is an M3U or M3U8 file with the list of tracks: almost all players use it. In the File menu, Playlist submenu:</p>
+<ul>
+<li><kbd>Ctrl+Shift+O</kbd>, Open playlist: if there are already tracks in the list, it asks whether the playlist should replace them (Yes) or be added at the end (No).</li>
+<li><strong>Recent playlists</strong>: the last playlists opened or saved.</li>
+<li><kbd>Ctrl+Shift+S</kbd>, Save: saves the list to the playlist file it comes from; if it is new, it asks for the name.</li>
+<li><strong>Save as</strong>: saves the list to a new file.</li>
+<li><strong>Export as text</strong>: creates a text file with the name of the playlist, the numbered tracks with title, artist and duration, and the total at the end. Handy for printing or for sending to the other musicians.</li>
+<li><strong>Copy the tracks to a folder</strong>: copies all the tracks to a folder you choose, for example a USB stick, in the order of the list and with the number in front of the name ("01 - Track.mp3"). The copy is the Windows one, with the progress and its questions if a file is already there. In the same folder it also puts the playlist with the new names, so you can open it from there on another computer too. Tracks it cannot find are skipped, and it tells you.</li>
+</ul>
+<p>With the list empty, only Open playlist and Recent playlists remain in the Playlist submenu: the other items appear when there are tracks.</p>
+<p>By default, playlists are opened and saved in the <strong>Scalette</strong> (playlists) folder, inside the program's Dati folder; the program creates it the first time. You can choose another one in Settings, Playlist category.</p>
+<p>When you open or save a playlist, its name goes into the window title, for example "Andrea - Studio Player"; when you clear the list it goes back to "Studio Player". In Settings, Playlist category, you choose whether the name goes before or after, or not at all.</p>
+<p>If you change the open playlist (you add, remove, move or reorder tracks) and then open another playlist in place of the list, open files in place of the list, clear the list or exit the program, Studio Player asks whether to save the changes: Yes saves them, No goes on without saving them, Cancel does nothing. If you put the tracks back as they were, it does not ask.</p>
+<p>Studio Player also opens playlists made with other players, including the "file:///" addresses that some programs write. Internet addresses (radio and streams) are skipped.</p>
+<p>A reopened playlist picks up from the track you had reached, even if you have reordered it in the meantime.</p>
+
+<h3>Putting things in order</h3>
+<ul>
+<li><strong>Sort</strong>: by file name, by title, by artist, by duration, or in reverse.</li>
+<li><strong>Shuffle once</strong>: changes the order of the list at random, just once (unlike Shuffle, which leaves the list as it is).</li>
+<li><strong>Remove missing tracks</strong>: removes files that have been moved or deleted.</li>
+<li><strong>Clear the list</strong>: asks for confirmation first.</li>
+</ul>
+<p>In the track list:</p>
+<ul>
+<li><kbd>Del</kbd> removes the chosen track, after asking you for confirmation (if it is the one playing, it stops);</li>
+<li><kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd> move the track and say its new position;</li>
+<li><kbd>Shift</kbd> with the arrows selects several tracks together, <kbd>Ctrl+A</kbd> selects them all: Del and moving apply to all the selected ones.</li>
+</ul>
+
+<h3>Finding and getting information</h3>
+<ul>
+<li><kbd>Ctrl+F</kbd>, Find: type a word from the title, the artist or the file name. The search starts from the track you are on.</li>
+<li><kbd>F3</kbd> and <kbd>Shift+F3</kbd>: the next result and the previous one.</li>
+<li><kbd>Ctrl+I</kbd>, Playlist info: how many tracks there are and how long they last in total.</li>
+<li><strong>Open the track's folder</strong>: opens the folder of the chosen track in File Explorer.</li>
+</ul>
+<p>The title, artist and duration of the tracks are read in the background: in a long list they may arrive after a few seconds.</p>
+
+<h3>Play after</h3>
+<p><kbd>Ctrl+Enter</kbd> in the list queues the chosen track: it will play right after the current one, without changing the order of the list. You can queue more than one.</p>
+
+<h3>The list's context menu</h3>
+<p>In the track list, the <kbd>Applications</kbd> key or <kbd>Shift+F10</kbd> opens the context menu. It applies to the track you are on or, if you have selected several with <kbd>Shift</kbd> and the arrows or with <kbd>Ctrl+A</kbd>, to all the selected ones:</p>
+<ul>
+<li><strong>Add to playlist</strong>: the list of your saved playlists (the ones in the playlists folder and the recent ones). Choose one and the tracks go to the end, without opening it; the ones already there are not added twice, and the program tells you how it went. The playlist open at that moment is not there, because its tracks are already in the list. At the bottom, <strong>New playlist</strong> creates a playlist with only the selected tracks, leaving the list as it is. The playlist file is not rewritten: only the new lines are added, and everything that was there stays as it was.</li>
+<li><strong>Play</strong>, <strong>Play after</strong> and <strong>Open the track's folder</strong>.</li>
+<li><strong>Separate the stems</strong>: queues the separation of the selected tracks (see the chapter on stems).</li>
+<li><strong>Find the lyrics and time them</strong>: for the selected tracks that already have the vocals separated, it searches for the lyrics (on the computer and, if you allow it in karaoke with Search for lyrics on the internet, on LRCLIB) and times them with the precise aligner, in the background, one track at a time and never together with a separation. Since the lyrics are then re-timed on the vocals, on the internet even those of a recording a little longer or shorter than yours (up to 30 seconds) are fine, and the search is redone even if a few days earlier it had found nothing. At the start you hear how many tracks are queued; at the end the summary: how many timed, how many already ready, how many with no lyrics found, how many without separated vocals. <kbd>Ctrl+Shift+E</kbd> also says how many lyrics are left. From then on the lyrics are read in time even outside karaoke. If the precise aligner is not turned on, the program first asks you to turn it on, because it downloads one model per language.</li>
+<li><strong>Remove from the list</strong>: like <kbd>Del</kbd>, with the question.</li>
+<li><strong>Properties</strong>: opens the window with all the track's data.</li>
+</ul>
+
+<h3>The Properties of a track</h3>
+<p>The Properties window has a read-only field: you scroll through it with the arrows, one line for each piece of data in the form "Label: value", divided into groups. Only the data the track has are there:</p>
+<ul>
+<li><strong>File</strong>: name, folder, format, size and modification date, or that the file is no longer there;</li>
+<li><strong>Track</strong>: title, artist, album, year, genre, composer, track number and comment, if they are written in the file; for audio tracks also the <strong>Lyrics</strong>: whether there are any, whether they are timed, how many lines they have and where they come from (the LRC file next to it, inside the file, found on the internet, chosen by you), or whether the file has the words but without timing;</li>
+<li><strong>Audio</strong>: duration, encoding, sample rate, bits, channels, bit rate and whether there is video;</li>
+<li><strong>MIDI</strong>, for MIDI files: duration, tempo, time signature (and whether they change during the track), the channels with their instruments, whether there are karaoke lyrics and the file's markers;</li>
+<li><strong>Study</strong>: what the program remembers about the track, that is speed and pitch, saved loops, markers, stem versions and recordings.</li>
+</ul>
+<p>Below are the buttons <strong>Copy all</strong>, which copies all the data to the clipboard, <strong>Open the track's folder</strong> and <strong>Close</strong> (also <kbd>Esc</kbd>). With several tracks selected the window gives a summary: how many there are, the total duration, the space they take up and the formats.</p>
+
+<h3>Repeat and shuffle</h3>
+<ul>
+<li><kbd>Ctrl+R</kbd>, Repeat: each press moves from off, to this track, to the whole playlist.</li>
+<li><kbd>Ctrl+Shift+R</kbd>, Shuffle: on or off. Tracks play at random, each one once, with no repeats until all of them have played. Previous track really goes back to the one before.</li>
+<li><kbd>Ctrl+Page down</kbd> and <kbd>Ctrl+Page up</kbd>: the next track and the previous track, from anywhere.</li>
+</ul>
+<p>What happens when a track ends (it stops, goes back to the list, moves on to the next...) is chosen in Settings, Playlist: it is explained in the chapter on settings.</p>
+
+<h2 id="ascoltare">4. Listening: moving around, volume, speed and pitch</h2>
+
+<h3>Playing and stopping</h3>
+<ul>
+<li><kbd>Enter</kbd> in the list: plays the chosen track.</li>
+<li><kbd>Ctrl+P</kbd>: pause and resume, from every window of the program. If no track is open, it plays the one chosen in the list.</li>
+<li><kbd>Space</kbd> in the list: pause and resume.</li>
+<li><kbd>Ctrl+S</kbd>: stops the track. It also stops the pause between tracks, if you have set one.</li>
+</ul>
+<p>The keyboard's media keys and the Windows media controls work too.</p>
+
+<h3>Moving around in the track</h3>
+<ul>
+<li><kbd>Alt+Right arrow</kbd> and <kbd>Alt+Left arrow</kbd>: forward and back 5 seconds;</li>
+<li><kbd>Alt+Shift+Right arrow</kbd> and <kbd>Alt+Shift+Left arrow</kbd>: forward and back one minute;</li>
+<li><kbd>Alt+Home</kbd>: to the start of the track;</li>
+<li><kbd>Ctrl+T</kbd>: says the title and where you are, for example "1:23 of 4:05", and, if it knows it, the tempo of the track in BPM at that point.</li>
+</ul>
+
+<h3>Volume</h3>
+<p><kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd> change the volume from anywhere in the program. The volume stays the same for all tracks.</p>
+
+<h3>Speed and pitch</h3>
+<ul>
+<li><kbd>Alt+Page up</kbd> and <kbd>Alt+Page down</kbd>: faster and slower;</li>
+<li><kbd>Ctrl+Shift+V</kbd>: normal speed;</li>
+<li><kbd>Alt+Shift+Page up</kbd> and <kbd>Alt+Shift+Page down</kbd>: pitch up and down one semitone;</li>
+<li><kbd>Ctrl+Shift+T</kbd>: original pitch.</li>
+</ul>
+<p>Speed and pitch are changed independently: you can slow down a solo without it getting lower, or bring a track into the key of your voice without changing its tempo. At normal speed and original pitch the track comes out exactly as it is in the file.</p>
+<p>By default every new track starts again at normal speed and pitch. If you want each track to remember its own, turn on "Remember speed and pitch of each track" in Settings, Playback.</p>
+
+<h3>Audio quality</h3>
+<p><kbd>Ctrl+Shift+I</kbd> says what the file is like (format, sample rate, bits, channels) and how it comes out of the audio device: whether it comes out identical to the file (bit-perfect) or converted, and why.</p>
+
+<h3>What the program remembers about each track</h3>
+<p>Without you doing anything, each track remembers its markers, loops, the stem version and the mixer, the equalizer (if it has its own), and the audio track chosen in videos. Other things it remembers if you ask for it in Settings, Playback: speed and pitch, whether the loop was on, the point where you had left it.</p>
+<p>Tracks are recognized by the path of the file.</p>
+
+<h2 id="loop">5. Markers and loops</h2>
+
+<h3>Markers</h3>
+<p>A marker is a named sign at a point in the track: the start of the chorus, the solo, the hard passage.</p>
+<ul>
+<li><kbd>Ctrl+M</kbd> (or <kbd>M</kbd> on the player button): adds a marker where you are, named "Marker" followed by a number.</li>
+<li><kbd>Ctrl+Right arrow</kbd> and <kbd>Ctrl+Left arrow</kbd>: go to the next and to the previous marker.</li>
+<li><kbd>Ctrl+1</kbd> through <kbd>Ctrl+9</kbd>: go to the marker with that number.</li>
+<li><kbd>Ctrl+Shift+K</kbd>: takes you to the marker list.</li>
+</ul>
+<p>In the marker list: <kbd>Enter</kbd> goes to the marker, <kbd>F2</kbd> renames it, <kbd>Del</kbd> removes it after asking you to confirm.</p>
+<p>In MIDI files the markers written in the file, and in videos the chapters, become markers the first time you open the file (for videos this can be turned off in Settings, Video).</p>
+
+<h3>The A-B loop</h3>
+<p>The loop repeats the same piece of the track over and over, from point A to point B, with no gaps.</p>
+<ul>
+<li><kbd>F9</kbd>: point A, where you are now.</li>
+<li><kbd>F10</kbd>: point B, where you are now. The loop turns on and the track goes back to A.</li>
+<li><kbd>F11</kbd>: loop on or off.</li>
+<li><kbd>F12</kbd>: removes the loop (saved loops stay).</li>
+<li><kbd>Shift+F11</kbd>: a loop from the marker you are at to the next marker.</li>
+</ul>
+<p>To fine-tune the points without starting over, in small steps:</p>
+<ul>
+<li><kbd>Ctrl+F9</kbd> and <kbd>Alt+F9</kbd>: A a little earlier and a little later;</li>
+<li><kbd>Ctrl+F10</kbd> and <kbd>Alt+F10</kbd>: B a little earlier and a little later.</li>
+</ul>
+<p>After each move you hear it right away: from A, or from just before B. The step is chosen in the Loops window (by default a tenth of a second).</p>
+
+<h3>Saved loops and the Loops window</h3>
+<p><kbd>Ctrl+F11</kbd> saves the A-B loop among the track's loops. If you are fixing a loop that is already saved, it updates it.</p>
+<p><kbd>Ctrl+Shift+L</kbd> opens the Loops window, with all the track's loops:</p>
+<ul>
+<li><kbd>Enter</kbd>: plays the selected loop (it becomes the one in use);</li>
+<li><kbd>F2</kbd>: renames it;</li>
+<li><kbd>Del</kbd>: removes it, after asking you to confirm;</li>
+<li><kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd>: change the order.</li>
+</ul>
+<p>Below the list you find: the step for moving A and B, what to do at the end of the sequence, and the buttons "Save the A-B loop", "New loop from a marker..." and "Chosen loop settings...".</p>
+
+<h3>The settings of a loop</h3>
+<p>Each saved loop has its own settings; a loop not saved yet uses the ones you chose last time. You open them from the Loops window or, for the loop in use, with <kbd>Alt+Shift+L</kbd>:</p>
+<ul>
+<li><strong>How many times in the sequence</strong>: from 1 to 20, or endless;</li>
+<li><strong>Pause between laps</strong>: none, or from half a second to 10 seconds, to catch your breath or put your hands back in place;</li>
+<li><strong>Metronome count-in before each lap</strong>;</li>
+<li><strong>Speed-up loop</strong>: starting speed, final speed, how much it goes up, every how many laps, and what to do when it reaches the end (stay there or start again).</li>
+</ul>
+
+<h3>The speed-up loop</h3>
+<p><kbd>Ctrl+F12</kbd> turns the speed-up loop on or off. The piece starts slow and at every lap (or every few laps) gets a little faster, up to the final speed: the classic way to learn a hard passage. At each increase you hear the new speed. The final speed can also be lower than the starting one: then the loop slows down.</p>
+<p>When you turn it off, the speed you had before comes back.</p>
+
+<h3>The loop sequence</h3>
+<p><kbd>Alt+F12</kbd> turns the sequence on or off: the saved loops play one after the other, each for the number of times chosen in its settings, starting from the one in use or from the first. At each change you hear the loop's name. At the end of the sequence the track stops, starts again from the first loop or goes on: you choose this in the Loops window.</p>
+
+<h2 id="metronomo">6. The metronome and the drums</h2>
+
+<h3>On its own or with the track</h3>
+<p>The metronome can be used on its own, to practise in time, or together with a track. With a track it plays only while the track plays and is silent when paused.</p>
+<ul>
+<li><kbd>F8</kbd>: metronome on or off;</li>
+<li><kbd>+</kbd> and <kbd>-</kbd>: one BPM more or less;</li>
+<li><kbd>F6</kbd> and <kbd>F5</kbd>: raise and lower the metronome volume (which does not depend on the track volume);</li>
+<li><kbd>Ctrl+Shift+M</kbd>: the Metronome window.</li>
+</ul>
+
+<h3>The Metronome window</h3>
+<p>It is divided into categories, like Settings: the list on the left, the controls of the chosen category on the right.</p>
+<ul>
+<li><strong>Metronome</strong>: on, BPM, "Tap tempo" (press Space in time on the button: the metronome takes your tempo), beats per measure, accent on the first beat, subdivision (none, eighth notes, triplets, sixteenth notes), sound (click, woodblock, cowbell, rimshot) and volume.</li>
+<li><strong>Count-in</strong>: the count-in before every track, how to count (clicks only, voice only, clicks and voice) and how many measures.</li>
+<li><strong>On the track</strong>: "Follow the track", the track tempo, the downbeat of the measure and the correction of the clicks.</li>
+<li><strong>Speed trainer</strong>: the metronome goes up by itself to a final BPM, by so many BPM every so many measures.</li>
+<li><strong>Muted measures</strong>: the metronome plays some measures and then goes silent for others, to train you to keep time on your own.</li>
+</ul>
+
+<h3>The count-in</h3>
+<p><kbd>F7</kbd> turns the count-in on or off: before every track that starts from the beginning and every time you resume from pause, the metronome counts one or more measures, and then the track starts. The count-in can be done with clicks, with a voice in English ("one, two, three, four") or with both. The voice adapts to the tempo: even at high BPM the words do not overlap.</p>
+
+<h3>Follow the track</h3>
+<p><kbd>Ctrl+F8</kbd> turns "Follow the track" on or off: the metronome no longer beats at a fixed tempo, but on the real beats of the open track, even when the track slows down or speeds up, and it follows speed and loops. Studio Player finds the beats by itself when you open a track and remembers them.</p>
+<p>If you have installed the stem engine, the beats are found by a neural network, Beat This! (from the University of Linz, MIT licence): it listens to the track the way a musician would, follows live tracks and tracks that change tempo much better, and makes far fewer mistakes between one tempo and another. On top of the network works a Studio Player tempo tracker: it keeps the beat steady, follows accelerandos and ritardandos (including those at the endings), does not jump by half a beat and is not confused by passages full of hits. When the track ends freely (a single voice, a held chord, a gong), after the last beat the metronome beats at most one more measure and then goes silent. The first time you open a track after installing the engine, the program downloads the network model by itself (81 MB) and tells you when it is ready; the open track is analysed again by itself. With the network the analysis takes a few seconds longer (on the processor about 10 seconds for a 4-minute track); meanwhile you can use the program normally, and the metronome on the track starts as soon as it has finished. Without the stem engine the beats are found with the usual calculation, in less than a second.</p>
+<p>If the clicks seem a little early or late, correct them with <kbd>Ctrl+-</kbd> (clicks a bit earlier) and <kbd>Ctrl++</kbd> (clicks a bit later). If the program has taken double tempo, half, a 3-over-2 or a 4-over-3 tempo, in the Metronome window, On the track category, you can choose the right tempo (from fastest to slowest: double, three halves, four thirds, the detected one, three quarters, two thirds, half) and which beat the downbeat of the measure falls on. With the network the program finds the downbeat itself, bar by bar, and after the count-in the track always restarts from a downbeat; the shift you choose here is added as a correction. These choices are remembered for each track.</p>
+<p>In MIDI files the beats are the exact ones in the file.</p>
+
+<h3>The drums</h3>
+<p>Studio Player has real drums: the sounds are recorded from an acoustic drum kit, with several different hits for each strength, so the same hit repeated never sounds identical. They play at the metronome's tempo and on its same outputs (for example only in the headphones), on their own or over a track, and do not stop when you pause the track.</p>
+<ul>
+<li><kbd>Alt+Shift+G</kbd> (Study menu, Drums): enters and exits the drums, like the editors. In place of the track list there is the pattern editor.</li>
+<li><kbd>Ctrl+Shift+G</kbd> (Study menu): from anywhere in the program, the drums start from the first bar or stop. They play the last pattern you opened or saved.</li>
+</ul>
+<p>In the drums the menu bar changes: <strong>File</strong> (patterns and songs: new, open, save, delete; export the drums; settings; exit), <strong>Edit</strong> (undo, copy, paste, selecting bars and marking hits, replace, humanize, pattern settings), <strong>Go</strong> (where am I, reading the point and the piece, switching between the grid and the song), <strong>Insert</strong> (writing hits; in the song, the parts), <strong>Listen</strong> (playing, the pads, the drum volume, the part announcements), <strong>Generate</strong> (styles and fills, rhythm generator, automatic song) and <strong>Help</strong>. Each menu holds only the items you can use where you are, and each one shows its key. In the drums <kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd> adjust the drum volume (not the volume of the tracks).</p>
+<p>The pattern editor lets you move <strong>through time</strong>, like a listener: you go from point to point of the bar and hear what plays at each one; you choose a hit and change it directly (the piece, how loud it is, where it falls). The points are named the way they are counted: "1", "1 and", "2", "2 and" with eighths; "1", "1 e", "1 and", "1 a" with sixteenths; "1", "1 trip", "1 let" with triplets. The pieces are kick, snare, snare rim, closed, half-open and open hi-hat, hi-hat pedal, rack tom, two floor toms, left and right crash, ride and ride bell. The strength of each hit is its velocity, from 1 (very soft) to 127 (very loud): ghost is 40, normal 96, accent 122.</p>
+<p>Listening:</p>
+<ul>
+<li><kbd>Space</kbd>: plays from the point where you are onwards (then loops the whole pattern); pressed again, stops.</li>
+<li><kbd>Enter</kbd>: plays only the bar where you are, in a loop, to try it out; pressed again, stops.</li>
+<li><kbd>A</kbd>: listens to the point again, or only to the hit you chose.</li>
+</ul>
+<p>Moving:</p>
+<ul>
+<li><kbd>Right arrow</kbd> and <kbd>Left arrow</kbd>: the next point and the previous one. The program plays what is there and says it, for example "2 and: kick, closed hi-hat"; an empty point says only "2 and". When you move to another bar it tells you.</li>
+<li><kbd>Ctrl+Right arrow</kbd> and <kbd>Ctrl+Left arrow</kbd>: jump to the next point where there is something.</li>
+<li><kbd>Page up</kbd> and <kbd>Page down</kbd>: previous and next bar; <kbd>Home</kbd> and <kbd>End</kbd>: first and last point of the bar.</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: choose one of the hits at the point; you hear it on its own and your screen reader says piece and strength, for example "Snare: 96".</li>
+</ul>
+<p>Writing and changing:</p>
+<ul>
+<li><kbd>N</kbd>: adds a hit at the point where you are, with <strong>the last piece and the last strength you chose</strong> (the program remembers them: to put in lots of snares, choose the snare once, then move and press N where needed). If that piece is already at the point, it chooses it and tells you.</li>
+<li><kbd>Del</kbd>: removes the chosen hit.</li>
+<li><kbd>Shift+Up arrow</kbd> and <kbd>Shift+Down arrow</kbd>: change the piece of the chosen hit (for example a crash becomes a ride) and you hear it right away. With no hit chosen, you choose the piece for the next N.</li>
+<li><kbd>+</kbd> and <kbd>-</kbd>: the chosen hit louder or softer, by 8 at a time (with <kbd>Shift</kbd> by 1); <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>: ghost, normal, accent. With no hit chosen, they change the strength of the next N.</li>
+<li><kbd>C</kbd>: reads you the point with the strengths, for example "2 and: kick 110, closed hi-hat 80"; <kbd>R</kbd>: where the chosen piece plays in this bar, for example "Snare: 2 96, 4 120, 4 and 40"; <kbd>F2</kbd>: where you are ("Bar 1 of 2, 2 and").</li>
+<li><kbd>Alt+Right arrow</kbd> and <kbd>Alt+Left arrow</kbd>: move the chosen hit to the next or previous point of the grid (the cursor follows it, so you can keep moving it). If the same piece is already there, it tells you and does not move it.</li>
+<li><kbd>Alt+Shift+Right arrow</kbd> and <kbd>Alt+Shift+Left arrow</kbd>: move the hit by 2 milliseconds at a time, later or earlier, off the grid (up to 50): this is what makes a groove breathe. Your screen reader says "4 milliseconds late", or "On time"; when you choose a moved hit it tells you this together with the strength.</li>
+<li><kbd>Ctrl+Z</kbd>: undo (many + or - in a row on the same hit are undone in one go).</li>
+</ul>
+<p>Many hits together. First choose where, then say what to do:</p>
+<ul>
+<li><kbd>Shift+Page down</kbd> and <kbd>Shift+Page up</kbd>: select several bars, starting from the one where you are ("Bars 3 to 4"). Moving without Shift clears the selection.</li>
+<li><kbd>Ctrl+Space</kbd>: marks the chosen hit, or removes its mark; you can mark scattered hits, even in different bars. When you pass over a marked hit, your screen reader says so. <kbd>Ctrl+A</kbd>: marks all the hits of the selected bars (or of the bar where you are). <kbd>Esc</kbd>: clears marks and selection.</li>
+<li>The rule is always the same: commands work on the <strong>marked hits</strong>; if there are none, on the <strong>selected bars</strong>; otherwise on the chosen hit (or on the bar where you are). So <kbd>+</kbd> and <kbd>-</kbd>, <kbd>1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>, <kbd>Del</kbd> work on all of them together; <kbd>Shift+Up arrow</kbd> and <kbd>Down arrow</kbd> and <kbd>Alt+arrows</kbd> on the marked hits.</li>
+<li><kbd>Ctrl+C</kbd> and <kbd>Ctrl+V</kbd>: copy the selected bars (or the one where you are) and paste them starting from the bar where you are.</li>
+<li><kbd>Ctrl+H</kbd>: replace. Choose the piece to replace, what with, from bar and to bar (the selected bars, or the one where you are, are already filled in): for example all the crashes in bars 3 and 4 become ride. The strengths stay the same. If the drums are playing, you hear the result right away.</li>
+<li><kbd>H</kbd>: humanize. Each hit moves a little earlier or later and a little softer or louder, at random, the way a real drummer plays: choose up to how many milliseconds and up to how much strength, in percent (so a ghost changes only a little and stays a ghost, an accent more). Every change is heard right away, OK keeps it, Cancel goes back to how it was.</li>
+<li><kbd>I</kbd>: the pattern settings: how many bars (from 1 to 8), the time signature (4/4, 3/4, 2/4, 5/4, 6/8, 12/8, 9/8, 7/8), the grid resolution (sixteenths, triplets or eighths), the swing, the tempo (it is the same as the metronome's), the drum volume and the dynamics: as in electronic drum modules, they set how soft the soft hits play (flat: the strength as it is; natural: ghost notes soft the way a drummer plays them; wide: even more difference). This applies to all the drums. If you change the resolution, the hits move to the nearest step. Every change is heard right away, even while the drums are playing: OK keeps it, Cancel (or <kbd>Esc</kbd>) puts everything back as it was.</li>
+</ul>
+<p><kbd>G</kbd>: the rhythm generator, on the piece of the chosen hit (or the one for the next N) and on the bar you are on. Choose how many hits and over how many steps: the program spreads them out as evenly as possible (the "Euclidean rhythms"), the rotation says which step it starts from, the strength how each hit is. If there are fewer steps than in the bar, the rhythm repeats. Many of the world's rhythms are made this way, and the famous ones are named for you: 3 over 8 is the tresillo, 5 over 8 the cinquillo, 5 over 16 the bossa nova, 7 over 12 the West African bell. Every change is heard right away; OK keeps it, Cancel goes back to how it was.</p>
+<p><kbd>P</kbd>: play on the keys (the pads). The computer keyboard becomes the drum kit, laid out the way a drummer sits: at the bottom <kbd>Z</kbd> kick, <kbd>X</kbd> snare, <kbd>C</kbd> rim; in the middle <kbd>A</kbd> closed hi-hat, <kbd>S</kbd> half-open, <kbd>D</kbd> open, <kbd>F</kbd> pedal; at the top <kbd>Q</kbd> rack tom, <kbd>W</kbd> floor tom 1, <kbd>E</kbd> floor tom 2, <kbd>R</kbd> left crash, <kbd>T</kbd> right crash, <kbd>Y</kbd> ride, <kbd>U</kbd> ride bell. The key on its own plays a normal hit, with <kbd>Shift</kbd> an accent. If the drums are playing, every hit you play goes to the nearest step of the grid and is added to the loop (with the resolution at sixteenths the precision is good; for triplets choose the triplet grid); if they are stopped, the pads just play. While the pads are on your screen reader stays quiet and the letters do not run commands: <kbd>Space</kbd> and <kbd>Enter</kbd> start or stop, <kbd>P</kbd> or <kbd>Esc</kbd> turn the pads off. <kbd>Ctrl+Z</kbd> removes in one go all the hits played on the pads.</p>
+<p>In the Drums menu, <strong>Styles and fills</strong> has hundreds of ready-made rhythms, divided by genre (rock, pop, ballad, metal, punk, funk, soul, hip hop, dance, reggae, blues, shuffle, jazz, gospel, country, Latin, Afro-Cuban, afrobeat, highlife, New Orleans, Middle Eastern, waltz, 6/8 and 12/8). Inside each genre there are the <strong>Grooves</strong> (the patterns to keep going) and the <strong>Fills</strong> (the bar that closes a phrase: the groove at the start and the fill at the end, on the last beat, on the last two or over the whole bar). Each item says how it is made and at what tempo it was played, for example "eighth-note hi-hat, swing, 132 BPM". Once you choose an item, it goes into the grid as a new unnamed pattern: if the drums are playing you hear it right away, so you can move from one item to another to listen to them. The tempo stays the current one (change it with <kbd>I</kbd> if you want the one written in the name). You can edit it and save it with a name of your own; if there are unsaved changes, it first asks whether to save them. Many rhythms come from recordings of real drummers (the Groove MIDI Dataset by Google Magenta, CC BY 4.0 licence), the others are written for Studio Player.</p>
+<p>Swing pushes the offbeat steps forward: 50% is straight, 66% is the exact triplet (the shuffle), the values in between are softer. It works with eighths and with sixteenths.</p>
+<p>The pattern is saved with a name: the Save button is reached with <kbd>Tab</kbd> (so you do not save by mistake), and in the Drums menu there are New pattern, Open a pattern (the list of saved ones), Save the pattern, Save as and Delete the pattern (it goes to the Recycle Bin). If you exit or open another pattern with changes, it asks whether to save them. <kbd>Esc</kbd> does not exit: you exit with <kbd>Alt+Shift+G</kbd> or from the menu.</p>
+<p>The drum sounds come from the DRSKit by DrumGizmo.org (CC-BY 4.0 licence) and from the kick of the AVL Black Pearl kit by Glen MacArthur (CC-BY-SA 3.0 licence). If you publish music made with these drums, write "Drum samples provided by DrumGizmo.org" in the credits: their licence asks for it.</p>
+
+<h4>The song: intro, verse, chorus...</h4>
+<p>A pattern on its own always loops the same way. To play a whole song, with its parts one after the other, press <kbd>B</kbd>: in place of the grid there is the song list (press <kbd>B</kbd> again to go back to the grid). Each row is a part of the song and says how it is made, for example "Verse: Rock, groove 3, 4 times, 8 bars, fill: Rock, fill 2".</p>
+<p>Each part has:</p>
+<ul>
+<li>the <strong>name</strong>: intro, verse, pre-chorus, chorus, bridge, solo, break or ending;</li>
+<li>the <strong>pattern</strong>: the one you have in the grid, one of your saved patterns, or a ready-made style of any genre;</li>
+<li>how many <strong>times</strong> it repeats (from 1 to 16);</li>
+<li>the <strong>fill</strong>, if you want: it takes the place of the last bar of the part (of the last two, if the fill is two bars long), so it announces the part that comes next;</li>
+<li>the <strong>crash at the start</strong>, if you want: a cymbal hit on the first beat of the part, only once even if the part repeats (as the drummer does when the chorus comes in).</li>
+</ul>
+<p>The pattern and the fill inside the song are copies: if you later change the saved pattern, the song stays as it was.</p>
+<p>The keys in the song list:</p>
+<ul>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: you move between the parts;</li>
+<li><kbd>N</kbd>: a new part, after the one you are on;</li>
+<li><kbd>Alt+Enter</kbd>: edits the part you are on (like Properties in Windows);</li>
+<li><kbd>D</kbd>: duplicates the part (useful for "the verse as before");</li>
+<li><kbd>Del</kbd>: removes the part; <kbd>Ctrl+Z</kbd> undoes;</li>
+<li><kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd>: move the part earlier or later;</li>
+<li><kbd>Space</kbd>: plays the song from the part you are on, to the end, and stops there by itself; pressed while playing, it stops it;</li>
+<li><kbd>Enter</kbd>: plays only the part you are on, in a loop, to try it out; pressed again, stops;</li>
+<li><kbd>F2</kbd>: where you are; while playing, for example "Chorus, bar 3 of 8";</li>
+<li><kbd>G</kbd>: creates the song automatically (see below).</li>
+</ul>
+<p><kbd>G</kbd> in the song list: <strong>create the song automatically</strong>. Choose the genre, the song form (classic, short, with pre-chorus, with a solo, 12-bar blues, dance: each form lists its parts in order), the bars of the intro (2, 4 or 8), of the verse and of the chorus (2, 4, 8 or 16: the pre-chorus and the bridge are half the verse) and the tempo (the current one or the usual one for the genre). The program plays like a single drummer, from start to finish: it chooses <strong>one</strong> groove of the genre (steady, without toms, with the snare on 2 and 4 when the genre has them, played close to the chosen tempo) and builds all the parts from it, changing only where it keeps time and how much energy it puts in: the intro, at each proposal one of three kinds (the light groove with the cross-stick instead of the snare; only the hi-hat and a fill that launches the verse; a full one-bar fill that opens the song), the verse on the closed hi-hat, the pre-chorus on the closed hi-hat with the opening on the last "and" of the pattern, the chorus on the ride or on the half-open hi-hat, the bridge in half time (the snare only on 3), the ending with a final crash hit. At the end of each part there is a fill built on the groove itself (the groove goes on and the fill comes on the last beat, on the last two or over the whole bar), and the crash when verse, chorus, bridge and solo come in (in place of the hi-hat on that hit, as the drummer does). The groove is the real drummer's, repeated as it is: the program neither adds nor invents hits. It uses only steady grooves (with the snare on 2 and 4 when the genre has them); if a genre has none, it tells you instead of playing at random. The blues uses the classic shuffles. Where the hi-hat is half-open or opens, the pedal does not close it. In the list each part says which groove it comes from and how it is played, for example "Chorus: Rock, groove 17, ride". The <strong>Listen or stop</strong> button lets you hear the proposal without closing the window; <strong>Regenerate</strong> makes another with the same choices, and every change of a box makes a new one. OK puts it in the song list, where you can change any part by hand; <kbd>Ctrl+Z</kbd> puts back the previous song. It is not artificial intelligence: these are drummer's rules applied to the ready-made styles; Regenerate chooses another groove and other fills.</p>
+<p>The new part and the editing are done in a small window with list boxes: Part, Pattern from (the grid, the saved patterns, the grooves of a genre or even the fills of a genre, for a part made entirely of fills, like a tom intro or a break), Pattern, Times (each item also says the bars, for example "2 times (4 bars)"), Fill from, Fill and Crash at the start. If the drums are playing, the pattern and the fill you choose are heard right away; once the window is closed, the song resumes from the start of that part.</p>
+<p>While the song plays, your screen reader says the name of each part when it begins ("Chorus") and "End of the song" at the end. If you prefer silence, in the Drums menu uncheck "Announce the parts while playing".</p>
+<p>If the count-in is on (<kbd>F7</kbd>), the drums start after the metronome count-in, both the song and the pattern. The song tempo is the metronome's (you change it with <kbd>I</kbd> in the grid or from the metronome window).</p>
+<p>The song is saved with a name: in the Drums menu there are New song, Open a song, Save the song, Save the song as and Delete the song (it goes to the Recycle Bin). The Save button, reached with <kbd>Tab</kbd>, saves what you are looking at: the pattern in the grid, the song in the song list.</p>
+
+<h4>Exporting the drums</h4>
+<p>In the drums <kbd>Ctrl+Shift+W</kbd> (the same key as for exporting tracks, and in the Drums menu the item Export the drums) saves the drums to a file. In the window you choose:</p>
+<ul>
+<li><strong>What to export</strong>: the song (from the intro to the ending, whether you composed it or created it with <kbd>G</kbd>) or the grid pattern;</li>
+<li><strong>Times</strong>: how many times to repeat the pattern (does not apply to the song);</li>
+<li><strong>Format</strong>: audio, in the format and quality chosen in Settings for exporting (MP3, WAV, FLAC and the others), or <strong>MIDI</strong>.</li>
+</ul>
+<p>The audio file sounds like the drums in the program, at the current tempo and with the chosen dynamics, with the cymbal tails at the end; the volume is brought up without distortion (the loudest hit at -1 dB). The MIDI file has the standard drum notes on channel 10 with their velocity, the tempo, the time signature and, for the song, the part names as markers: in Reaper you find "Intro", "Verse", "Chorus" in their places. Standard MIDI has no half-open hi-hat: it becomes open.</p>
+<p>The file goes where track exports go (the Esportazioni (exports) folder, or the one chosen in Settings), with the name of the song or the pattern. While it exports you can keep using the program: at the end it tells you; <kbd>Ctrl+Shift+W</kbd> during the export asks whether to stop it.</p>
+
+<h2 id="accordi">7. Chords, keys and scales</h2>
+
+<h3>Chords</h3>
+<ul>
+<li><kbd>Ctrl+Shift+A</kbd>: the chord playing now;</li>
+<li><kbd>Alt+Shift+A</kbd>: the Chords window, with all the chords of the track.</li>
+</ul>
+<p>The first time, the program has to analyze the track: it tells you roughly how long it will take, and when it has finished, "Chords ready". You can keep using the program in the meantime. If you ask for the chords of another track while it is analyzing one, it queues them. The analysis is done only once: after that, the track's chords are remembered.</p>
+<p>Audio files need the stem engine (see the chapter on stems); for MIDI files the chords are worked out from the notes in the file, right away and without the engine.</p>
+<p>The chords follow the pitch: if you raise the track by two semitones, the chords you hear announced are two semitones higher too.</p>
+
+<h3>The Chords window</h3>
+<ul>
+<li>At the top, <strong>Key and scales to improvise</strong>: the key of the track (including key changes, with the point where they happen), the relative key, and the scales that fit over it (for a minor key the minor pentatonic, the blues and the natural minor; for a major key the major pentatonic, the major blues and the major scale), with their notes. Enter on a key takes the track to where it starts.</li>
+<li>Below, <strong>The track's chords</strong>: each chord with its time. Enter takes the track to that chord.</li>
+<li><strong>Tell me the chords while playing</strong>: your screen reader says each new chord as the track goes on.</li>
+</ul>
+<p><kbd>Alt+Shift+T</kbd> says the key at the point where you are, without opening the window.</p>
+<p>At the end of the keys you also find the <strong>suggested capo</strong>, for guitar players: the capo position that turns the track's chords into the easiest shapes, for example "Suggested capo at fret 3: you play the shapes of G major, C major, D major, E minor". If the shapes are already the easiest without a capo, it tells you. It follows the pitch you have chosen.</p>
+
+<h3>Guitar fingerings</h3>
+<p>For each chord the program tells you how to play it on the guitar, in standard tuning, string by string from the sixth (the low E) to the first: whether the string is not played, whether it is open, or else the fret and the finger; when there is a barre, first the fret, the finger and from which string to which. For example: "A minor. Position 1: 6th string: not played; 5th string: open; 4th string: fret 2, middle; 3rd string: fret 2, ring; 2nd string: fret 1, index; 1st string: open".</p>
+<ul>
+<li><kbd>Ctrl+Shift+D</kbd>: the fingering of the chord playing now, in the easiest position. If you press it again within a few seconds on the same chord, you hear the next position, higher up the neck.</li>
+<li>In the Chords window, <kbd>D</kbd> on a chord in the list: its fingering (pressing it again, the next position).</li>
+</ul>
+<p>Fingers can be named (index, middle, ring, little) or numbered (1, 2, 3, 4): you choose in Settings, Chords and scales.</p>
+<p>The fingerings come from a free collection of guitar chords (chords-db); the program checked them one by one and removed the ones with wrong notes. If the collection only has a chord without the bass note given in its name, the program tells you.</p>
+
+<h3>The chord and scale dictionary</h3>
+<p><kbd>Alt+Shift+D</kbd> (Study, Chords, Chord and scale dictionary) opens the dictionary. If the track is playing, it starts from the chord you are hearing. In the window you find, in this order:</p>
+<ul>
+<li><strong>What to look for</strong>: chords or scales;</li>
+<li><strong>Note</strong>: the note the chord or scale is built on;</li>
+<li><strong>Type</strong>: for chords major, minor, seventh, major seventh, minor seventh, sus, ninth, with the bass on another note and all the others the collection has for that note; for scales major, natural, harmonic and melodic minor, major and minor pentatonic, blues, major blues and the modes (Dorian, Phrygian, Lydian, Mixolydian, Locrian);</li>
+<li><strong>The notes</strong> of the chord or scale;</li>
+<li><strong>Positions on the neck</strong>: a tree. Each position is closed: Right arrow opens it and inside you find one item for the barre (if there is one) and one for each string, from the sixth to the first, which you read one at a time with Up and Down arrow; Left arrow closes it again. For a chord, each string says whether it is not played, open, in the barre, or else the fret and the finger. For a scale the positions are the ones people practice (two notes per string in the pentatonics, the "boxes", and three notes per string in the seven-note scales), with the fret, the note and the finger, and "root" on the note that gives the scale its name; a string with three notes opens in turn, with one note per item;</li>
+<li><strong>Listen</strong> and <strong>One note at a time</strong> (for scales: <strong>Up and down</strong>).</li>
+</ul>
+<p>In the tree, <kbd>Enter</kbd> plays the item you are on: on a position the chord strummed as on a guitar (or the scale going up), on a string its note (or its notes), on a note just that note; <kbd>Space</kbd> plays one note at a time (or the scale going up and down). This way you can check string by string while you look for the chord on your guitar. To listen you need a sound bank (Settings, MIDI); the sound comes out of the program's sounds device (Settings, Audio devices, Program sounds output). Your choices stay as long as the program is open.</p>
+
+<h3>The next chord in advance</h3>
+<p>In Settings, Chords and scales, "The next chord in advance" makes the program say the next chord shortly before it arrives: from one to four beats earlier, so you have time to get your hand ready. The program uses the track's beats, if it knows them; otherwise its own tempo. It works with tracks whose chords have already been found. Like the other announcements, in Settings, Announcements, "Chords: the next chord in advance" you choose voice, a sound (three soft notes, like a strum), both, or off. The advance only works with "Tell me the chords while playing" on: if you turn it off, the program says no chords at all. A chord already announced in advance is not repeated when it arrives.</p>
+
+<h3>Names</h3>
+<p>Chords and notes are written the way you prefer: Italian (Do, Re, Mi: "La minore") or English (C, D, E: "Am"). By default they follow the program's language; you change it in Settings, Chords and scales, "Chord and note names".</p>
+
+<h3>Notes from the stems</h3>
+<p>From the separated stems (see the next chapter) the program can recognize the single notes played, for example those of the bass or of a lead guitar.</p>
+<ul>
+<li><kbd>Ctrl+Shift+N</kbd>: the note playing now in the chosen stem (or the notes together, in a chord);</li>
+<li><kbd>Alt+Shift+N</kbd>: the Notes window.</li>
+</ul>
+<p>In the Notes window you choose the stem in the box at the top (for MIDI files, the channel). In the list you find each note with its time and its octave ("1:23.4 A2"; C4 is middle C): Enter takes the track to that note. The "Save the notes as MIDI..." button saves the notes in a MIDI file, in the pitch you have chosen.</p>
+
+<h2 id="stem">8. Stems: separating the parts of a track</h2>
+
+<h3>What they are</h3>
+<p>Stems are the separate parts of a track: vocals, drums, bass, guitar, piano and the rest. With stems you can listen to the guitar alone to work out what it plays, or remove the guitar and play over it yourself, with the whole rest of the band.</p>
+
+<h3>The stem engine</h3>
+<p>The separation is done by the stem engine, which is not included in Studio Player because it is large: it is downloaded only if you want it, from Settings, Stems, "Install the stem engine...". It downloads Python, PyTorch and the separation library from their official sources, and it stays in the program's Stem folder. With an NVIDIA graphics card the engine uses it and is much faster: Studio Player first checks which card and which driver you have and downloads the right version. Otherwise, or if the card or the driver is too old, it works with the processor, and tells you so before installing. The separation models are downloaded the first time they are needed.</p>
+<p>From the same page you can reinstall it or remove it.</p>
+
+<h3>Separating a track</h3>
+<p><kbd>Ctrl+E</kbd> separates the track that is playing or, if nothing is playing, the one chosen in the list. A window opens where you choose:</p>
+<ul>
+<li><strong>What do you need</strong>:
+<ul>
+<li>all the parts: vocals, drums, bass, guitar, piano and the rest;</li>
+<li>vocals and backing track;</li>
+<li>lead vocals, backing vocals and backing track;</li>
+<li>guitar, and the backing track without guitar to play over;</li>
+<li>bass, and the backing track without bass;</li>
+<li>drums in their pieces (kick, snare, toms, hi-hat, ride, crash), and the backing track without drums.</li>
+</ul></li>
+<li><strong>Quality</strong>: Fast, High or Maximum (several models one after the other). Next to each quality you hear how long it will take on this computer: the program learns it from the separations it does. If a quality still has to download its models, it tells you.</li>
+<li><strong>Remove the reverb from the vocals</strong>, when there are vocals.</li>
+<li><strong>You'll get</strong>: the list of the stems you will have.</li>
+</ul>
+<p>Press Separate. The separation runs in the background: you can keep listening and practicing. <kbd>Ctrl+Shift+E</kbd> tells you how far it is; from the Study menu, Stems, you can cancel it. If you ask for more separations while one is working, they are queued.</p>
+<p>To separate many tracks at once: from the Study menu, Stems, <strong>Separate the stems of all the tracks</strong> takes the whole list; from the list's context menu, <strong>Separate the stems</strong> takes the selected tracks (with <kbd>Ctrl+A</kbd> all of them). The window opens only once, with the estimated time for all of them together, and the tracks are queued in list order, one after the other. The program skips MIDI files, tracks already separated with the same choice, those already queued and files it cannot find, and at the end it tells you how many it queued and how many it skipped. With the processor each track usually takes a couple of minutes: a long playlist can take more than an hour.</p>
+<p>In the Separate the stems window there is also <strong>Also find the lyrics and time them</strong>, which applies when your choice separates the vocals (vocals and backing track, vocals backing vocals and backing track, all the parts): once the separations are done, the program looks for the lyrics of each track and times them, like the Find the lyrics and time them command in the context menu. Tracks already separated before get their lyrics too. This way you can prepare a whole folder for practice, with stems and lyrics, and from then on the normal player already has everything, without going through karaoke. The choice is remembered.</p>
+<p>If you exit the program with separations or lyrics still to do, Studio Player asks whether to exit anyway, because exiting cancels them.</p>
+<p>Stems are saved in the Dati\Stem folder, in a folder named after the track and the separation. The program recognizes the track by its content, not by its name: if you copy Dati\Stem into another Studio Player, the stems work there too.</p>
+
+<h3>Listening to stems: versions</h3>
+<p>Each separation is a <strong>version</strong> of the track. <kbd>Alt+Shift+E</kbd> switches from one version to another: the original and the separated versions. The track starts again from where you were, with the same speed, pitch and loop as before.</p>
+<p>With a separated version:</p>
+<ul>
+<li><kbd>Alt+1</kbd> to <kbd>Alt+8</kbd>: the stem with that number muted or active;</li>
+<li><kbd>Alt+Shift+1</kbd> to <kbd>Alt+Shift+8</kbd>: the stem soloed, or taken out of solo;</li>
+<li><kbd>Alt+0</kbd>: all stems active, no mutes and no solo.</li>
+</ul>
+
+<h3>The mixer</h3>
+<p><kbd>Ctrl+Shift+X</kbd> opens the mixer: one row for each stem, and at the end the master volume.</p>
+<ul>
+<li><kbd>Right arrow</kbd> and <kbd>Left arrow</kbd>: the next stem and the previous one;</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: the stem's volume (on the last row, the master volume);</li>
+<li><kbd>Ctrl+Right arrow</kbd> and <kbd>Ctrl+Left arrow</kbd>: pan the stem right or left;</li>
+<li><kbd>M</kbd>: mute; <kbd>S</kbd>: solo;</li>
+<li><kbd>Home</kbd> and <kbd>End</kbd>: the first stem and the master volume;</li>
+<li>the <kbd>Applications</kbd> key (or <kbd>Shift+F10</kbd>): the stem's menu, with mute, solo, the instrument (for MIDI files) and the outputs.</li>
+</ul>
+<p>Each version remembers its own mixer. The separated parts, put back together, play at the same volume as the original track.</p>
+<p><strong>Stem outputs</strong> (with the ASIO driver). In the stem's menu, <strong>Output</strong> sends the stem to other outputs of the same interface: <strong>Main (with the music)</strong>, which is the starting one, a pair in <strong>Stereo outputs</strong> or a single output in <strong>Mono output</strong>. The choice in use is checked and the row says so, for example "Drums: 80%, outputs 3 and 4". It takes effect at once, even while playing, and stays in time with the rest because it goes through the same interface. For example, live: the backing tracks to the PA, the drums to the sound engineer on another pair, the bass on a single output.</p>
+<p>The chosen output applies to that stem in all tracks (by name: Drums, Bass...; for MIDI files the channel number). With <strong>Output for this song only</strong> (checked) it applies only to the open track; unchecking it, the track goes back to following the choice for all tracks. Stems sent elsewhere follow the master volume, pause and fades, but not the effects of the Audio window, which stay on the main output. Exporting always puts everything together, in a single file.</p>
+
+<h2 id="midi">9. MIDI files</h2>
+
+<h3>Sound banks</h3>
+<p>A MIDI file contains no sounds, only notes: to hear it you need a sound bank (SoundFont, SF2 or SF3 file). In Settings, MIDI:</p>
+<ul>
+<li><strong>Recommended banks</strong>: free good-quality banks, to download with a button, or with the official page to open;</li>
+<li><strong>Add a bank...</strong>: a bank of your own, even one you bought;</li>
+<li><strong>SoundFont bank in use</strong>: the one MIDI files play with;</li>
+<li><strong>Sound quality</strong>: maximum, high or normal (lighter for less powerful computers);</li>
+<li><strong>Announce when the quality lowers by itself</strong>: see below (off unless you turn it on);</li>
+<li>the synthesizer's reverb and chorus.</li>
+</ul>
+<p>With large banks (for example Musyng Kite) and maximum quality, in the fullest moments of a track the computer may not keep up, and the sound would skip. The program notices this by itself and, for that track only, lowers the quality by one step (or two, if one is not enough): the sound does not skip, and you can hardly hear the difference. From the next track it starts again from the quality you chose. If you want to know when it happens, turn on Announce when the quality lowers by itself.</p>
+<p>Downloaded banks are kept in Dati\SoundFont. The bank is prepared in the background when the program starts, so the first MIDI file plays right away.</p>
+
+<h3>An external module or a program's driver</h3>
+<p>If you have an external sound module (connected through a MIDI interface or a USB cable), or a program that shows up in Windows as a MIDI output port, MIDI files can play there instead of with the SoundFont bank. In Settings, MIDI, the first box is <strong>Play MIDI with</strong>: "SoundFont bank (inside the program)", which is the starting one, or one of the MIDI ports Windows sees. It applies to all MIDI files. They are not mixed: with a port the whole track plays on the module, and the bank options are hidden.</p>
+<p>With a port, Studio Player does not make the sound: it sends the notes to the module at the right moment, and the sound comes out of the module's outputs. Pause, seeking, loops, speed and pitch work (the notes are transposed; the drums are not): at every jump and at every loop repeat the program turns the notes off and sends the module the instruments and controllers as they were at that point, so the track restarts correctly even from the middle. The effects of the Audio window and Same volume do not apply, because the sound does not go through the program; exporting to audio always uses the SoundFont bank.</p>
+<p>The mixer (<kbd>Ctrl+Shift+X</kbd>) also works on the module: volume, mute, solo and position of each channel reach the module as MIDI commands (channel volume and pan), on top of those written in the file; the master volume too. In the channel's menu, or with <kbd>I</kbd>, <strong>Instrument</strong> chooses an instrument of the module by number, from the General MIDI list (on the drums the kits: Standard, Room, Power, Electronic, TR-808, Jazz, Brush, Orchestra, SFX); "Instrument from the file" goes back to the original one. The choices for the module are remembered for each track, separately from those made with SoundFont banks.</p>
+<p><strong>Module latency</strong> (in Settings, MIDI, below the port): every module takes a moment to play a note. If, with the metronome on, the notes come after the click, raise the latency (from 0 to 500 milliseconds, in steps of 5) until they are together: the program sends the notes to the module that much earlier, also after the count-in, jumps and loop repeats. This way recordings stay in time too. The Windows synthesizer usually needs a high value; an external module a few milliseconds. It takes effect at once, even while playing.</p>
+<p>If the chosen port does not open (the module is off or disconnected, or another program is using it), the program says so when you open the MIDI file; in Settings the port stays selected, marked "not connected".</p>
+
+<h3>The MIDI editor: events for playing live</h3>
+<p>With the MIDI editor you prepare, for each track, the moments when Studio Player sends MIDI messages to another program or device: Program Change, Control Change and notes. For example you can send them to Reaper, which, set up properly, changes your sounds or parameters in the different parts of the track. It works for audio tracks and MIDI files, not for tablature. Events are remembered for each track, even if you move the file.</p>
+<p><strong>The port.</strong> In Settings, MIDI category, <strong>Send the editor's MIDI events to</strong> chooses the port, separate from the one that plays MIDI files. To send events to a program on the same computer, such as Reaper, you need a virtual MIDI port: Windows does not create one by itself for now, and the most common way is a small free program such as loopMIDI. You create a port, choose it here and enable it in Reaper as a MIDI input.</p>
+<p><kbd>Alt+Shift+M</kbd> enters and exits the editor, always with the same combination; it is also in the Study menu, in the Karaoke menu and in the track's context menu. It opens on the track chosen in the list, or in karaoke on the song in the queue you are on (or the one playing). Outside karaoke, if nothing is playing, the track opens stopped, so the program knows its beats right away. Only one editor at a time: opening this one exits the lyrics editor, and vice versa.</p>
+<p>At the top there is the track's name, its duration and how many bars it has. Each row in the list is a moment: first where, then the name (if you gave it one), then the messages in short. For example "Bar 17, beat 1, 0:42.3, Chorus: PC 5 channel 1, CC 7 100 channel 1". The numbers are the real MIDI ones, from 0 to 127. A moment can be:</p>
+<ul>
+<li><strong>on the beat</strong>: on a bar and a beat, with the beats the metronome uses for "Follow the track" (with the first beat of the bar and the correction you chose there). If you change the beats per bar in the metronome, the moment stays at the same point in the track and only the way it reads changes;</li>
+<li><strong>at a time</strong>: in minutes, seconds and tenths, as in the lyrics editor. This is also useful when the track does not have its beats yet.</li>
+</ul>
+<p>In the list the keys are single keys:</p>
+<ul>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: from one moment to another (they are always in time order, by themselves);</li>
+<li><kbd>Enter</kbd>: listen to the track from that moment, starting one second earlier;</li>
+<li><kbd>Space</kbd>: pause and resume;</li>
+<li><kbd>F2</kbd>: says the moment again;</li>
+<li><kbd>N</kbd>: a new moment at the point where the track is (on the nearest beat, if the track has beats). Its small window opens right away;</li>
+<li><kbd>E</kbd>: edit the moment in its small window;</li>
+<li><kbd>Del</kbd>: delete the moment;</li>
+<li><kbd>Ctrl+Z</kbd>: undo the last thing you did;</li>
+<li><kbd>M</kbd>: sends the moment's messages to the port right away, without starting the track, so you hear whether they are right;</li>
+<li><kbd>Shift+M</kbd>: turns off all notes on all channels, if something is left hanging;</li>
+<li><kbd>B</kbd>: while the track is playing, creates a moment at the point where you press it (minus your hand's reaction time, the same as in the lyrics editor), on the nearest beat if the track has beats and if you choose so in Settings, MIDI category, "With B and Ctrl+V in the MIDI editor, the moment on the nearest beat" (on at the start). The moment takes the messages you copied with <kbd>Ctrl+C</kbd>, or stays empty and you complete it with <kbd>E</kbd>. While you tap, your screen reader stays silent (you only hear the tap, as in the lyrics editor) and the list updates when you pause or move in the list;</li>
+<li><kbd>Right arrow</kbd> and <kbd>Left arrow</kbd>: move the moment one beat forward or back; with <kbd>Shift</kbd> one bar. If the moment is at a time, one tenth of a second, and with <kbd>Shift</kbd> half a second. You hear right away where it ended up;</li>
+<li><kbd>G</kbd>: puts the moment on the nearest beat, or leaves it at a time, staying at the same point;</li>
+<li><kbd>Ctrl+C</kbd>: copies the moment's messages. <kbd>Ctrl+V</kbd>: creates a new moment with those messages, at the point where the track is. For example you copy the moment of the first chorus and paste it at the start of the others, or, while the track is playing, you press <kbd>B</kbd> at the start of each chorus;</li>
+<li><kbd>T</kbd>: where you are now, and the next moment with how far away it is. For example "Bar 12, beat 3, 0:31.2. Next: bar 17, beat 1, 0:42.3, Chorus, in 5 bars". It works while the track is playing and when stopped; without beats it says the seconds.</li>
+</ul>
+<p><strong>Events fire by themselves</strong> every time the track plays, anywhere: in the playlist, in karaoke and in the editor. You only need to have chosen the port in Settings; with no port the program does no extra work. In the editor the moments apply as they are in the list, even before you save them, so you can try them right away; outside the editor, the saved ones.</p>
+<ul>
+<li>The program prepares each moment a little in advance and hands it to the port with the exact time, so it arrives on time. If you slow down or speed up the track, the moments follow the speed.</li>
+<li>When the track starts, even from the beginning, or when you move to another point, or when the loop starts again, the program immediately sends again the right state for that point: for each channel the last Program Change and the last value of each Control Change from the moments already passed. So, if you restart from the chorus, Reaper already has the chorus sounds. Not the notes: those only play at their own moment. A moment at 0:00 (or on the first beat) sets up Reaper for that track as soon as it starts: with a playlist, each track brings its own sounds with it.</li>
+<li>When paused nothing fires; resuming at the same point sends nothing again, because Reaper is already as it was. Notes turned on by events turn off by themselves even if you pause or move, so nothing is left hanging.</li>
+<li>If the port does not open, the program says so once per track.</li>
+</ul>
+<p>While you listen in the editor, the program can warn you shortly before each moment: one beat earlier, or half a second earlier if the track has no beats. At the start the warning is off: you turn it on in Settings, Announcements category, Study group, "MIDI editor: a moment is coming", with a small sound (two quick rising notes), with voice (the moment's name, or its messages if it has no name) or with both.</p>
+<p><strong>The moment's small window</strong> has, in the <kbd>Tab</kbd> order: Where (on the beat or at a time), Bar and Beat or Minutes, Seconds and Tenths, the Name (optional), the list of Messages and the Add, Edit and Remove buttons, then OK and Cancel. You can put as many messages as you want in the same moment: they are all sent together, in list order. <kbd>Enter</kbd> confirms, <kbd>Esc</kbd> cancels.</p>
+<p><strong>The message's small window</strong> has the Type (Program Change, Control Change or Note), the Channel (from 1 to 16) and then, depending on the type: for Program Change the program and the bank (MSB and LSB, which you can also choose not to send); for Control Change the controller, with the names of the most used ones (for example "7 Volume", "11 Expression", "64 Sustain"), and the value; for Note the note, the velocity and the duration. All boxes are adjusted with the arrows: Up arrow raises. A new message starts the same as the moment's last one, because you usually add similar ones.</p>
+<p>The <strong>Save</strong> button, reached with <kbd>Tab</kbd>, saves the track's events; if you exit with unsaved changes (even from the program) Studio Player asks whether to save them. <kbd>Esc</kbd> does not exit the editor.</p>
+
+<h3>Listening to and practicing with a MIDI file</h3>
+<p>A MIDI file is used like any other track: speed, pitch, loop, markers and metronome work the same way. Speed and pitch are perfect, because they change the notes and not the sound; the drums do not change pitch.</p>
+<p>Each channel of the file is like a stem: in the mixer (<kbd>Ctrl+Shift+X</kbd>) you find the channels with the name of the instrument family, and you adjust them like stems. In the mixer, <kbd>I</kbd> changes the channel's instrument: choose any bank you have and an instrument, or "Instrument from the file" to go back to the original one. The choices are remembered for each track.</p>
+
+<h3>Tablature</h3>
+<p>Tablature lives in the main window: <kbd>Ctrl+G</kbd> enters and leaves it. With <kbd>Ctrl+O</kbd> you open Guitar Pro files, from version 3 to 8, and MusicXML scores (.musicxml and .mxl), the standard format used by notation programs such as MuseScore. In a MusicXML file every instrument is a track, the piano two (right and left hand); notes are read with their name and octave, and string and fret where the score also has tablature. Chords and lyrics are there too, if the score includes them. With <kbd>Tab</kbd> you move between Tablature, Tracks and Sections; in the last two, <kbd>Enter</kbd> chooses.</p>
+<p>A tablature can also be put in the track list, with Open files or Add files or with a folder: <kbd>Enter</kbd> goes into tablature mode and opens it, and with <kbd>Ctrl+G</kbd> you return to the list. If the list plays on by itself, tablatures are skipped.</p>
+<p>You move through the Tablature like along the neck:</p>
+<ul>
+<li><kbd>Right arrow</kbd> and <kbd>Left arrow</kbd>: the next and previous event, that is a note, a chord or a rest;</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: another string, at the same point in time;</li>
+<li><kbd>Shift+Right arrow</kbd> and <kbd>Shift+Left arrow</kbd>: the next and previous note on the same string;</li>
+<li><kbd>Page up</kbd> and <kbd>Page down</kbd>: the previous and next bar; <kbd>Ctrl+B</kbd> goes to the bar with the number you type;</li>
+<li><kbd>Home</kbd> and <kbd>End</kbd>: start and end of the bar; with <kbd>Ctrl</kbd>, of the song;</li>
+<li><kbd>Ctrl+Right arrow</kbd> and <kbd>Ctrl+Left arrow</kbd>: the next and previous section;</li>
+<li><kbd>F2</kbd> repeats the event, <kbd>D</kbd> says it with all the details, <kbd>V</kbd> changes voice if the track has more than one.</li>
+</ul>
+<p><kbd>Enter</kbd> starts all the tracks from the point where you are, <kbd>Ctrl+P</kbd> pauses and, if the music is stopped, starts it from the point where you are. When you stop, the cursor is where the music got to. While the whole song is playing, <kbd>Space</kbd> also pauses; when stopped, <kbd>Space</kbd> plays only the event under the cursor and <kbd>Shift+Space</kbd> its bar, with only the chosen track. Moving with the arrows you hear the note or chord of the chosen track only, and the string you are on moves to the note; on a chord, to its first note. If the song was playing, it stops: even when you land on a rest, where there is nothing to hear. You can turn this sound off in Settings, Tablature category.</p>
+<p>On the grid you also have these keys, without going through the mixer or the Tracks:</p>
+<ul>
+<li><kbd>T</kbd> and <kbd>Shift+T</kbd>: the next and previous track, staying at the same bar. If the song is playing, the cursor keeps following it;</li>
+<li><kbd>M</kbd>: mute the chosen track, or make it active again;</li>
+<li><kbd>S</kbd>: solo the chosen track, or remove the solo;</li>
+<li><kbd>R</kbd>: removes all mutes and solos;</li>
+<li><kbd>N</kbd>: the names of the notes of the event, with tuning and capo (if the track is read as notes, it says string and fret instead);</li>
+<li><kbd>Shift+N</kbd>: the track is read as <strong>notes</strong> ("D4, quaver": the name with the octave, in a chord from lowest to highest) or as <strong>tablature</strong> (string and fret). By default guitar and bass are read as tablature, all other instruments (piano, strings, winds, organ, synth, voice) as notes: in Guitar Pro files every instrument is written as strings and frets, and the program works out the notes from them. The choice is remembered for each track of that file. Drums always say the name of the hits (kick, snare...);</li>
+<li><kbd>Period</kbd> and <kbd>Comma</kbd>: you move inside the row, one piece at a time, instead of hearing it all at once. Period goes to the next piece, Comma to the previous one, in this order: the bar (if it starts there), the chord, the notes ("String 3", "Fret 5"; or "D4" if the track is read as notes; on drums the name of each hit), the duration, each technique on its own, and then picking, lyrics, syllable and section. After the last piece you hear "End of the row", before the first "Start of the row". Moving to another event starts again from the first piece;</li>
+<li><kbd>E</kbd>: turns on or off the techniques said together with the note;</li>
+<li><kbd>A</kbd>: turns on or off the sound while you move.</li>
+</ul>
+<p>Mute and solo apply to the song that is playing: even with the track muted, the arrows and <kbd>Space</kbd> let you hear its note, so you can study it. In the mixer you find the track already muted or soloed.</p>
+<p>The song plays in its real order: repeats, alternate endings, Da Capo, Segno and Coda. With the arrows, instead, you move through the tablature as it is written, one bar after another.</p>
+<p>For loops: <kbd>F9</kbd> sets point A on the event at the cursor, <kbd>F10</kbd> sets point B at the end of the event at the cursor and turns the loop on, and the cursor goes back to A. <kbd>Shift+F11</kbd> loops the bar; pressed again right away, its section. <kbd>F11</kbd> turns it on and off. Then <kbd>Enter</kbd> starts it.</p>
+<p><kbd>Alt+Shift+B</kbd> says title, track, tuning, capo, the time signature of the bar, for example 4/4, and the tempo in BPM. <kbd>L</kbd> says the lyrics of the song from the point where you are, if the file contains them. <kbd>F4</kbd> chooses what to say while playing: nothing, chords and sections, or all events.</p>
+<p>When you enter with <kbd>Ctrl+G</kbd> the program resumes the last tablature from the point where you were. <kbd>Ctrl+W</kbd> closes the tablature and the program forgets it; in Settings, Tablature category, you can turn reopening off completely. On drum tracks you hear the names of the kit pieces. If a note in a chord has a bend, a slide or a vibrato, or if a track with effects has two voices, an extra row appears in the mixer with the name of the track and the word bend.</p>
+<p>If you move by bar or by section while the song is playing, the music jumps there and continues; when stopped you hear the first event you land on.</p>
+<p>In Settings, Tablature category, you choose whether to hear eighths and sixteenths or quavers and semiquavers, whether to reverse the order of the strings with the arrows, whether to say the techniques together with the note, whether to play the note while you move and what to say while playing.</p>
+
+<h3>Tuner</h3>
+<p><kbd>Ctrl+U</kbd> enters and leaves the tuner (also from the Study menu). When you enter, the music stops and the program listens to the input chosen in Settings, Audio devices category: the microphone or the audio interface, with its channel.</p>
+<p>Play a string and you hear a small tick: on the left if it is flat, on the right if it is sharp, further to the side the further off you are; in the center when you are close. When it stays in tune for half a second, within the chosen precision (2 cents by default), you hear the confirmation sound and the tick stops; it starts again if the note moves or if you pluck again. What it says and the confirmation sound are chosen in Settings, Announcements category, Study group: "Tuner: the string or note recognized" (voice by default) and "Tuner: string in tune" (sound by default). Precision, reference A and volumes are in the Tuner category of Settings.</p>
+<p>The <kbd>Tab</kbd> cycle has three stops: the Tuner, where the keys below work; the Tuning; the String.</p>
+<ul>
+<li><strong>Tuning</strong>: standard guitar, Drop D, half step and whole step down, Drop C, DADGAD, Open G, D and E, 7-string guitar, 4- and 5-string bass, ukulele. If you have opened a tablature in the session, the tuning of its track is there too. The first item is <strong>chromatic</strong>: any note, for any instrument or for the voice. The program remembers the last choice.</li>
+<li><strong>String</strong>: Automatic, the program recognizes by itself the string you play and tells you ("String 5, A2"); or a specific string, useful when it is so out of tune that it would seem to be another one.</li>
+</ul>
+<p>The tuner keys:</p>
+<ul>
+<li><kbd>F2</kbd>: the note, or the string, and the deviation, for example "String 5, A2, flat, 4.3 cents";</li>
+<li><kbd>Down arrow</kbd> and <kbd>Up arrow</kbd>: the next and previous string; <kbd>Home</kbd>: automatic again;</li>
+<li><kbd>A</kbd> and <kbd>Shift+A</kbd>: the next and previous tuning;</li>
+<li><kbd>C</kbd>: chromatic on or off;</li>
+<li><kbd>Space</kbd>: the right note of the string, to tune by ear (in chromatic, the note closest to the one you play);</li>
+<li><kbd>L</kbd>: the input level, like the button in Settings.</li>
+</ul>
+<p>The tuner is new: if you notice something wrong, or a tuning is missing, feel free to write to me from Help, "Contact me...", or in the L'angolo di HDX group. Every report helps me make it more precise.</p>
+<p>The tick is easier to follow with headphones. With the microphone use headphones: from the speakers the microphone would also pick up the tick and the voice of your screen reader. With the guitar connected to the audio interface this problem does not exist.</p>
+
+<h3>Karaoke</h3>
+<p>Karaoke lives in the main window: <kbd>Ctrl+K</kbd> enters and leaves it. When you enter, the title becomes "Studio Player - Karaoke", the menus shrink to what you need for singing and your track list is put aside. When you leave you find it as it was. If a karaoke song is playing, it stops when you leave.</p>
+<p>The first time, choose where the songs are: Settings, Karaoke category, <strong>Add a folder...</strong>. The program reads the file names in the background, only once, and after that searching is immediate. Then, still in the background and at low priority, it checks which tracks really have lyrics. If you add new files use <strong>Update the song list</strong>. With very large folders the preparation can take a long time.</p>
+<p>To sing: <kbd>Ctrl+K</kbd>, type a word of the title or the artist, <kbd>Enter</kbd>, and <kbd>Enter</kbd> on the song.</p>
+<p>The <kbd>Tab</kbd> cycle has four stops:</p>
+<ul>
+<li><strong>Search</strong>: <kbd>Enter</kbd> searches and takes you to the results;</li>
+<li><strong>Songs found</strong>: <kbd>Enter</kbd> sings right away, <kbd>Ctrl+Enter</kbd> adds to the queue. The label says how many there are; it shows at most 200;</li>
+<li><strong>Queue</strong>: <kbd>Enter</kbd> sings, <kbd>Del</kbd> removes, <kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd> move;</li>
+<li><strong>Lyrics</strong>: the cursor follows the lyrics and reaches the line ahead of time; <kbd>Enter</kbd> starts again from that line. If you are here your screen reader reads the lines even with reading turned off.</li>
+</ul>
+<p>The karaoke keys:</p>
+<ul>
+<li><kbd>Esc</kbd> or <kbd>Ctrl+F</kbd>: back to Search, from anywhere;</li>
+<li><kbd>Ctrl+L</kbd>: go to the Queue;</li>
+<li><kbd>Ctrl+Page down</kbd>: moves to the next song in the queue;</li>
+<li><kbd>Space</kbd>, in the lists: pause and resume;</li>
+<li><kbd>F2</kbd>: repeats the line to sing;</li>
+<li><kbd>Ctrl+F2</kbd>: starts again from the line being sung, a little earlier, so you hear it coming again;</li>
+<li><kbd>Ctrl+Shift+F</kbd>: searches by hand for the lyrics of an audio track;</li>
+<li><kbd>Ctrl+N</kbd>: the name of who sings;</li>
+<li><kbd>F4</kbd>: reading of the lyrics on or off (in the panel's combo boxes, as everywhere in Windows, F4 opens the list);</li>
+<li><kbd>Shift+F4</kbd>: guide vocal on or off;</li>
+<li><kbd>Alt+Shift+K</kbd>: the options panel;</li>
+<li><kbd>Ctrl+Alt+K</kbd>: the big lyrics on the second screen, on or off.</li>
+</ul>
+<p>Volume, pitch, speed and moving through the song are controlled with the usual keys. The mixer stays on <kbd>Ctrl+Shift+X</kbd>.</p>
+<p>The <strong>guide vocal</strong> is the singing played inside the MIDI. The program finds its channel by comparing the syllables of the lyrics with the notes, and when a song starts it keeps it off, so you have the backing track. Your choice is remembered for each song. If the channel cannot be recognized with certainty you hear "Guide vocal not found": in that case you can turn the channel off by hand in the mixer. The guide vocal only changes what you hear in karaoke: outside karaoke the track plays as always.</p>
+<p>At the exact moment when you have to start singing a line, the program makes a small sound, short and clear: the reading tells you the line beforehand, the sound tells you "now". You adjust it like the other announcements in Settings, Announcements category, Study group: "Karaoke: the moment to start singing the line" (sound only by default; you can turn it off).</p>
+<p>At the start of a song with a long introduction, and after a long pause such as a solo, the program tells you how long is left: "Singing in 20 seconds". It says this only for pauses of at least 15 seconds, shortly after the previous line has ended. You adjust it in Settings, Announcements category, Study group: "Karaoke: how long until you sing, at the start and after a long pause".</p>
+<p>The options panel has Guide vocal, Pitch, Speed, Lead time, Music between songs, Screen for the lyrics, Read the lyrics, automatic start, reverb and chorus. Every choice applies right away, even while the song is playing. <kbd>Esc</kbd> closes it. The <strong>lead time</strong> is how early the line to sing arrives; you can also set it in Settings, Song lyrics, where you find all the values explained.</p>
+<p>When a song ends, it leaves the queue. If there is another song in the queue the focus goes to the Queue and you hear which one comes next; if the queue is empty you go back to Search. With automatic start turned on the next song starts by itself.</p>
+<p>A song interrupted to start another one leaves the queue. A file opened from File Explorer while you are in karaoke goes into the queue. The queue is not remembered when you close the program.</p>
+<h4>Karaoke nights: who sings</h4>
+<p>With <kbd>Ctrl+N</kbd> you give a name to who sings. In the songs found, the song goes into the queue already with the name; in the queue you give or change the name of the song you are on; elsewhere it applies to the one playing. You type the name, or choose it with the arrows among those already used that night; an empty name removes it. In the queue the row becomes "Marco: Rosanna - Toto", at the end of a song you hear "Next: Marco, Rosanna" and when the song starts "Marco's turn" (Settings, Announcements category, Study group: "Karaoke: whose turn it is"). The names last as long as the program is open, like the queue.</p>
+<p>With <strong>Queue taking turns between singers</strong> (Settings, Karaoke category) the queue alternates the singers by itself: if Marco queues three songs in a row, the others do not wait for him to sing them all, but it goes round, one song each. It applies to the songs queued with a name.</p>
+<p>Between one song and the next a little music can play, so the room does not stay silent while the next singer gets ready. You choose the folder in Settings, Karaoke category, with the <strong>Music between songs</strong> button; the volume (off, low, medium, loud) in the options panel, <kbd>Alt+Shift+K</kbd>. The music starts when nothing is playing in karaoke, in random order, and fades in and out: as soon as a song starts it goes away. It plays with a player of its own, so it changes nothing in the track being sung.</p>
+<h4>Big lyrics for the audience</h4>
+<p>If you connect a TV or a projector, with <kbd>Ctrl+Alt+K</kbd> the lyrics of the song are shown big, full screen: the singer and the audience read the words. In the center is the line to sing, below it, smaller, the next line, at the top who sings and the song. During long pauses you see the countdown ("Singing in 12 seconds"), and between one song and the next who comes next. Black background and white text, easy to read even from far away. It works for MIDI, KAR and audio tracks.</p>
+<p>The big lyrics never take the focus: for you and for your screen reader they are not there, you always stay in karaoke with your keys. They follow everything that happens by themselves: the lines, <kbd>F2</kbd> and <kbd>Ctrl+F2</kbd>, the songs changing. The program remembers if they were on: when you enter karaoke they turn on again by themselves.</p>
+<p>You choose the screen in the options panel, <kbd>Alt+Shift+K</kbd>, under <strong>Screen for the lyrics</strong>. With <strong>Automatic</strong> the lyrics go to the screen where the Studio Player window is not: with a laptop and a TV connected they go to the TV. With <strong>This screen, full screen</strong> the big lyrics cover the whole screen where Studio Player is, even if it is the only one: handy when the singer looks at the computer screen. The keyboard always stays in Studio Player and your screen reader reads as always; however, as long as the big lyrics are on, people watching do not see the program's windows (not even a question, which your screen reader reads anyway). You close it with <kbd>Ctrl+Alt+K</kbd>. Otherwise you choose one of the connected screens yourself, with the name it gives Windows and its size, for example "Screen 2: Samsung, 3840 by 2160"; some devices give only a generic name. If the chosen screen is not connected the program uses Automatic; if you disconnect it during the evening the lyrics move to a window on the computer screen, and nothing stops.</p>
+<p>To have two different screens, Windows must be in <strong>Extend</strong> mode, which you choose with <kbd>Windows+P</kbd>. In <strong>Duplicate</strong> mode Windows sees only one screen: the lyrics open in a window and you hear "There is only one screen, lyrics in a window".</p>
+<h4>Audio tracks</h4>
+<p>In karaoke you can also sing your own audio files (MP3, FLAC and the others): the program finds them too in the karaoke folders. Each one needs two things, and the program prepares them by itself when you put the track in the queue:</p>
+<ul>
+<li><strong>the lyrics</strong>, searched in this order: the ones you wrote and timed yourself in the lyrics editor (see further down); the ones you chose yourself with <kbd>Ctrl+Shift+F</kbd>; an LRC file with the same name as the track, next to the track; the timed lyrics written inside the file, as the programs that make karaoke backing tracks in MP3 put them; otherwise it searches for them on LRCLIB (lrclib.net), a free archive of synchronized lyrics, sending only title, artist and duration. Lyrics found on the internet are remembered in Dati\Testi, so the next time no internet is needed. If you do not want it to search on the internet, turn off <strong>Search for lyrics on the internet</strong> in Settings, Karaoke category;</li>
+<li><strong>the backing track without vocals</strong>: the stem engine makes it, separating the vocals, while you sing the other songs. With the processor a song of 4 or 5 minutes usually takes a couple of minutes. The backing track stays saved with the other stems. In Settings, Karaoke category, <strong>Separation for karaoke</strong> chooses whether to separate only vocals and backing track or all the parts: with all the parts karaoke removes only the vocals, and every song you sing also has all the instruments ready for study, but it takes about three times the space and more time. The <strong>Quality of the backing track without vocals</strong> is chosen in the same category: High is fine only with an NVIDIA card.</li>
+</ul>
+<p>If the track is already a backing track, that is a recording made for karaoke without the lead vocal, there is no need to separate it: in fact, the backing vocals would be lost. The program understands this by itself when the file was made by a karaoke program, which writes it inside the file (for example "Sincro by Karaoke 5"): the track is sung as it is, with its backing vocals. For other backing tracks, or if the program gets it wrong, the Karaoke menu has <strong>The track is already a backing track, yes or no</strong>: it applies to the queue track you are on, or to the one playing, and the program remembers it. On a backing track there is no guide vocal, because there is no voice to let you hear.</p>
+<p>In the queue each audio track tells you where it stands: ready, being prepared, no lyrics, or with the vocals if the stem engine is not installed or if you cancelled the separation with Cancel the separation (it is not repeated during that evening; it is when you come back into karaoke). If it is your turn for a song before its backing track is ready, it starts with the original vocals and the program tells you; when the backing track is ready the vocals disappear by themselves, from the point where you are. The guide vocal (<kbd>Shift+F4</kbd>) is the vocal stem.</p>
+<p>The times of LRC lyrics are often off by a second, ahead or behind. With <strong>Time the lines to the singer's voice</strong>, turned on in Settings, Karaoke category, when the backing track is ready the program listens to the vocal stem and hooks each line to the point where the singer really comes in, if it is within a second and a half: this way the lead time you chose is the real one. Lines without a clear entry nearby stay where they are. If the lyrics come from another recording of the song, with the parts in different places, this is not enough to put them back in time: when the lyrics and the voice do not match in any way, the program tells you. The lyrics written inside the file, instead, are made specifically for that file: their times are already right and the program does not touch them.</p>
+<p>Often, though, lyrics found on the internet were timed on another recording of the song, with a longer or shorter intro, and are off by several seconds. That is why, under that option, there is <strong>With the precise aligner</strong>. The aligner listens to the vocal stem and recognizes the sounds of the words the singer sings; then it places all the lyrics, line by line and in order, on the voice. The words always remain those of the lyrics: the aligner only looks for where they fall. For each line it also says how sure it is: the sure lines take its time, the others are placed between the nearby sure ones and then on the entries of the voice, as before. If there are too few sure lines, for example in rap or with a singer who stretches the words a lot, the lyrics stay as they were. The lyrics written inside the file and those saved by Studio Player are not touched, because they are already right.</p>
+<p>The aligner works in the background, one queue track at a time, when the track has its lyrics and backing track ready and no stems are being separated: with the processor it takes about a minute per track. If the track being sung is timed while it plays, the lyrics are adjusted right away. The result is remembered: the next time it is already ready. It needs the stem engine, and for each language (Italian, English and Spanish, recognized from the words of the lyrics) a model of about 1.2 GB, which the program downloads the first time it meets lyrics in that language. When you turn the option on, the program reminds you of this.</p>
+<p>For lyrics that cannot be found, or that belong to another version, there is <kbd>Ctrl+Shift+F</kbd>: it applies to the queue track you are on, or to the one playing. Title and artist are already filled in, you correct them if needed and press <kbd>Enter</kbd>. The results contain only the versions with times, with album and duration: the first is the one whose duration is closest to your track. <kbd>Enter</kbd> on a result uses it right away, even if the song is playing, and remembers it for the next time: the lyrics you choose yourself take priority over all the others. If there is already an LRC file next to the track, the program asks you whether to update that too.</p>
+<p>In the Karaoke menu, <strong>Save the lyrics as LRC</strong> saves the lyrics of the track in an LRC file next to the track, with the same name: for example "Rosanna.lrc" next to "Rosanna.mp3". This way the lyrics stay with the track if you move the folder, and other players can read them too, for example the one on your phone. It applies to the queue track you are on, or to the one playing; for the track that is playing it saves the lines as you are singing them, already timed to the voice. It also works with KAR and MIDI files, with the lyrics cleaned up as you chose. If the LRC file already exists, the program first asks you whether to replace it.</p>
+<p>Outside karaoke too, while you listen, the program reads the lyrics: always for MIDI and KAR files, for audio tracks only when the times are already right for that file, that is the lyrics written by you in the lyrics editor, the timed lyrics written inside the file, the LRC file saved by Studio Player with Save the lyrics as LRC, or lyrics that the precise aligner has already timed in karaoke, treated as in karaoke (the uncertain lines are hooked to the voice, if the track has the vocal stem). Outside karaoke the aligner never works: only what it has already done is used. Other lyrics (an LRC taken from elsewhere, those found on the internet) are used only in karaoke, where the lines are hooked to the singer's voice; outside karaoke nothing is searched on the internet. To have lyrics that are not timed also timed outside karaoke, sing the track in karaoke and save it with Save the lyrics as LRC.</p>
+<p>Many karaoke files have badly written lyrics. In Settings, Karaoke category, <strong>Clean up the karaoke lyrics</strong> removes duplicate copies, the marks and hyphens of whoever made the file, and splits lines that are too long. <strong>Remove credits and chords from the lyrics</strong> also removes texts like websites and copyright, and the chords: those in square brackets and those that whoever made the file wrote separately, in the middle of the syllables (so you do not hear "che sogno sudaticA cio", but "che sogno sudaticcio"). <strong>Search only songs with lyrics</strong> hides the tracks without lyrics. Your files are never modified.</p>
+<h4>The lyrics editor</h4>
+<p>With the lyrics editor you write, correct and fix by hand the lyrics of an audio track. The lyrics you save here take priority over all the others, in karaoke and outside, and no automatic work changes them any more. <kbd>Alt+Shift+F</kbd> enters and exits, like <kbd>Ctrl+K</kbd> for karaoke and <kbd>Ctrl+G</kbd> for tablatures; it is also in the Study menu and, for the track you are on, in the context menu of the list with <strong>Lyrics editor</strong>. The editor opens on the track chosen in the list; MIDI files and tablatures have their lyrics inside and are not written here.</p>
+<p>The editor also opens from karaoke, with <kbd>Alt+Shift+F</kbd> or from the Karaoke menu: it applies to the queue song you are on, or to the one playing, like <kbd>Ctrl+Shift+F</kbd>. Karaoke does not close: the queue and the song stay where they are, and when you exit with <kbd>Alt+Shift+F</kbd> you go back to the point in karaoke where you were. In the editor you hear the song as in karaoke, with the backing track without vocals if it is ready. In karaoke, though, you can only listen to the song that is playing: for another song in the queue, start it and then go back to the editor. If you save the lyrics of the song that is playing, they apply as soon as you exit the editor, without starting over. While you are in the editor the karaoke lyrics are not read, and if the song ends it stops there, without moving to the next one.</p>
+<p>When you enter, the track list is hidden and you find the lines of the track's lyrics: those you have already written in the editor, or the lyrics the program has for that track, with their times. Each line says first the time and then the words, for example "1:23.4 Nel blu dipinto di blu"; a line that does not have a time yet says "no time". If the track has no lyrics at all the list is empty and you write them yourself.</p>
+<p>The <kbd>Tab</kbd> cycle has two stops: the list of lines and the <strong>Save</strong> button. Lines are written directly in the list, the way you rename a file in File Explorer. In the list the keys are single keys, as in tablatures:</p>
+<ul>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: from one line to another;</li>
+<li><kbd>Enter</kbd>: listen to the track from this line, starting one second earlier;</li>
+<li><kbd>Space</kbd>: pause and resume;</li>
+<li><kbd>F2</kbd>: says the line again;</li>
+<li><kbd>N</kbd>: a new line below the one you are on, ready to write right away: type and press <kbd>Enter</kbd>. The next line opens already, so you write the whole song in one go; <kbd>Enter</kbd> without typing anything, or <kbd>Esc</kbd>, stops, and the empty line disappears. With the list empty, <kbd>N</kbd> writes the first line;</li>
+<li><kbd>E</kbd>: write on the line you are on. Only the words are there, already all selected: the time and marks like "fixed" are not touched. <kbd>Enter</kbd> confirms, <kbd>Esc</kbd> leaves it as it was;</li>
+<li><kbd>Ctrl+V</kbd>: pastes a whole text, for example copied from a website: each line break becomes a line. If the pasted text already has times, like an LRC file, it takes them too. If the list already has lines the program asks whether to replace everything or add the lines below the one you are on;</li>
+<li><kbd>Del</kbd>: deletes the line;</li>
+<li><kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd>: move the words of the line up or down; the times stay in their place, in order;</li>
+<li><kbd>Ctrl+Z</kbd>: undoes the last thing done, even several times.</li>
+</ul>
+<p>To time the lines by ear:</p>
+<ul>
+<li><kbd>B</kbd>: while the track plays, press it when you hear the line start. The line takes that moment and the next <kbd>B</kbd> applies to the following line. While you tap, your screen reader stays silent, so as not to cover the singer: you only hear a small wood tap, and the cursor stays where it was. When you pause with <kbd>Space</kbd>, the cursor moves to the next line to tap and your screen reader reads it to you; while you tap, <kbd>F2</kbd> tells you which one it is. On the last line you hear "Last line". If a line already had a time, <kbd>B</kbd> replaces it (<kbd>Ctrl+Z</kbd> puts it back);</li>
+<li><kbd>Right arrow</kbd> and <kbd>Left arrow</kbd>: move the time of the line a tenth of a second later or earlier; with <kbd>Shift</kbd> half a second. You hear the new time; with <kbd>Enter</kbd> you listen to whether it now comes in right;</li>
+<li><kbd>V</kbd>: only the singer's voice, or the whole track again as before. It needs the vocal stem: outside karaoke the program switches by itself to the separation with the vocals, if there is one; when you exit the editor the track goes back to how you were hearing it.</li>
+</ul>
+<p>A line you gave the time to yourself, with <kbd>B</kbd> or with the arrows, becomes <strong>fixed</strong>: in the list you hear "fixed" after the time. Fixed lines are useful to the aligner:</p>
+<ul>
+<li><kbd>A</kbd>: the precise aligner times all the lines that are not fixed, listening to the vocal stem. Fixed lines never move: the track is divided into pieces between one fixed line and the next, and each piece is arranged on its own, so a line cannot end up far from where it should be. The easiest way is to fix by ear only a few lines at the difficult points (after a solo, a repeated chorus) and then press <kbd>A</kbd>. Without fixed lines the aligner does everything by itself, as in karaoke. It works in the background, about a minute, and tells you how far along it is; meanwhile you can listen. It needs the stem engine, the vocal stem of the track and the language of the lyrics in Italian, English or Spanish; the first time for a language it downloads its model. If the aligner is already working on the karaoke queue, or stems are being separated, it tells you to try again later;</li>
+<li>at the end the lines the aligner is sure about take the new time; those it is not sure about take it anyway, but in the list they say "to check". You hear them with <kbd>Enter</kbd> and, if needed, you correct them with <kbd>B</kbd> or with the arrows;</li>
+<li><kbd>C</kbd> and <kbd>Shift+C</kbd>: go to the next and the previous line to check, without a time or out of order. A line is <strong>out of order</strong> when its time comes before that of a line above it (for example after a <kbd>B</kbd> pressed by mistake): in the list it says so after the time, because the reading would follow the times and swap the lines. When you save, the program also tells you how many there are;</li>
+<li><kbd>F</kbd>: makes the line fixed, or unlocks it so that the aligner can move it.</li>
+</ul>
+<p>To hear the result there is the <strong>try-out</strong>: <kbd>P</kbd> starts the track from a moment before the line you are on, and your screen reader reads the lines you have in the editor, even if you have not saved them yet, with the same rules as always: the karaoke ones if you are in karaoke, the outside ones otherwise, with their lead time. It reads them even if lyrics reading is turned off. While you listen the cursor stays still. <kbd>P</kbd> again, or <kbd>Space</kbd>, stops the try-out: the track pauses and the cursor moves to the last line reached, ready to be corrected. The other editor keys first stop the try-out, then do their job; <kbd>Ctrl</kbd> alone does not, so you can silence your screen reader.</p>
+<p>When you enter the editor too, the lines that the karaoke aligner had timed without being sure say "to check".</p>
+<p>To tap more accurately you can slow down the track with <kbd>Alt+Page down</kbd>, as always: the time of the line is always that of the real track. The hand always arrives a little after the ear: that is why the program subtracts from each tapped time the <strong>reaction time</strong>, 200 milliseconds by default, which you adjust in Settings, Song lyrics category. If the lines always arrive a bit late raise it, if they arrive early lower it. The tap of <kbd>B</kbd> is adjusted like the other announcements, in Settings, Announcements category, Study group: "Lyrics and MIDI editors: the time tapped with B".</p>
+<p><kbd>Esc</kbd> does not exit the editor, because it gets pressed by mistake: you exit only with <kbd>Alt+Shift+F</kbd> or from the Lyrics menu. If there are unsaved changes, when you exit (even from the program) Studio Player asks whether to save them.</p>
+<p>The <strong>Save</strong> button saves the lyrics, even if they are not finished: the next time you find them as they were and continue. The program, however, reads them, in karaoke and outside, only when all the lines have their time; as long as some are missing the other lyrics apply, and when you save you hear how many are missing. When they are finished, "lyrics" appears in the track's row, if you chose it in Settings, and the Properties say you wrote them yourself. If you remove all the lines and save, your lyrics are deleted and the ones found by the program come back. In Settings, Song lyrics category, <strong>The lyrics editor also saves the .lrc file next to the track</strong> writes the finished lyrics also to an LRC file with the same name as the track, for other players; if there is already an LRC file that was not written by Studio Player, it first asks you whether to replace it.</p>
+<p>If you later choose other lyrics with <kbd>Ctrl+Shift+F</kbd>, the program first asks you whether to replace the ones you wrote in the editor.</p>
+
+<h3>Exporting to audio</h3>
+<p>A MIDI file is exported with <kbd>Ctrl+Shift+W</kbd> too, just as you are hearing it: with the sound bank, the instruments and the channel mixer. See "Exporting the song as you hear it", in the audio section.</p>
+
+<h2 id="audio">10. Audio: same volume, equalizer and effects</h2>
+
+<p><kbd>Alt+Shift+Q</kbd> opens the Audio window. On the left there is the list of sections, on the right the controls of the chosen section. Everything you change is heard right away.</p>
+<p><kbd>Ctrl+Shift+Q</kbd>, Before and after, turns all the effects off and on again together: to hear the difference right away.</p>
+
+<h3>Same volume</h3>
+<p>"Bring all tracks to the same volume": each song is measured (as music services do, in LUFS) and brought to the chosen level: -14 LUFS like music services, -16 a bit quieter, -18 with more headroom, -23 like television. Quieter songs are raised by at most 12 dB, and a limiter keeps the sound from distorting. The measurement is done once, in the background, and remembered. The field below tells you how loud the open song is and how much it has been raised or lowered. MIDI files are not measured.</p>
+
+<h3>Equalizer</h3>
+<p>An 8-band parametric equalizer, like the ones in studios, in this order:</p>
+<ul>
+<li><strong>Equalizer on</strong>;</li>
+<li><strong>Preset</strong>: flat, guitar forward, bass forward, vocals forward, less bass (to play bass along), less guitar, warmer, brighter, small speakers, old recording, and the presets you have saved yourself;</li>
+<li><strong>Bands</strong>: the 8 bands, each with its description;</li>
+<li>for the chosen band: <strong>Type</strong> (off, Low cut, Low shelf, Bell, High shelf, High cut), <strong>Frequency</strong>, <strong>Gain</strong> (from -18 to +18 dB) and <strong>Width</strong> (from extremely narrow to very wide);</li>
+<li><strong>Listen</strong>: normal; "Boost the band", which raises the chosen band a lot so you can find by ear the frequency you are interested in; "Only the band", which plays only that band. It applies only while the window is open;</li>
+<li><strong>Save as preset...</strong> and <strong>Delete the preset</strong> (only for your own);</li>
+<li><strong>Only for this track</strong>: the open song has its own equalizer, which is remembered; the other songs use the shared one.</li>
+</ul>
+<p>Choosing a preset or changing a band turns the equalizer on by itself.</p>
+
+<h3>Stereo and channels</h3>
+<ul>
+<li><strong>Channels</strong>: stereo, mono, left only, right only, left and right swapped. Useful with recordings where an instrument is entirely on one side.</li>
+<li><strong>Center</strong> and <strong>Sides</strong>: raise, lower or turn off what sits in the center (usually vocals, bass and kick drum) and what sits on the sides (often guitars and keyboards).</li>
+</ul>
+<p>These choices are not remembered: the next time you open the program the sound is back to normal.</p>
+
+<h3>Night listening</h3>
+<p>A compressor that brings the quiet parts and the loud parts closer together: to listen at low volume without losing the delicate passages and without jumping at the loud parts. Light, medium or strong.</p>
+<p>The order of the effects is: equalizer, stereo and channels, same volume, night listening and, last of all, the limiter.</p>
+
+<h3>Instrument monitoring</h3>
+<p><kbd>Ctrl+Shift+U</kbd> (Audio menu, Instrument monitoring) turns on and off the monitoring of your instrument or your voice in the headphones, together with the song. It works with the ASIO audio driver: the input chosen in Settings, Audio devices (mono in the center, or stereo) goes straight to the music outputs, inside the driver of the audio interface. The delay is only that of the buffer chosen in the interface's control panel: with a small buffer you don't hear it.</p>
+<p><kbd>Alt+Shift+Up arrow</kbd> and <kbd>Alt+Shift+Down arrow</kbd> raise and lower the volume of the instrument, just as <kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd> do for the song. The volume is remembered and can also be chosen in Settings, Audio devices; monitoring, on the other hand, always starts off.</p>
+<p>If your audio interface already has direct monitoring on, you hear yourself twice (one of the two slightly late): turn one of them off.</p>
+
+<h3>Input effects</h3>
+<p><kbd>Alt+Shift+U</kbd> (Audio menu, Input effects) opens the window of the effects on the microphone or the instrument; the same combination closes it, and so does <kbd>Esc</kbd>. The effects are heard in headphone monitoring (<kbd>Ctrl+Shift+U</kbd>, with ASIO) and when you play back your recordings.</p>
+<p>At the top of the window there is the <strong>Preset</strong>: it chooses in one go which effects are on and all their settings. There are ready-made ones (pop, rock and ballad vocal, speech; clean guitar, with chorus, lead, from a multi-effects unit with the limiter only; acoustic guitar; bass). <strong>Save as preset</strong> remembers the current chain with a name of your own (if the name already exists, it asks whether to replace it); <strong>Delete the preset</strong> removes the one of yours you are using. If you change something, the preset becomes "Custom". "All effects on", the warning and "Record with the effects" do not change with the preset.</p>
+<p><strong>Record with the effects</strong> (at the bottom of the window, off to start with): when it is off, recordings are saved clean, just as they come from the audio interface, and when you play them back I put the effects of that moment on top (you can change them later too). When it is on, the file is saved with the effects already in it, in stereo, just as you hear them in the headphones: it is also ready for another program, and on playback the effects are not applied a second time. In the Recordings list these takes say "with effects". When you stop, the tail of the reverb and the delay is not cut off: it ends by itself, as you hear it in the headphones, and is saved in the file.</p>
+<p>When you export a recording (<kbd>E</kbd> in Recordings), it comes out as you hear it: a clean take with the input effects that are on at that moment, and with their tail at the end (the song underneath keeps going while the tail sounds); if you have turned them all off with <kbd>Ctrl+Alt+U</kbd>, it comes out clean.</p>
+<p>On the left there is the list of effects, in the order the sound passes through them. Each one says whether it is on or off, and <kbd>Space</kbd> turns it on or off. On the right there are the "Effect on" check box and the settings of the chosen effect: you change them with the arrows, and changing a setting turns the effect on. You can turn on only what you need: for example, if you record your guitar from your multi-effects unit, just the limiter.</p>
+<ul>
+<li><strong>Gain</strong>: raises or lowers the input before everything else, from -24 to +24 dB.</li>
+<li><strong>High-pass</strong>: removes the very low frequencies (rumble, knocks on the microphone stand, "pops"). The frequency goes from 20 to 400 Hz: for vocals usually 80-100 Hz, for guitar 60-80. The slope is 12 dB per octave (gentler) or 24 (sharper).</li>
+<li><strong>Noise gate</strong>: when you are not playing it lowers hiss and background noise. The threshold is the level below which the sound is lowered; the range is how much it is lowered at most (down to silence); the ratio says how much more it is lowered as the sound gets weaker; the attack is how fast it opens; the hold is how long it stays open after the sound has dropped (so it doesn't cut off the tails of the notes); the release is how long it takes to close; the hysteresis makes it close a little below the threshold, so it doesn't "flutter".</li>
+<li><strong>Compressor</strong>: brings the quiet parts closer to the loud ones. Threshold (above it, it starts working), ratio (4:1 means that above the threshold 4 dB more become 1), attack and release (how fast it clamps down and lets go), knee (how soft the start is: 0 is hard) and make-up gain (to bring back up the volume the compressor takes away).</li>
+<li><strong>De-esser</strong>: softens the "s", "z" and "ch" sounds of the voice: it lowers only the region of those sounds, and only when the sound there goes over the threshold. The frequency and the width say where the "s" sounds of your voice are (usually between 5 and 8 kHz); the reduction is how much they are lowered at most.</li>
+<li><strong>Equalizer</strong>: 5 bands, like the one for the song (Low shelf, three Bells, High shelf to start with). For the chosen band: type, frequency, gain and width.</li>
+<li><strong>Voice doubler</strong>: as if you had sung (or played) the same part two more times, once on the left and once on the right: the copies arrive just slightly late and never perfectly together, and the pitch also shifts ever so slightly, as really happens. The variation says how different the copies are from you (light, medium, strong), the delay how much later they arrive, the stereo width how far out to the sides they go, the level how loud they are.</li>
+<li><strong>Chorus</strong>: the sound "widens" and becomes fuller, like several voices or several guitars together. The rate is how fast it sways, the depth how much, the delay where the added sound sits, the level how loud it is. On clean guitar: low rate, medium depth.</li>
+<li><strong>Delay</strong>: the echo. First choose "Time in": Milliseconds, or Notes, in time with the song. The Time box only contains the values for that choice: thousandths of a second, from 10 to 4000, or note values as in studio delays (whole, dotted half, half, half triplet, dotted quarter, quarter, quarter triplet, dotted eighth, eighth, eighth triplet, dotted sixteenth, sixteenth, sixteenth triplet, thirty-second). With notes the echo is in time with the song and also follows the speed you choose; without a song it follows the metronome. Feedback is how much the echo comes back (0 = just once), level is how loud it is; the high and low cuts make each repeat darker and thinner, like tape. "Echo alternating left and right" gives you ping-pong.</li>
+<li><strong>Reverb</strong>: the sound of a space. There are two types: "Space" (rooms, halls, churches) and "Plate", the classic studio plate reverb, very nice on vocals. The preset chooses everything in one go (room, singing voice, concert hall, vocal plate...); then you can change decay (how long the tail lasts), size, predelay (the short silence before the tail, which keeps the voice clearer), the high and low cuts and the level. If you change something, the preset becomes "Custom".</li>
+<li><strong>Limiter</strong>: nothing ever goes over the ceiling. It sits at the very end, to avoid distortion.</li>
+</ul>
+<p>If the input is mono (for example a microphone), the doubler, the chorus, the reverb and the alternating delay make it reach the headphones in stereo, as in a mixer.</p>
+<p>Below there are "All effects on" and "Warn when the input is too loud": with this one, while the instrument is in the headphones, the program tells you "Too loud" when the input reaches the maximum and is already distorting in the audio interface (in that case lower the gain on the interface).</p>
+<p><kbd>F2</kbd>, in the window, tells you the input level right now, before and after the effects, and how much the compressor is lowering it: for example "Input -12 dB, output -9 dB, compressor -3 dB". It works with instrument monitoring on.</p>
+<p><kbd>Ctrl+Alt+U</kbd> (Audio menu, All input effects), from anywhere in the program, turns all the effects off or on again together, to compare the clean sound with the sound with effects. The effects turn on and off without clicks, and all the choices are remembered.</p>
+
+<h3>Recording over the song</h3>
+<p>You can record what you play (or sing) over the song, listen back to yourself together with the song and compare your recordings. It works with the ASIO audio driver, with the input chosen in Settings, Audio devices (mono or stereo).</p>
+<p>Everything is done in <strong>Recordings</strong>, like the tuner and the tablatures: choose the song in the list and press <kbd>Alt+Shift+R</kbd> (Study menu, Recordings). If the song is not open yet it opens, stopped. The song list is hidden and in its place there is the list of recordings of that song, the newest at the top. To leave, press <kbd>Alt+Shift+R</kbd> again, or choose Exit recordings in the Recordings menu. <kbd>Esc</kbd> does not leave, so it can't happen by mistake.</p>
+<p>In the list the keys are single keys, close at hand:</p>
+<ul>
+<li><kbd>R</kbd>: records. If the song is stopped it starts, with the count-in if you have turned it on with <kbd>C</kbd>. Press <kbd>R</kbd> again to finish: the song stops and goes back to where the recording began, with the cursor already on the new recording; press <kbd>Space</kbd> and you hear it right away together with the song. If you prefer, in Settings, Recordings, you can have it play back by itself.</li>
+<li><kbd>Space</kbd>: the song plays or pauses, together with the recording you are on.</li>
+<li><kbd>Up arrow</kbd> and <kbd>Down arrow</kbd>: you move from one recording to another and hear it right away, at the same point of the song, if that point is inside the recording; otherwise from its start. This way you compare the same passage.</li>
+<li><kbd>Enter</kbd>: you play back the recording you are on, from its start.</li>
+<li><kbd>B</kbd>: you hear only the song; press <kbd>B</kbd> again and the recording comes back.</li>
+<li><kbd>Ctrl+Up arrow</kbd> and <kbd>Ctrl+Down arrow</kbd>: the volume of the recording.</li>
+<li><kbd>Alt+Up arrow</kbd> and <kbd>Alt+Down arrow</kbd>: the volume of the song under the recording. Without recordings it is the usual volume.</li>
+<li><kbd>Alt+Shift+Up arrow</kbd> and <kbd>Alt+Shift+Down arrow</kbd>: the volume of the instrument in the headphones, as outside.</li>
+<li><kbd>M</kbd>: you mark the recording as the best, or remove the mark.</li>
+<li><kbd>F2</kbd>: you give it a name (empty to remove it).</li>
+<li><kbd>Del</kbd>: you delete it; after you confirm, the file goes to the Windows Recycle Bin, from where you can recover it.</li>
+<li><kbd>E</kbd>: you export it (see below).</li>
+<li><kbd>L</kbd>: with the loop on, you choose between "One pass only" and "All passes" (see below).</li>
+<li><kbd>C</kbd>: you turn on or off the count-in before recording. It is separate from the count-in before songs (<kbd>F7</kbd>): you can have it when you record and not when you listen.</li>
+</ul>
+<p>The two volumes are remembered for each recording, and the export uses them. All the other keys of the program work as always: for example <kbd>F9</kbd>, <kbd>F10</kbd>, <kbd>F11</kbd> and <kbd>F12</kbd> for the loop, <kbd>Ctrl+U</kbd> and <kbd>Ctrl+Shift+U</kbd>.</p>
+<p>When the recording starts you hear a short sound, without words, so as not to disturb you while you play; when it ends another sound and its number, for example "Recording 4". You can change them in Settings, Announcements, under the item "Recordings: start and end" (for example the sound only).</p>
+<p>The recording also ends by itself when the song ends (and it doesn't move on to the next song) and when you move around in the song or change the speed. If you pause while recording, nothing is recorded while the song is stopped; when you resume, the recording continues from where it was.</p>
+<p><strong>With the loop on</strong> you choose with <kbd>L</kbd> how to record; both choices are remembered even when you close the program.</p>
+<p>With "One pass only" <kbd>R</kbd> always starts from point A (even if the song was already playing halfway through the loop), records one whole pass and stops by itself at the end: the song goes back to A with the cursor on the new recording, ready to hear with <kbd>Space</kbd>. Press <kbd>R</kbd> again for another try.</p>
+<p>With "All passes" each pass becomes a recording of its own, until you press <kbd>R</kbd> again: at the start of each pass you hear the sound and the number of the new recording; at the end "Recordings 4 to 9". The pause between passes and the count-in do not go into the recordings: each pass starts exactly from A. If you stop halfway through a pass, that piece is kept too. This way you play the same passage several times in a row and then, with the arrows, choose the best pass.</p>
+<p>Each recording stays tied to the point of the song where you played it: Studio Player knows which point of the song was coming out while your sound was coming in, and by itself removes the audio interface delay that the driver reports. Recordings are saved in FLAC in the <strong>Registrazioni</strong> (recordings) folder, inside the Studio Player folder, one subfolder per song.</p>
+<p>A recording is heard only at the speed and pitch at which you recorded it: if the song was going slower, the program sets that speed again by itself and tells you so. When you leave Recordings you go back to hearing only the song, at the speed and pitch you had before. In Recordings, when the song ends it stops: it doesn't move on to the next song. While you are recording, <kbd>Enter</kbd> and <kbd>B</kbd> do nothing, so as not to interrupt the recording.</p>
+<p><strong>Exporting a recording</strong> (<kbd>E</kbd>). The window is the one of "Export the song as you hear it", with these differences:</p>
+<ul>
+<li><strong>What to export</strong>: "The recording with the song", that is the final mix: the song as you hear it (the version with the stems and the mixer) from the point where the recording starts to the point where it ends, with the recording on top and the two volumes you have chosen; or "The recording only", as it is.</li>
+<li>The speed and pitch are always the ones at which you recorded: if you played at 70%, the mix comes out at 70%.</li>
+<li><strong>With the Audio window effects and equal volume</strong> (only if they are on): they apply to the song, not to the recording.</li>
+<li><strong>Format</strong>, <strong>Quality</strong> and <strong>Where to save</strong>: the same as always.</li>
+</ul>
+<p>The file is named like the song, with the number of the recording and its name if you gave it one, for example "Song name - Recording 5 - try with the pick.flac".</p>
+<p>If, when you play back, you always hear yourself a little late or early compared with the song, your audio interface driver reports a delay that is not quite right: correct it in Settings, Recordings, Recording offset. If you hear yourself late raise the value, if you hear yourself early lower it. It applies to the recordings you make afterwards.</p>
+
+<h3>Converting files</h3>
+<p><kbd>Alt+Shift+W</kbd> (Study, Convert and export, Convert files) opens the converter. The window starts empty: you choose the files yourself, with "Add files..." and "Add folder..." (all the songs in the folder, including subfolders). From videos the audio is taken. In the list, <kbd>Del</kbd> removes the chosen file from the list: the file on disk is not touched.</p>
+<ul>
+<li><strong>Format</strong>: MP3, AAC (M4A), Opus, Ogg Vorbis, FLAC, ALAC (Apple Lossless), WAV, AIFF, WavPack and WMA.</li>
+<li><strong>Quality</strong>: for compressed formats the kbps (for MP3 also variable quality); for lossless ones 16 or 24 bit, or "like the original".</li>
+<li><strong>Sample rate</strong> and <strong>Channels</strong>: like the original, or 44.1, 48 or 96 kHz, stereo or mono.</li>
+<li><strong>Bring all files to the same volume</strong>: like the same volume feature, at the level chosen in the Audio window, with the limiter keeping the sound from distorting.</li>
+<li><strong>Where to save</strong>: by default in the <strong>Esportazioni</strong> (exports) folder, inside the Studio Player folder (the program stays fully portable); or in each file's folder, or in another folder you choose.</li>
+<li><strong>If the file already exists</strong>: add a number to the name, replace it or skip it. A file is never written over the one it is being read from.</li>
+</ul>
+<p>Title, artist, album and the other data carry over into the new file, and so does the cover art in MP3, M4A and FLAC. Press "Convert": the conversion runs in the background, one file at a time, and for each file you hear which one it is converting. You can close the window and keep using the program; the button becomes "Cancel the conversion". At the end it tells you how many files it has done and offers to open the folder. The choices are remembered for next time.</p>
+
+<h3>Exporting the song as you hear it</h3>
+<p><kbd>Ctrl+Shift+W</kbd> (Study, Convert and export, Export the song as you hear it) saves the open song to a file, just as you are listening to it: the version with the stems and the mixer (volume, mute, solo and position of each stem), the speed and pitch, the Audio window effects and the same volume setting. It also works for MIDI files and for the audio of videos (the chosen audio track). In the window you find, in this order:</p>
+<ul>
+<li><strong>What to export</strong>: the whole song; the loop, if you have set points A and B; or the marker you are on, up to the next marker (or to the end).</li>
+<li><strong>How</strong> (only with stems or with a MIDI file): a single file with the mix, or each audible stem in a file of its own, with its own volume and position. Muted stems, or those left out by a solo, are not exported.</li>
+<li><strong>With the current speed and pitch</strong> (only if you have changed them): uncheck it to export at normal speed and pitch.</li>
+<li><strong>With the Audio window effects and equal volume</strong> (only if the effects are on): uncheck it to export without them.</li>
+<li><strong>Format</strong> and <strong>Quality</strong>: the same as in the converter; FLAC by default.</li>
+<li><strong>Where to save</strong>: by default in the <strong>Esportazioni</strong> folder, inside the Studio Player folder; or in the song's folder, or in another folder you choose.</li>
+</ul>
+<p>The file name is the song's name, with "loop", the marker name or the stem name when needed. A file that already exists is never replaced: the new one gets a number. The export runs in the background and tells you how far along it is every 25 percent; at the end it offers to open the folder. To stop it, press <kbd>Ctrl+Shift+W</kbd> again. Format, quality, where to save and the check boxes are remembered for next time.</p>
+
+<h2 id="video">11. Video</h2>
+
+<h3>The picture in the player</h3>
+<p>When you open a video, the picture appears inside the player window, next to the controls, with no separate windows. <kbd>Alt+Enter</kbd> puts the video in full screen and takes it out again; <kbd>Esc</kbd> also leaves full screen. All the keys keep working.</p>
+<p>Speed, pitch, loop and moving around work as for audio, and the picture follows them.</p>
+
+<h3>Audio track</h3>
+<p>If the video has several audio tracks (different languages, audio description, commentary), the Video menu, Audio track submenu, lists them with their language: choose one and the video starts again from the point where you were. The choice is remembered for that video. In Settings, Video, you can choose the preferred audio language and whether to prefer the track with audio description.</p>
+
+<h3>Subtitles read aloud</h3>
+<p><kbd>Alt+Shift+S</kbd>: your screen reader reads the subtitles while the video plays. This works with the subtitles inside the file (text ones) and with .srt or .vtt files with the same name as the video, in the same folder (also with the language in the name, for example "Film.it.srt"). In Settings, Video, choose the preferred subtitle language.</p>
+
+<h3>Chapters</h3>
+<p>If the video has chapters, the first time they become markers: you move between chapters with <kbd>Ctrl+Right arrow</kbd> and <kbd>Ctrl+Left arrow</kbd>.</p>
+
+<h2 id="impostazioni">12. The program settings</h2>
+
+<p><kbd>Ctrl+Comma</kbd> opens Settings. On the left there is the list of categories: choose the category with the arrows, and enter its controls with Tab. Your choices apply right away.</p>
+
+<h3>General</h3>
+<ul>
+<li><strong>Language</strong>: Italian, English, Spanish, or the same as Windows. It applies when the window closes.</li>
+<li><strong>Look</strong>: modern, with the Studio Player colors, or classic Windows. With Windows high contrast, the classic one is always used.</li>
+<li><strong>Start with Windows</strong>: Studio Player opens by itself when you turn on the computer. It only writes one entry in your user's registry, which is removed when you uncheck the box.</li>
+<li><strong>When started by Windows, open it minimized</strong>: it only applies with the previous box checked.</li>
+<li><strong>Always start minimized</strong>.</li>
+<li><strong>Closing the window minimizes it instead of exiting</strong>: the X and Alt+F4 minimize the window and the music keeps playing; to really exit use File, Exit (<kbd>Ctrl+Q</kbd>).</li>
+<li><strong>Minimize to the notification area instead of the taskbar</strong>: when minimized, Studio Player no longer has its button on the taskbar but an icon near the clock.</li>
+</ul>
+<p><strong>Check for updates at startup</strong>: on by default (see "Updates", in the first chapter).</p>
+<p>Below there are two buttons for the <strong>backup</strong>:</p>
+<ul>
+<li><strong>Save a backup...</strong>: saves in a single file, wherever you want, the settings, the memory of the tracks (markers, loops, mixer, speed and everything else), the list and the recent playlists. Stems and MIDI banks are not included, because they are too big: for those, copy the Dati folder.</li>
+<li><strong>Restore from a backup...</strong>: puts everything back as it was in the backup and restarts Studio Player. What you had before is not lost: it stays in a "Before the restore" backup in the Dati folder, which you can restore in turn. It cannot be done while a stem separation is in progress.</li>
+</ul>
+<p>The icon in the notification area tells you the track that is playing. Enter, or a double click, brings the window back up. Its menu (Applications, or right click) has: Show Studio Player, Pause and Stop (or Play, if no track is playing), Next and Previous track, and Exit. In Windows, you reach the notification area with <kbd>Windows+B</kbd>.</p>
+
+<h3>Audio devices</h3>
+<p>All the audio cards in one place. First choose the audio driver: below it only the choices for that driver appear.</p>
+<ul>
+<li><strong>Audio driver (for music and input)</strong>: the way Studio Player talks to the card.
+<ul>
+<li>WASAPI shared (recommended): the Windows audio system. The card stays available to other programs and to your screen reader too.</li>
+<li>WASAPI exclusive (bit-perfect): the card belongs entirely to Studio Player and receives the track identical to the file. While a track is playing, your screen reader does not speak on that card: use it with a card different from the one used by the speech synthesizer. It only applies to the music: the input stays shared.</li>
+<li>ASIO®: the driver of professional audio cards, which is installed with the card. The samples go straight to the card, with very little delay. With ASIO a single card is used, for the music and for the input.</li>
+</ul></li>
+</ul>
+<p>With WASAPI (shared or exclusive):</p>
+<ul>
+<li><strong>Music output</strong>: the card on which you hear the tracks.</li>
+<li><strong>Input</strong>: the microphone or audio interface from which Studio Player listens to your instrument or your voice.</li>
+<li><strong>Input type</strong>: Mono, for an instrument or a microphone on a single input; Stereo, for a pair of inputs, left and right (for example a keyboard).</li>
+<li><strong>Channel</strong>: the input where the instrument is connected, for example Input 1; with stereo, the pair, for example Inputs 1 and 2.</li>
+</ul>
+<p><img src="../../immagini/asio-compatible.png" alt="ASIO Compatible logo" width="120" height="112"></p>
+<p>ASIO is a registered trademark of Steinberg Media Technologies GmbH. ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.</p>
+<p>With ASIO:</p>
+<ul>
+<li><strong>ASIO interface</strong>: the cards with an ASIO driver installed.</li>
+<li><strong>Music outputs</strong>: the two outputs of the card where you hear the tracks, left and right, with the names the driver gives them (for example Outputs 1 and 2).</li>
+<li><strong>Metronome and count-in outputs</strong>: "Same as the music" (the default), "Stereo outputs (a pair)" or "Mono output (a single one)". With stereo or mono, <strong>Metronome outputs</strong> appears below, with only the outputs of that type on the same card (for example Outputs 3 and 4, or Output 3). This way you hear the metronome and the count-in only in your headphones and not on the PA, always in time with the music, because they go through the same card. It applies right away, even while playing.</li>
+<li><strong>Instrument monitoring</strong> and <strong>Instrument outputs</strong>: the same for instrument monitoring (<kbd>Ctrl+Shift+U</kbd>), for example where your headphones are.</li>
+<li><strong>Input type</strong>: Mono or Stereo, as with WASAPI.</li>
+<li><strong>Input for the instrument</strong>: the input of the card where the instrument is connected, with the name the driver gives it (for example Input 1, Mic/Line 1); with stereo, the pair, as they are on the card (for example Inputs 1 and 2).</li>
+<li><strong>Instrument monitoring volume</strong>: how loud you hear the instrument when you turn on monitoring with <kbd>Ctrl+Shift+U</kbd> (see Instrument monitoring, in the chapter on audio).</li>
+<li><strong>ASIO card control panel</strong>: opens the card manufacturer's panel, where you choose the sample rate and the buffer size. The music plays at the sample rate chosen there: if the track has a different one, Studio Player converts it at the highest quality.</li>
+</ul>
+<p>Whether another program, for example Reaper, can use the same ASIO card at the same time depends on the card's driver.</p>
+<p>With all drivers:</p>
+<ul>
+<li><strong>Test the input level</strong>: listens for 3 seconds, while you play or speak, and tells you whether the sound comes in well, is too low or too high, with the peak in dB; with stereo the louder side counts, so you notice if one of the two is too high. If Windows does not allow the microphone to be used, the program tells you where to turn it on.</li>
+<li><strong>Program sounds output</strong>: where you hear the sounds of the announcements; it always uses WASAPI, even if the music goes to ASIO. Their volume is in the Sounds category.</li>
+</ul>
+
+<h3>Playback</h3>
+<ul>
+<li><strong>Soft pause</strong>: the sound fades when you pause and when you resume, instead of stopping abruptly. The two fades are adjusted separately.</li>
+<li><strong>Remember speed and pitch of each track</strong>, <strong>Remember whether the loop was on</strong>, <strong>Resume each track where you left it</strong>.</li>
+</ul>
+
+<h3>Playlist</h3>
+<ul>
+<li><strong>Tracks opened from Windows</strong>: they replace the list or are added to it.</li>
+<li><strong>When the program starts</strong>: it resumes the last list or starts with an empty list.</li>
+<li><strong>When a track ends</strong>: it stops and stays in the player; it stops and goes back to the list; it moves to the next track; it starts the same track again.</li>
+<li><strong>Going back to the list, go</strong>: to the same track or to the next track.</li>
+<li><strong>When the playlist ends</strong>: it stops and stays in the player; it stops and goes back to the list on the first track; it starts again from the first.</li>
+<li><strong>Pause between tracks</strong>: none, or a few seconds.</li>
+<li><strong>Skip the silence at the start and end of tracks</strong>.</li>
+<li><strong>10 seconds before the end, tell me the next track</strong>.</li>
+<li><strong>Show the duration in the track's row</strong>.</li>
+<li><strong>Show the format in the track's row</strong>: MP3, WAV, FLAC, MIDI and so on. It is off by default.</li>
+<li><strong>Show in the row whether the track has stems and lyrics</strong>: at the end of the row "stems", if the track has at least one finished separation, and "lyrics", if it has lyrics that are read in time even outside karaoke. To know this, the program recognizes each track by its content, in the background: the first time the words arrive after a moment, then it remembers it until the file changes. It is off by default.</li>
+<li><strong>Playlist name in the title</strong>: before Studio Player, after it, or not at all.</li>
+<li><strong>Playlist folder</strong>: the button tells you which it is and lets you choose another one. If you press it and cancel, it asks whether to go back to the default one, Scalette inside the Dati folder.</li>
+<li><strong>A reopened playlist resumes from the track you had reached</strong>.</li>
+<li><strong>When a track starts, stay on the list</strong>: the cursor does not move to the Pause button, handy when you have many tracks and want to keep scrolling through them. It is off by default.</li>
+</ul>
+<p>Repeat (<kbd>Ctrl+R</kbd>) and these choices get along: repeating the track or the playlist takes priority over what is chosen here.</p>
+
+<h3>Chords and scales</h3>
+<ul>
+<li><strong>Chord and note names</strong>: same as the program language, Italian (Do, Re, Mi) or English (C, D, E).</li>
+<li><strong>Fingers in the fingerings</strong>: with names (index, middle, ring, little) or with numbers (1, 2, 3, 4).</li>
+<li><strong>The next chord in advance</strong>: off, or from one to four beats earlier (see the chapter on chords).</li>
+</ul>
+
+<h3>Stems</h3>
+<p>The status of the stem engine, the buttons to install it, reinstall it or remove it, and a note on how it works.</p>
+
+<h3>MIDI</h3>
+<p>Play MIDI files with (the SoundFont bank or a MIDI output port, see An external module, in the chapter on MIDI); with the bank: the bank in use, the sound quality, reverb and chorus, adding and removing banks, and the recommended banks to download.</p>
+
+<h3>Song lyrics</h3>
+<ul>
+<li><strong>Lyrics lead time in karaoke</strong>: how early the line to sing arrives. It is the same setting as in the <kbd>Alt+Shift+K</kbd> panel.</li>
+<li><strong>Lyrics lead time outside karaoke</strong>: the same thing for when the program reads the lyrics during normal listening. By default it is set to None.</li>
+</ul>
+<p>The values can follow the tempo of the track: a quarter of a beat, half a beat, one, two or four beats earlier. In a track in 4/4, half a beat is an eighth note and a quarter of a beat is a sixteenth note. If the track slows down or speeds up, the lead time adapts by itself. In MIDI files the tempo is written in the file; in an audio track the program works it out with its analysis, and until it knows it, it uses 120 beats per minute. If you want a lead time that is always the same, there are milliseconds and seconds. At the end of the list there are also the "after" values, if you prefer the line to arrive with a small delay.</p>
+
+<h3>Tuner</h3>
+<ul>
+<li><strong>Precision for the confirmation sound</strong>: very precise (1 cent), precise (2 cents, the default) or normal (3 cents). Very precise works well with the audio interface in a quiet place; with the computer's microphone, normal is better.</li>
+<li><strong>Reference A</strong>: from 430 to 450 Hz; the standard is 440.</li>
+<li><strong>Sound of the reference note</strong> (Space): with harmonics, which can be heard well even on the bass strings, or pure.</li>
+<li><strong>Volume of the tick and the reference note</strong>.</li>
+<li><strong>When entering, if a tablature is open, use its tuning</strong>: on by default.</li>
+</ul>
+
+<h3>Recordings</h3>
+<p>The choices for recordings over the track (see Recording over the track, in the chapter on audio). Two of them can also be changed inside Recordings, with <kbd>L</kbd> and <kbd>C</kbd>.</p>
+<ul>
+<li><strong>With the loop</strong>: all passes, that is each pass is a recording (the default), or one pass only, then it stops.</li>
+<li><strong>When the recording ends</strong>: the track stops where it began and you hear it with <kbd>Space</kbd> (the default), or you hear it right away, with the track.</li>
+<li><strong>R with the song stopped</strong>: starts the track and records (the default), or does nothing, so <kbd>R</kbd> records only while the track is playing.</li>
+<li><strong>Count-in before recording</strong>: off by default. It is separate from the count-in before tracks.</li>
+<li><strong>Starting volume of a new recording</strong> and <strong>of the song below</strong>: from 0 to 100, 100 by default. They apply to the recordings you make later; then each one has its own volumes.</li>
+<li><strong>Recording offset</strong>: from -100 to +100 milliseconds, 0 by default. It moves the recordings you make: raise it if, playing back, you hear yourself late on the track, lower it if you hear yourself early.</li>
+</ul>
+<p>The sound and the words at the start and at the end are chosen in Announcements, under "Recordings: start and end".</p>
+
+<h3>Video</h3>
+<ul>
+<li><strong>Show the video picture</strong>.</li>
+<li><strong>Videos start in full screen</strong>.</li>
+<li><strong>Keep the screen on while a video plays</strong>.</li>
+<li><strong>Prefer the audio description track</strong> and <strong>Preferred audio language</strong>.</li>
+<li><strong>Read the subtitles with the screen reader</strong> and <strong>Preferred subtitle language</strong>.</li>
+<li><strong>The file's chapters become markers</strong>.</li>
+</ul>
+
+<h3>Windows integration</h3>
+<p>Each box tells you whether that part is active in Windows, and turns it on or removes it right away:</p>
+<ul>
+<li><strong>Desktop icon</strong>;</li>
+<li><strong>Studio Player in "Open with" and among the default programs</strong>;</li>
+<li><strong>Items in the menu of audio and video files</strong> (Shift+F10): Play with Studio Player, Add to the Studio Player list;</li>
+<li><strong>Item in the folder menu</strong> (Shift+F10): Play the folder with Studio Player.</li>
+</ul>
+<p>The "Choose Studio Player as the default program..." button opens the Windows page where you choose it: Windows does not allow any program to become the default by itself. "Remove all integrations..." removes everything, including the icon. Studio Player only writes in your user's registry, without administrator permissions. If you move the program folder, the active integrations update themselves at the next startup.</p>
+<p>In the new Windows 11 menu, the Studio Player items are under "Show more options"; "Open with" is also in the new menu.</p>
+
+<h3>Announcements</h3>
+<p>For each thing the program tells you (track started, pause, moves, volume, loop, markers, stems...) you choose how to be told: with the voice, with the voice and a sound, only with a sound, or not at all. In the list, Space changes the mode of the chosen item and Enter plays the sound. The "Play the sounds" button plays them all.</p>
+
+<h3>Sounds</h3>
+<p>The volume of the program sounds: at each choice you hear a test sound. The device for the sounds is in the Audio devices category.</p>
+
+<h3>Keyboard</h3>
+<p>All the commands with their shortcuts, divided by menu. Enter (or the "Change shortcut..." button) changes the shortcut of the chosen command: press the new combination. Del removes it. On global shortcuts, Space turns them off and on again. You can go back to the default shortcut of one command or of all of them. If a combination cannot be used (because Windows uses it, or because it is needed for moving around), the program tells you why.</p>
+
+<h2 id="problemi">13. Problems and frequently asked questions</h2>
+
+<h3>Your screen reader does not speak while a track is playing</h3>
+<p>The audio driver is probably WASAPI exclusive and the music comes out of the same card as the speech synthesizer. Choose WASAPI shared in Settings, Audio devices, or choose a different card for the music.</p>
+
+<h3>Exclusive mode does not work</h3>
+<p>Some cards have exclusive mode turned off in Windows: the program tells you and explains where to turn it on (Control Panel, Sound, properties of the card, Advanced tab). If the card is busy with another program, Studio Player uses shared mode.</p>
+
+<h3>I unplugged the headphones or the audio card</h3>
+<p>The track stops and the program retries by itself for one minute: as soon as the card is back, it resumes from where you were.</p>
+
+<h3>The chords or the notes do not start</h3>
+<p>For audio files you need the stem engine and, for the notes, a separated stem. Install the engine from Settings, Stems. For MIDI files nothing is needed.</p>
+
+<h3>Stem separation is slow</h3>
+<p>It depends on the computer: with the processor, a separation at Maximum quality can take longer than the track itself; with an NVIDIA card it is much faster. The Ctrl+E window tells you beforehand how long it will take. You can keep using the program while it separates.</p>
+
+<h3>A MIDI file does not play</h3>
+<p>You need a sound bank: download one from Settings, MIDI, Recommended banks, or add your own.</p>
+
+<h3>The metronome with "Follow the track" goes out of time</h3>
+<p>Correct the clicks with <kbd>Ctrl+-</kbd> and <kbd>Ctrl++</kbd>. If the tempo found is double, half, or a 3-over-2 tempo, choose the right one in the Metronome window, On the track category. The choices are remembered for that track.</p>
+
+<h3>I lost markers, loops or stems</h3>
+<p>They are all in the program's Dati folder: if you used another copy of Studio Player, they are in its Dati folder. You can copy them from one copy to the other.</p>
+
+<h3>To contact me</h3>
+<p>From the Help menu, "Contact me...": choose the type of message (problem report, suggestion, compliment, other), write a brief text and a ready-made email opens in your mail program, with the program version. If you do not have a mail program, it shows you the text to copy and the address. In the Help menu you also find the Telegram group "L'angolo di HDX", where all the programs are discussed, and the page for a donation.</p>
+<p>Help, <strong>Translate the program</strong>: if you want to help translate Studio Player into another language. Choose the language and translate the phrases one at a time: type and press <kbd>Enter</kbd>, the work saves itself and you can pick it up again whenever you want. The <strong>How it works</strong> button explains everything. The short phrases that appear in several places in the program, like Off or None, also say what they refer to: you hear it in the announcement and find it in the Type field. <strong>Try it in the program</strong> makes the whole program use the translated phrases, so you can hear them in place: the missing ones are in English, and the test ends when you reopen Translate the program or close Studio Player. At the end, <strong>Prepare the file to send</strong> creates the file to send to the author as an attachment.</p>
+
+</body>
+</html>

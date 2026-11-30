@@ -364,6 +364,7 @@ PROGRAMMI = [
         'repository': 'Studio-Player',
         'setup': 'Studio-Player-Setup.exe',
         'guida': r'D:\Software Portable\Sviluppo Software\Studio Player\documenti\Guida.html',
+        'guida_en': r'D:\Software Portable\Sviluppo Software\Studio Player\documenti\Guide.html',
         # Usa il kit ASIO di Steinberg (dalla versione dopo la 1.4.0): il logo "ASIO Compatible"
         # e la nota sul marchio vanno in ogni pagina che parla del programma (regole d'uso).
         'asio': True,
@@ -805,6 +806,7 @@ T = {
         'leggi_privacy': 'Privacy: what {0} does with your data',
         'aggiornata_il': 'Last updated: {0}.',
         'leggi_guida': 'The {0} guide, to read online (in Italian)',
+        'leggi_guida_inglese': 'The {0} guide, to read online',
         'leggi_novita': 'What\'s new in every version',
         'tutte_versioni': 'All versions on GitHub',
         'sostieni_titolo': 'Support the project',
