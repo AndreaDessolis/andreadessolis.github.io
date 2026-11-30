@@ -302,7 +302,8 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 
 <h2 id="internet">8. Da internet direttamente in pCloud</h2>
 <p>File, Scarica da internet in pCloud (<kbd>Ctrl+Maiusc+D</kbd>): incolla uno o più indirizzi di file su internet, uno per riga (se negli appunti ci sono già, il campo è pronto). pCloud li scarica da sé nella cartella aperta, senza passare dal tuo computer e senza consumare la tua connessione. L'avanzamento si segue nella finestra Trasferimenti. Anche annullando, pCloud finisce quello che ha cominciato.</p>
-<p>Se un indirizzo non arriva, di solito è perché il sito non lascia scaricare ai server di pCloud: pagine che chiedono di entrare con un account, servizi come YouTube o Google Drive, oppure indirizzi di una pagina web invece che di un file. pCloud ha anche un limite mensile per gli scaricamenti da internet: quando lo raggiungi, il programma te lo dice.</p>
+<p>Alcuni siti non lasciano scaricare ai server di pCloud (per esempio Dropbox, o i siti protetti da Cloudflare). Quando pCloud non ci riesce, il programma lo scarica da solo dal tuo computer, in una cartella temporanea dentro la cartella del programma (Dati\DaInternet), e lo carica nella stessa cartella di pCloud; poi cancella la copia. Così usa la tua connessione due volte (giù e su): con i file grandi ci vuole il suo tempo, e l'avanzamento si vede nella finestra Trasferimenti. Il nome del file è quello che dice il sito o, se non lo dice, quello del link.</p>
+<p>Se non ci riesce nemmeno il tuo computer (pagina che non esiste, sito che chiede di entrare con un account, indirizzo di una pagina web invece che di un file, servizi come YouTube), il programma lo dice. pCloud ha anche un limite mensile per gli scaricamenti da internet: quando lo raggiungi, il programma te lo dice.</p>
 
 <h2 id="cercare">9. Cercare, il cestino, le versioni e la cronologia</h2>
 
@@ -359,6 +360,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 </ul>
 <h3>Copia link diretto</h3>
 <p><kbd>Ctrl+Maiusc+L</kbd> (Condividi, Copia link diretto; c'è anche nel menu contestuale dentro la cartella pubblica) sulle righe scelte: il link diretto va negli appunti, uno per riga se ne hai scelte più di una. Funziona solo per quello che sta dentro la cartella pubblica. Il link diretto compare anche nelle Proprietà (<kbd>Alt+Invio</kbd>).</p>
+<p>Dentro la cartella pubblica pCloud non crea i link classici: per questo lì il menu contestuale non ha Copia link e Condividi link, e anche <kbd>Ctrl+L</kbd> copia il link diretto. Se ti serve un link con password o scadenza, sposta il file fuori dalla cartella pubblica.</p>
 <h3>Attenzione</h3>
 <ul>
 <li>Tutto quello che metti nella cartella pubblica è pubblico: chi ha il link lo apre, e questi link non possono avere una password né una scadenza.</li>
