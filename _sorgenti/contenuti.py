@@ -496,7 +496,7 @@ PROGRAMMI = [
         },
         'funzioni': {
             'it': [
-                'Il montaggio in un elenco: video e foto da tagliare nel punto in cui ascolti, dividere, unire, spostare, rinominare e sostituire, con Annulla e Ripeti.',
+                'Il montaggio in un elenco: video, foto e audio da tagliare nel punto in cui ascolti, dividere, unire, spostare, rinominare e sostituire, con Annulla e Ripeti; con i soli audio fa anche da editor audio.',
                 'Spazio ascolta e torna al punto di partenza, Ctrl+Spazio riproduce e mette in pausa, le frecce si spostano nel tempo; ogni movimento e ogni modifica vengono annunciati.',
                 'La velocità delle clip, da 0,25 a 2 volte, tenendo il tono della voce oppure cambiandolo come un nastro.',
                 'Il tratto con i segni di inizio e fine, il loop per riascoltarlo, e Esporta, Togli o Tieni solo il tratto.',
@@ -515,7 +515,7 @@ PROGRAMMI = [
                 'Annunci a voce o con suoni riconoscibili, scorciatoie tutte modificabili, avvio con Windows e area di notifica, salvataggio automatico, e aggiornamenti automatici, in italiano, inglese e spagnolo.',
             ],
             'en': [
-                'Editing in a list: videos and photos to cut at the point you are listening to, split, join, move, rename and replace, with Undo and Redo.',
+                'Editing in a list: videos, photos and audio to cut at the point you are listening to, split, join, move, rename and replace, with Undo and Redo; with audio alone it also works as an audio editor.',
                 'Space listens and returns to the starting point, Ctrl+Space plays and pauses, the arrows move in time; every movement and every change is announced.',
                 'Clip speed, from 0.25 to 2 times, keeping the pitch of the voice or changing it like a tape.',
                 'The section with start and end marks, the loop to listen to it again, and Export, Cut out or Keep only the section.',
