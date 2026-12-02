@@ -6,21 +6,19 @@
         "it": "Navigazione web",
         "en": "Web Navigation"
       },
-      "versione": "1.6.1",
+      "versione": "1.6.2",
       "url": "https://github.com/AndreaDessolis/NVDA-Navigazione-Web/releases/latest/download/navigazioneWeb.nvda-addon",
-      "sha256": "72a9d3e85925f40e548691b8d69696771c8bc87321f32b983f679c98d5542a1d",
+      "sha256": "9e3f68d4267f2d46eaa9682fdceb11696a8d287254805da8b9a63f95516c46db",
       "pagina": {
         "it": "https://andreadessolis.com/addon-nvda.html#navigazione-web",
         "en": "https://andreadessolis.com/en/addon-nvda.html#navigazione-web"
       },
       "novita": {
         "it": [
-          "L'ultimo annuncio automatico ora si legge con NVDA+Ctrl+L, tre tasti invece dei quattro di NVDA+Alt+Maiusc+L.",
-          "Premuto due volte, apre davvero la finestra degli ultimi annunci automatici: NVDA contava la seconda pressione solo entro mezzo secondo; ora basta entro un secondo e mezzo."
+          "Nei browser NVDA+A non scrive più la lettera a, per esempio in Google Documenti, Fogli e Presentazioni o nella barra degli indirizzi: se l'indirizzo della pagina non si può leggere, NVDA dice \"Indirizzo non disponibile\"."
         ],
         "en": [
-          "The last automatic announcement is now read with NVDA+Control+L, three keys instead of the four of NVDA+Alt+Shift+L.",
-          "Pressed twice, it really opens the window of the last automatic announcements: NVDA counted the second press only within half a second; now within one second and a half is enough."
+          "In browsers NVDA+A no longer types the letter a, for example in Google Docs, Sheets and Slides or in the address bar: if the address of the page can't be read, NVDA says \"Address not available\"."
         ]
       }
     },
