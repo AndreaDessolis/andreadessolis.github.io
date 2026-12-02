@@ -263,9 +263,23 @@ h2 { margin-top: 2em; }
 <li><kbd>F4</kbd>: mette un segno in questo punto della registrazione, per ritrovarlo dopo (vedi "I segni e i capitoli", qui sotto).</li>
 <li><kbd>Ctrl+T</kbd>: dice lo stato, il tempo trascorso e se ci sono stati problemi.</li>
 <li><kbd>Ctrl+D</kbd>: va in diretta insieme alla registrazione, o termina la diretta (capitolo 11).</li>
+<li><kbd>Ctrl+W</kbd>: apre l'Audio di Windows, per cambiare altoparlante e microfono predefiniti (vedi qui sotto).</li>
 </ul>
 <p>Quando fermi, il programma dice la durata e se ci sono stati problemi. Puoi anche fargli dire il nome della registrazione, aprire la sua cartella o mostrarti una finestra di riepilogo (Impostazioni, categoria Registrazioni, capitolo 12). Durante la registrazione ti avvisa se lo spazio sul disco sta finendo.</p>
 <p>Quando parte, il programma ti avvisa se qualcosa non va: per esempio un dispositivo non collegato, un brano del sottofondo che non si trova, o un problema nella composizione del video. Per un controllo completo prima di cominciare c'è <kbd>Ctrl+K</kbd> (capitolo 5).</p>
+
+<h3 id="audio-windows">L'Audio di Windows: altoparlante e microfono predefiniti</h3>
+<p>Prima di registrare capita di dover cambiare i dispositivi predefiniti di Windows: per esempio l'audio del computer esce dalle casse del PC e il microfono lo riprenderebbe, quindi lo vuoi in cuffia. Invece di aprire le impostazioni di Windows, premi <kbd>Ctrl+W</kbd> (o menu Registrazione, <strong>Audio di Windows</strong>). Con il <kbd>Tab</kbd> trovi:</p>
+<ul>
+<li><strong>Altoparlante predefinito</strong>: con le frecce scorri i dispositivi (quello predefinito adesso dice "predefinito"); premi <kbd>Invio</kbd> su quello che vuoi e diventa il predefinito di Windows per tutti i programmi, anche per le comunicazioni (Zoom, WhatsApp e simili). Se esci con <kbd>Tab</kbd> senza premere Invio non cambia niente.</li>
+<li><strong>Volume dell'altoparlante</strong>: con le frecce, a passi di 5.</li>
+<li><strong>Altoparlante muto</strong>: una casella, si cambia con <kbd>Spazio</kbd>.</li>
+<li>Le stesse tre cose per il <strong>microfono</strong>.</li>
+</ul>
+<p>Volume e muto valgono subito; <kbd>Esc</kbd> o Chiudi chiude la finestra. Se nel frattempo cambi qualcosa nelle impostazioni di Windows, tornando nella finestra la trovi aggiornata. Durante la registrazione, la diretta o la prova dei livelli i predefiniti non si cambiano (una sorgente sul "predefinito" cambierebbe a metà, rovinando la registrazione): il programma te lo dice e lascia quello di prima; volume e muto invece si cambiano sempre.</p>
+<p><strong>Alla fine, come prima.</strong> Quando cambi un predefinito con questa finestra, il programma si ricorda quelli di prima. Alla fine della registrazione (o della diretta senza registrare) ti chiede se rimetterli: per esempio "Rimettere come prima l'altoparlante predefinito (Altoparlanti) e il microfono predefinito (Microfono USB)?". Se rispondi Sì li rimette, se rispondi No restano quelli nuovi. Se preferisci che li rimetta sempre senza chiedere, in Impostazioni, Registrazioni, accendi la casella <strong>Alla fine rimetti da solo i predefiniti di prima</strong>. Dopo una registrazione programmata il programma non chiede (non c'è nessuno a rispondere): la domanda arriva alla fine della registrazione successiva. Se nel frattempo hai già rimesso tu quelli di prima, non chiede niente.</p>
+<p><strong>I dispositivi nella configurazione.</strong> Se con una configurazione usi sempre gli stessi dispositivi, puoi farli impostare al programma: nelle impostazioni della configurazione, categoria <strong>Audio di Windows</strong>, scegli l'altoparlante e il microfono predefiniti (oppure "Non cambiare", che è la scelta di base). Quando avvii la registrazione o la diretta senza registrare, il programma li rende predefiniti prima di aprire le sorgenti, così anche le sorgenti sul "predefinito" usano quelli giusti; alla fine li rimette come prima, chiedendo o da solo come descritto qui sopra. Se un dispositivo scelto non è collegato, all'avvio il programma lo dice e lascia il predefinito com'era; nell'elenco della configurazione resta con "(non collegato)".</p>
+<p>Da un altro programma, la scorciatoia globale <kbd>Ctrl+Alt+Windows+W</kbd> porta HDX Recorder in primo piano e apre la finestra; come le altre globali, va accesa in Impostazioni, Tastiera, ramo Scorciatoie globali.</p>
 
 <h3 id="segni">I segni e i capitoli</h3>
 <p>Mentre registri, premi <kbd>F4</kbd> quando succede qualcosa che vuoi ritrovare: comincia un argomento nuovo, arriva un ospite, parte la parte pratica di un tutorial. Non devi scrivere niente: il programma segna il punto e ti dice il nome del capitolo e il tempo, per esempio "Capitolo 2, 3:15". Lo trovi anche nel menu Registrazione, "Segna questo momento", e nella regia.</p>
@@ -963,6 +977,7 @@ Sui tuoi messaggi c'è solo Elimina il messaggio. Ogni azione dice com'è andata
 <p><strong>Chiedi conferma prima di fermare la registrazione</strong> (spenta di base): <kbd>Ctrl+R</kbd> chiede "Fermare la registrazione?", e il pulsante già scelto è No, così un tasto premuto per sbaglio non ferma niente. Con la scorciatoia globale, che usi da un altro programma, invece della domanda il programma dice "Premi di nuovo per fermare la registrazione": la registrazione si ferma se premi di nuovo entro 3 secondi.</p>
 <p><strong>Chiedi conferma prima di rimuovere una sorgente</strong> (accesa di base): <kbd>Canc</kbd> nell'elenco delle sorgenti chiede prima di togliere, sempre con No già scelto.</p>
 <p><strong>Salva il registro di messa in onda</strong> (spenta di base): accanto a ogni registrazione, e per ogni diretta, scrive un file .csv con l'ora di brani, sigle, jingle, pause e scene (vedi "Il registro di messa in onda"). Spenta, il file non si crea.</p>
+<p><strong>Alla fine rimetti da solo i predefiniti di prima</strong> (spenta di base): se prima di registrare hai cambiato altoparlante o microfono predefiniti con l'Audio di Windows (<kbd>Ctrl+W</kbd>), alla fine li rimette come prima senza chiedere. Spenta, il programma te lo chiede (vedi "L'Audio di Windows", capitolo 4).</p>
 
 <h3>Annunci</h3>
 <p>Qui scegli come il programma ti avvisa di quello che succede. Le risposte ai tuoi comandi (per esempio <kbd>Ctrl+T</kbd>, i livelli, "Nessuna sorgente selezionata") e gli errori parlano sempre: non sono in questo elenco.</p>
@@ -1024,7 +1039,7 @@ Sui tuoi messaggi c'è solo Elimina il messaggio. Ogni azione dice com'è andata
 
 <h3>Tastiera</h3>
 <p>Tutti i comandi, divisi come nei menu, con la loro scorciatoia. <kbd>Invio</kbd> la cambia (premi la nuova combinazione, oppure <kbd>Esc</kbd>), <kbd>Canc</kbd> la toglie; ci sono anche i pulsanti per ripristinare la predefinita o tutte. Se la combinazione è già usata, il programma chiede se spostarla.</p>
-<p>In fondo ci sono le <strong>scorciatoie globali</strong>, che funzionano in tutto Windows anche quando HDX Recorder non è in primo piano: <kbd>Ctrl+Alt+Windows</kbd> con R (registra), P (pausa), T (stato), L (livelli), S (sottofondo), H (mostra il programma), U (ripeti l'ultimo annuncio), O (accende e spegne lo zoom del video), G (mette un segno nella registrazione), e con i numeri le scene. Sono spente di base: si accendono con <kbd>Spazio</kbd>.</p>
+<p>In fondo ci sono le <strong>scorciatoie globali</strong>, che funzionano in tutto Windows anche quando HDX Recorder non è in primo piano: <kbd>Ctrl+Alt+Windows</kbd> con R (registra), P (pausa), T (stato), L (livelli), S (sottofondo), H (mostra il programma), U (ripeti l'ultimo annuncio), O (accende e spegne lo zoom del video), G (mette un segno nella registrazione), W (apre l'Audio di Windows), e con i numeri le scene. Sono spente di base: si accendono con <kbd>Spazio</kbd>.</p>
 <p>Sotto i pulsanti c'è la casella <strong>"Nella guida alle scorciatoie, Invio esegue il comando"</strong>, spenta di base. Spiegata qui sotto.</p>
 
 <h3>Chiedi come si fa</h3>
