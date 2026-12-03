@@ -6,19 +6,23 @@
         "it": "Navigazione web",
         "en": "Web Navigation"
       },
-      "versione": "1.6.2",
+      "versione": "1.6.3",
       "url": "https://github.com/AndreaDessolis/NVDA-Navigazione-Web/releases/latest/download/navigazioneWeb.nvda-addon",
-      "sha256": "9e3f68d4267f2d46eaa9682fdceb11696a8d287254805da8b9a63f95516c46db",
+      "sha256": "9cb6e2aba23cb29c5f464a20685a2e7f732ebe40ce939027ffb10ee08897fe9c",
       "pagina": {
         "it": "https://andreadessolis.com/addon-nvda.html#navigazione-web",
         "en": "https://andreadessolis.com/en/addon-nvda.html#navigazione-web"
       },
       "novita": {
         "it": [
-          "Nei browser NVDA+A non scrive più la lettera a, per esempio in Google Documenti, Fogli e Presentazioni o nella barra degli indirizzi: se l'indirizzo della pagina non si può leggere, NVDA dice \"Indirizzo non disponibile\"."
+          "I segnaposti \"Ogni volta che il testo compare\" trovano tutte le volte in cui c'è il testo: prima ne saltavano alcune quando un altro elemento della pagina era attaccato senza spazio, per esempio un pulsante Listen subito dopo un titolo.",
+          "Segnaposti con \"Solo se è\": ora conta l'elemento che contiene il testo, non il primo della riga. Prima, per esempio, un pulsante Listen veniva saltato se nella sua riga c'era un link prima di lui.",
+          "I segnaposti \"Solo qui\" trovano il testo anche se cambiano maiuscole e minuscole, come già quelli \"Ogni volta che il testo compare\"."
         ],
         "en": [
-          "In browsers NVDA+A no longer types the letter a, for example in Google Docs, Sheets and Slides or in the address bar: if the address of the page can't be read, NVDA says \"Address not available\"."
+          "\"Every time the text appears\" placemarkers find every place where the text is: before, they skipped some when another element of the page was attached without a space, for example a Listen button right after a title.",
+          "Placemarkers with \"Only if it is\": what counts now is the element that contains the text, not the first one on the line. Before, for example, a Listen button was skipped if its line had a link before it.",
+          "\"Only here\" placemarkers find the text even if upper and lower case change, as \"Every time the text appears\" ones already did."
         ]
       }
     },
