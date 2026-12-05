@@ -120,6 +120,14 @@ h2 { margin-top: 2em; }
 </ul>
 <p>Every menu item shows its shortcut, if it has one.</p>
 
+<h3>For sighted users: the toolbar and the status bar</h3>
+<p>These parts are for whoever uses the program by looking at the screen, or for someone helping you: Tab does not go through them, and nothing changes for the screen reader.</p>
+<ul>
+<li><strong>The toolbar</strong>, at the top of the window: thirteen buttons with an icon and a word, to open right away Open file, Separate stems, Version, Mixer, Chords of the track, Dictionary, Karaoke, Tabs, Metronome, Recordings, Drums, Export the track and Settings. Resting the mouse on a button shows its name and shortcut. The Karaoke, Tabs, Recordings and Drums buttons stay pressed while you are in that screen: pressing them again takes you back to the player. If the window is narrow, the buttons go on two rows. The Version button shows the version of the track that is playing (Original or the name of the separation): one click opens the list of versions, with the one in use checked, and you choose the one you want. If the track has no separated stems, or is a MIDI file, the button is disabled. You can hide the toolbar in Settings, General.</li>
+<li><strong>The status bar</strong>, at the bottom of the window: it shows the program's last message, including the ones you chose to hear only as a sound or not to hear at all.</li>
+<li><strong>The progress of long jobs</strong>: while stems are being separated, a sound bank is being prepared, or chords and notes are being found, the right side of the status bar shows the job in progress, its percentage and a bar that fills up. The same bar also appears on the Studio Player button in the taskbar.</li>
+</ul>
+
 <h3>The other windows</h3>
 <p>The Metronome, Mixer, Loops, Chords, Notes and Audio windows do not block the player: while they are open the track keeps playing and the program's shortcuts work there too. Esc closes them. With <kbd>Alt+Tab</kbd> you go back to the control you were on.</p>
 <p><kbd>F1</kbd> inside one of these windows opens the keyboard shortcuts guide right on the keys of that window.</p>
@@ -535,7 +543,7 @@ h2 { margin-top: 2em; }
 <p>Stems are saved in the Dati\Stem folder, in a folder named after the track and the separation. The program recognizes the track by its content, not by its name: if you copy Dati\Stem into another Studio Player, the stems work there too.</p>
 
 <h3>Listening to stems: versions</h3>
-<p>Each separation is a <strong>version</strong> of the track. <kbd>Alt+Shift+E</kbd> switches from one version to another: the original and the separated versions. The track starts again from where you were, with the same speed, pitch and loop as before.</p>
+<p>Each separation is a <strong>version</strong> of the track. <kbd>Alt+Shift+E</kbd> switches from one version to another: the original and the separated versions. The track starts again from where you were, with the same speed, pitch and loop as before. Mouse users can also choose the version from the Version button on the toolbar (chapter 2).</p>
 <p>With a separated version:</p>
 <ul>
 <li><kbd>Alt+1</kbd> to <kbd>Alt+8</kbd>: the stem with that number muted or active;</li>
@@ -913,12 +921,13 @@ h2 { margin-top: 2em; }
 
 <h2 id="impostazioni">12. The program settings</h2>
 
-<p><kbd>Ctrl+Comma</kbd> opens Settings. On the left there is the list of categories: choose the category with the arrows, and enter its controls with Tab. Your choices apply right away.</p>
+<p><kbd>Ctrl+Comma</kbd> opens Settings. On the left there is the list of categories: choose the category with the arrows, and enter its controls with Tab. Your choices apply right away. If a category has more controls than fit in the window, the right side scrolls by itself as you move with Tab; sighted users can also scroll it with the mouse wheel or its scroll bar.</p>
 
 <h3>General</h3>
 <ul>
 <li><strong>Language</strong>: Italian, English, Spanish, or the same as Windows. It applies when the window closes.</li>
 <li><strong>Look</strong>: modern, with the Studio Player colors, or classic Windows. With Windows high contrast, the classic one is always used.</li>
+<li><strong>Show the toolbar</strong>: the buttons at the top of the main window, for mouse users (see chapter 2). On by default.</li>
 <li><strong>Start with Windows</strong>: Studio Player opens by itself when you turn on the computer. It only writes one entry in your user's registry, which is removed when you uncheck the box.</li>
 <li><strong>When started by Windows, open it minimized</strong>: it only applies with the previous box checked.</li>
 <li><strong>Always start minimized</strong>.</li>

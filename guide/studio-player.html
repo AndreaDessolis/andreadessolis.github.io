@@ -120,6 +120,14 @@ h2 { margin-top: 2em; }
 </ul>
 <p>Ogni voce dei menu mostra la sua scorciatoia, se ne ha una.</p>
 
+<h3>Per chi vede: la barra degli strumenti e la barra di stato</h3>
+<p>Queste parti servono a chi usa il programma guardando lo schermo, o a chi ti aiuta: il Tab non ci passa e per lo screen reader non cambia niente.</p>
+<ul>
+<li><strong>La barra degli strumenti</strong>, in cima alla finestra: tredici pulsanti con un'icona e una parola, per aprire subito Apri file, Separa gli stem, Versione, Mixer, Accordi del brano, Dizionario, Karaoke, Tablature, Metronomo, Registrazioni, Batteria, Esporta il brano e Impostazioni. Fermando il mouse su un pulsante si vedono il nome e la scorciatoia. I pulsanti Karaoke, Tablature, Registrazioni e Batteria restano premuti finché sei in quella schermata: ripremendoli torni al lettore. Se la finestra è stretta, i pulsanti vanno su due righe. Il pulsante Versione mostra la versione del brano che sta suonando (Originale o il nome della separazione): con un clic si apre l'elenco delle versioni, con quella in uso spuntata, e si sceglie quella che si vuole. Se il brano non ha stem separati, o è un MIDI, il pulsante è spento. La barra si toglie in Impostazioni, Generale.</li>
+<li><strong>La barra di stato</strong>, in fondo alla finestra: scrive l'ultimo messaggio del programma, anche quelli che hai scelto di sentire solo con un suono o di non sentire.</li>
+<li><strong>L'avanzamento dei lavori lunghi</strong>: mentre si separano gli stem, si prepara un banco di suoni o si cercano accordi e note, a destra della barra di stato si vedono il lavoro in corso, la percentuale e una barra che si riempie. La stessa barra si vede anche sul pulsante di Studio Player nella barra delle applicazioni.</li>
+</ul>
+
 <h3>Le altre finestre</h3>
 <p>Le finestre Metronomo, Mixer, Loop, Accordi, Note e Audio non bloccano il lettore: mentre sono aperte il brano continua e le scorciatoie del programma funzionano anche lì. Esc le chiude. Con <kbd>Alt+Tab</kbd> torni sul controllo dove eri.</p>
 <p><kbd>F1</kbd> dentro una di queste finestre apre la guida alle scorciatoie proprio sui tasti di quella finestra.</p>
@@ -535,7 +543,7 @@ h2 { margin-top: 2em; }
 <p>Gli stem si salvano nella cartella Dati\Stem, in una cartella con il nome del brano e della separazione. Il programma riconosce il brano dal suo contenuto, non dal nome: se copi Dati\Stem in un altro Studio Player, gli stem funzionano anche lì.</p>
 
 <h3>Ascoltare gli stem: le versioni</h3>
-<p>Ogni separazione è una <strong>versione</strong> del brano. <kbd>Alt+Maiusc+E</kbd> passa da una versione all'altra: l'originale e le versioni separate. Il brano riparte dal punto in cui eri, con velocità, tono e loop di prima.</p>
+<p>Ogni separazione è una <strong>versione</strong> del brano. <kbd>Alt+Maiusc+E</kbd> passa da una versione all'altra: l'originale e le versioni separate. Il brano riparte dal punto in cui eri, con velocità, tono e loop di prima. Chi usa il mouse può scegliere la versione anche dal pulsante Versione della barra degli strumenti (capitolo 2).</p>
 <p>Con una versione separata:</p>
 <ul>
 <li><kbd>Alt+1</kbd> fino a <kbd>Alt+8</kbd>: lo stem con quel numero muto o attivo;</li>
@@ -913,12 +921,13 @@ h2 { margin-top: 2em; }
 
 <h2 id="impostazioni">12. Le impostazioni del programma</h2>
 
-<p><kbd>Ctrl+virgola</kbd> apre le Impostazioni. A sinistra c'è l'elenco delle categorie: con le frecce scegli la categoria, con Tab entri nei suoi controlli. Le scelte valgono subito.</p>
+<p><kbd>Ctrl+virgola</kbd> apre le Impostazioni. A sinistra c'è l'elenco delle categorie: con le frecce scegli la categoria, con Tab entri nei suoi controlli. Le scelte valgono subito. Se una categoria ha più controlli di quanti ne entrano nella finestra, la parte destra scorre da sola mentre ti sposti con il Tab; chi vede la fa scorrere anche con la rotella del mouse o con la sua barra.</p>
 
 <h3>Generale</h3>
 <ul>
 <li><strong>Lingua</strong>: italiano, inglese, spagnolo, o come Windows. Vale alla chiusura della finestra.</li>
 <li><strong>Aspetto</strong>: moderno, con i colori di Studio Player, o classico di Windows. Con il contrasto elevato di Windows si usa sempre il classico.</li>
+<li><strong>Mostra la barra degli strumenti</strong>: i pulsanti in cima alla finestra principale, per chi usa il mouse (vedi il capitolo 2). Accesa di base.</li>
 <li><strong>Avvia insieme a Windows</strong>: Studio Player si apre da solo quando accendi il computer. Scrive solo una voce nel registro del tuo utente, che si toglie spegnendo la casella.</li>
 <li><strong>Se lo avvia Windows, aprilo ridotto</strong>: vale solo con la casella di prima accesa.</li>
 <li><strong>Avvia sempre ridotto</strong>.</li>
