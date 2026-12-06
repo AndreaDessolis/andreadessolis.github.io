@@ -424,7 +424,7 @@ PROGRAMMI = [
                 'Le uscite separate per il dal vivo: il metronomo e il conteggio solo in cuffia, e ogni stem o canale MIDI sulla sua uscita della scheda.',
                 'Le scalette: aggiungi i brani a una scaletta salvata dal menu contestuale, senza aprirla, esportala come testo da stampare o copiala con i brani su una chiavetta; la sfumatura tra un brano e l\'altro, da 1 a 12 secondi, anche con gli stem e i MIDI; e le Proprietà di ogni brano, con tutti i suoi dati e il testo, se c\'è.',
                 'Annunci a voce o con suoni riconoscibili, scorciatoie tutte modificabili, anche valide in tutto Windows, e aggiornamenti automatici, in italiano, inglese e spagnolo.',
-                'Comodo anche per chi vede: la barra degli strumenti per aprire subito le finestre principali e cambiare la versione del brano, la barra di stato con gli ultimi messaggi e l\'avanzamento della separazione degli stem e degli altri lavori lunghi.',
+                'Comodo anche per chi vede: la barra degli strumenti per aprire subito le finestre principali e cambiare la versione del brano, la barra di stato con gli ultimi messaggi e l\'avanzamento della separazione degli stem e degli altri lavori lunghi; nel karaoke i pulsanti sul testo grande, che si apre da solo quando parte la canzone, con il carattere, la grandezza e i colori che preferisci.',
             ],
             'en': [
                 'Independent speed and pitch: slow down without changing the pitch, change the pitch without changing the speed.',
@@ -450,7 +450,7 @@ PROGRAMMI = [
                 'Separate outputs for playing live: the metronome and count-in only in the headphones, and every stem or MIDI channel on its own output of the interface.',
                 'Playlists: add songs to a saved playlist from the context menu, without opening it, export it as text to print or copy it with its songs to a USB stick; the crossfade between tracks, from 1 to 12 seconds, also with stems and MIDI files; and the Properties of every song, with all its data and the lyrics, if there are any.',
                 'Announcements by voice or with recognizable sounds, fully customizable shortcuts, also working everywhere in Windows, and automatic updates, in Italian, English and Spanish.',
-                'Easy for sighted users too: the toolbar to open the main windows right away and switch the version of the song, and the status bar with the latest messages and the progress of stem separation and other long jobs.',
+                'Easy for sighted users too: the toolbar to open the main windows right away and switch the version of the song, and the status bar with the latest messages and the progress of stem separation and other long jobs; in karaoke, buttons on the big lyrics, which open by themselves when the song starts, with the font, size and colors you prefer.',
             ],
         },
     },
