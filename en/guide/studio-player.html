@@ -77,7 +77,7 @@ h2 { margin-top: 2em; }
 <p>The check at startup is turned off in Settings, General, "Check for updates at startup".</p>
 
 <h3>The license</h3>
-<p>Studio Player is free, for personal use and for work, and is downloaded only from the official website. The full license is in the Documenti (documents) folder (Licenza.txt, in English License.txt, in Spanish Licencia.txt), with the privacy section: the program sends nothing to the author and connects to the internet only for updates, to download the stem engine, its models and the sound banks, and when you use Contact me. The components by other authors and their licenses are in the file Licenze.html, in the same folder.</p>
+<p>Studio Player is free, for personal use and for work, and is downloaded only from the official website. The full license is in the Documenti (documents) folder (Licenza.txt, in English License.txt, in Spanish Licencia.txt), with the privacy section: the program sends nothing to the author and connects to the internet only for updates, for the radio stations you open, for karaoke lyrics if you allow it, to download the stem engine, its models and the sound banks, and when you use Contact me. The components by other authors and their licenses are in the file Licenze.html, in the same folder.</p>
 
 <h3>Formats</h3>
 <p>Audio: MP3, FLAC, WAV, AIFF, M4A and AAC, OGG, Opus, WMA, ALAC, APE, WavPack, MKA, AC3, DTS and MPC. MIDI: MID, MIDI, KAR (karaoke) and RMI. Video: MP4, M4V, MKV, WebM, AVI, MOV, WMV, FLV, MPG and MPEG, TS and 3GP.</p>
@@ -154,6 +154,7 @@ h2 { margin-top: 2em; }
 <li><kbd>Alt+Shift+O</kbd>, Add files: the files are added at the end of the list.</li>
 <li><kbd>Ctrl+Shift+C</kbd>, Open folder: all the tracks in the folder, including subfolders, replace the list.</li>
 <li><kbd>Alt+Shift+C</kbd>, Add folder: the tracks in the folder are added at the end.</li>
+<li><kbd>Ctrl+Alt+O</kbd>, Open internet address: type or paste the address of a radio station (see Radio stations below).</li>
 </ul>
 <p>The same file never goes into the list twice. The list remembers itself: the next time you open the program you find it as it was (you can change this in Settings, Playlist).</p>
 
@@ -171,8 +172,20 @@ h2 { margin-top: 2em; }
 <p>By default, playlists are opened and saved in the <strong>Scalette</strong> (playlists) folder, inside the program's Dati folder; the program creates it the first time. You can choose another one in Settings, Playlist category.</p>
 <p>When you open or save a playlist, its name goes into the window title, for example "Andrea - Studio Player"; when you clear the list it goes back to "Studio Player". In Settings, Playlist category, you choose whether the name goes before or after, or not at all.</p>
 <p>If you change the open playlist (you add, remove, move or reorder tracks) and then open another playlist in place of the list, open files in place of the list, clear the list or exit the program, Studio Player asks whether to save the changes: Yes saves them, No goes on without saving them, Cancel does nothing. If you put the tracks back as they were, it does not ask.</p>
-<p>Studio Player also opens playlists made with other players, including the "file:///" addresses that some programs write. Internet addresses (radio and streams) are skipped.</p>
+<p>Studio Player also opens playlists made with other players, including the "file:///" addresses that some programs write. If they contain the addresses of radio stations, these go into the list like tracks (see Radio stations below).</p>
 <p>A reopened playlist picks up from the track you had reached, even if you have reordered it in the meantime.</p>
+
+<h3>Radio stations</h3>
+<p>Studio Player also plays radio stations and other internet streams. There are two ways to open them:</p>
+<ul>
+<li>with an M3U or M3U8 file that contains the address of the station, like the ones you download from radio websites: you open it with <kbd>Ctrl+O</kbd> or from File Explorer, with Open with. If the file contains only one station, it starts right away; if there are more, or there are tracks too, it opens as a playlist;</li>
+<li>with <kbd>Ctrl+Alt+O</kbd>, Open internet address, in the File menu: type or paste the address and press Enter. It works as when you open a track from Windows: it replaces the list or is added to it, as you chose in Settings.</li>
+</ul>
+<p>You need the address of the stream, not the one of the website page. The station stays in the list like a track, and you can save it in a playlist, on its own or together with tracks.</p>
+<p>The name in the list is the one written in the M3U file; if there is none, the one sent by the station; otherwise the name of the file or the address. Some stations send their name only together with the first song. To give a station the name you want, choose <strong>Rename station</strong> in the list's context menu; if you leave the field empty, the original name comes back.</p>
+<p>If the station broadcasts it, Studio Player also tells you what is on air: you hear it with <kbd>Ctrl+T</kbd>, together with the name of the station and how long you have been listening, and you find it in the window title and in the Windows media controls. In Settings, Playlist category, you can have the song announced every time it changes. Not all stations send the title, and some send a slogan or the word advertising.</p>
+<p>After a pause the station resumes live, not from where you had stopped it. If the connection drops, Studio Player says so and keeps trying by itself for about a minute; if it does not succeed, it stops and explains why.</p>
+<p>With a radio station you can use the volume, the equalizer, the effects and the metronome with the BPM you choose. There is no moving around, speed and pitch, loops, markers, stems, chords, notes, recordings, editors or export: the program says that it is not available with a radio station. When you enter karaoke, the station stops. The same goes for an audio file opened from its internet address: to study it, download it and open it from the computer.</p>
 
 <h3>Putting things in order</h3>
 <ul>
@@ -205,6 +218,7 @@ h2 { margin-top: 2em; }
 <ul>
 <li><strong>Add to playlist</strong>: the list of your saved playlists (the ones in the playlists folder and the recent ones). Choose one and the tracks go to the end, without opening it; the ones already there are not added twice, and the program tells you how it went. The playlist open at that moment is not there, because its tracks are already in the list. At the bottom, <strong>New playlist</strong> creates a playlist with only the selected tracks, leaving the list as it is. The playlist file is not rewritten: only the new lines are added, and everything that was there stays as it was.</li>
 <li><strong>Play</strong>, <strong>Play after</strong> and <strong>Open the track's folder</strong>.</li>
+<li><strong>Rename station</strong>: only on radio stations, in place of the items that do not concern them.</li>
 <li><strong>Separate the stems</strong>: queues the separation of the selected tracks (see the chapter on stems).</li>
 <li><strong>Find the lyrics and time them</strong>: for the selected tracks that already have the vocals separated, it searches for the lyrics (on the computer and, if you allow it in karaoke with Search for lyrics on the internet, on LRCLIB) and times them with the precise aligner, in the background, one track at a time and never together with a separation. Since the lyrics are then re-timed on the vocals, on the internet even those of a recording a little longer or shorter than yours (up to 30 seconds) are fine, and the search is redone even if a few days earlier it had found nothing. At the start you hear how many tracks are queued; at the end the summary: how many timed, how many already ready, how many with no lyrics found, how many without separated vocals. <kbd>Ctrl+Shift+E</kbd> also says how many lyrics are left. From then on the lyrics are read in time even outside karaoke. If the precise aligner is not turned on, the program first asks you to turn it on, because it downloads one model per language.</li>
 <li><strong>Remove from the list</strong>: like <kbd>Del</kbd>, with the question.</li>
@@ -666,7 +680,7 @@ h2 { margin-top: 2em; }
 
 <h3>Tuner</h3>
 <p><kbd>Ctrl+U</kbd> enters and leaves the tuner (also from the Study menu). When you enter, the music stops and the program listens to the input chosen in Settings, Audio devices category: the microphone or the audio interface, with its channel.</p>
-<p>Play a string and you hear a small tick: on the left if it is flat, on the right if it is sharp, further to the side the further off you are; in the center when you are close. When it stays in tune for half a second, within the chosen precision (2 cents by default), you hear the confirmation sound and the tick stops; it starts again if the note moves or if you pluck again. What it says and the confirmation sound are chosen in Settings, Announcements category, Study group: "Tuner: the string or note recognized" (voice by default) and "Tuner: string in tune" (sound by default). Precision, reference A and volumes are in the Tuner category of Settings.</p>
+<p>Play a string and you hear a small tick: on the left if it is flat, on the right if it is sharp, further to the side the further off you are; in the center when you are there. The tick also changes pitch: lower if the string is flat, higher if it is sharp. If you prefer another kind of guide, you choose it in Settings, Tuner category, Guide sounds. When it stays in tune for half a second, within the chosen precision (2 cents by default), you hear the confirmation sound and the tick stops; it starts again if the note moves or if you pluck again. What it says and the confirmation sound are chosen in Settings, Announcements category, Study group: "Tuner: the string or note recognized" (voice by default) and "Tuner: string in tune" (sound by default). Precision, reference A, guide sounds and volumes are in the Tuner category of Settings.</p>
 <p>The <kbd>Tab</kbd> cycle has three stops: the Tuner, where the keys below work; the Tuning; the String.</p>
 <ul>
 <li><strong>Tuning</strong>: standard guitar, Drop D, half step and whole step down, Drop C, DADGAD, Open G, D and E, 7-string guitar, 4- and 5-string bass, ukulele. If you have opened a tablature in the session, the tuning of its track is there too. The first item is <strong>chromatic</strong>: any note, for any instrument or for the voice. The program remembers the last choice.</li>
@@ -940,7 +954,7 @@ h2 { margin-top: 2em; }
 <p><strong>Check for updates at startup</strong>: on by default (see "Updates", in the first chapter).</p>
 <p>Below there are two buttons for the <strong>backup</strong>:</p>
 <ul>
-<li><strong>Save a backup...</strong>: saves in a single file, wherever you want, the settings, the memory of the tracks (markers, loops, mixer, speed and everything else), the list and the recent playlists. Stems and MIDI banks are not included, because they are too big: for those, copy the Dati folder.</li>
+<li><strong>Save a backup...</strong>: saves in a single file, wherever you want, the settings, the memory of the tracks (markers, loops, mixer, speed and everything else), the list, the recent playlists and the names of the radio stations. Stems and MIDI banks are not included, because they are too big: for those, copy the Dati folder.</li>
 <li><strong>Restore from a backup...</strong>: puts everything back as it was in the backup and restarts Studio Player. What you had before is not lost: it stays in a "Before the restore" backup in the Dati folder, which you can restore in turn. It cannot be done while a stem separation is in progress.</li>
 </ul>
 <p>The icon in the notification area tells you the track that is playing. Enter, or a double click, brings the window back up. Its menu (Applications, or right click) has: Show Studio Player, Pause and Stop (or Play, if no track is playing), Next and Previous track, and Exit. In Windows, you reach the notification area with <kbd>Windows+B</kbd>.</p>
@@ -1000,6 +1014,7 @@ h2 { margin-top: 2em; }
 <li><strong>Crossfade shape</strong>: constant volume (the volume does not dip halfway through the change) or linear.</li>
 <li><strong>Skip the silence at the start and end of tracks</strong>.</li>
 <li><strong>10 seconds before the end, tell me the next track</strong>.</li>
+<li><strong>With a radio station, tell me the song when it changes</strong>: if the station sends the titles. It is off by default.</li>
 <li><strong>Show the duration in the track's row</strong>.</li>
 <li><strong>Show the format in the track's row</strong>: MP3, WAV, FLAC, MIDI and so on. It is off by default.</li>
 <li><strong>Show in the row whether the track has stems and lyrics</strong>: at the end of the row "stems", if the track has at least one finished separation, and "lyrics", if it has lyrics that are read in time even outside karaoke. To know this, the program recognizes each track by its content, in the background: the first time the words arrive after a moment, then it remembers it until the file changes. It is off by default.</li>
@@ -1035,6 +1050,15 @@ h2 { margin-top: 2em; }
 <ul>
 <li><strong>Precision for the confirmation sound</strong>: very precise (1 cent), precise (2 cents, the default) or normal (3 cents). Very precise works well with the audio interface in a quiet place; with the computer's microphone, normal is better.</li>
 <li><strong>Reference A</strong>: from 430 to 450 Hz; the standard is 440.</li>
+<li><strong>Guide sounds</strong>: how the tick tells you whether the string is flat or sharp.
+<ul>
+<li><strong>Sides only</strong>: on the left if it is flat, on the right if it is sharp, always with the same pitch.</li>
+<li><strong>Sides and gradual pitch</strong>: the tick also becomes lower if it is flat and higher if it is sharp, little by little.</li>
+<li><strong>Sides and stepped pitch</strong> (the default): like the previous one, but the difference in pitch is clear even when you are close.</li>
+<li><strong>Sides, stepped pitch and rhythm</strong>: in addition, the ticks get faster as you get closer.</li>
+<li><strong>Pitch only</strong>: the tick always stays in the center and only the pitch changes. It suits a single speaker, or hearing in one ear only.</li>
+</ul></li>
+<li><strong>Listen to an example</strong>: you hear the chosen guide sounds, first with a flat string that reaches the right note, then with a sharp one.</li>
 <li><strong>Sound of the reference note</strong> (Space): with harmonics, which can be heard well even on the bass strings, or pure.</li>
 <li><strong>Volume of the tick and the reference note</strong>.</li>
 <li><strong>When entering, if a tablature is open, use its tuning</strong>: on by default.</li>

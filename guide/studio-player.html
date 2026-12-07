@@ -77,7 +77,7 @@ h2 { margin-top: 2em; }
 <p>Il controllo all'avvio si spegne in Impostazioni, Generale, "Controlla se ci sono aggiornamenti all'avvio".</p>
 
 <h3>La licenza</h3>
-<p>Studio Player è gratuito, per uso personale e per lavoro, e si scarica solo dal sito ufficiale. La licenza completa è nella cartella Documenti (Licenza.txt, in inglese License.txt, in spagnolo Licencia.txt), con la parte sulla privacy: il programma non manda niente all'autore e si collega a internet solo per gli aggiornamenti, per scaricare il motore stem, i suoi modelli e i banchi di suoni, e quando usi Contattami. I componenti di altri autori e le loro licenze sono nel file Licenze.html, nella stessa cartella.</p>
+<p>Studio Player è gratuito, per uso personale e per lavoro, e si scarica solo dal sito ufficiale. La licenza completa è nella cartella Documenti (Licenza.txt, in inglese License.txt, in spagnolo Licencia.txt), con la parte sulla privacy: il programma non manda niente all'autore e si collega a internet solo per gli aggiornamenti, per le radio che apri tu, per i testi del karaoke se lo permetti, per scaricare il motore stem, i suoi modelli e i banchi di suoni, e quando usi Contattami. I componenti di altri autori e le loro licenze sono nel file Licenze.html, nella stessa cartella.</p>
 
 <h3>I formati</h3>
 <p>Audio: MP3, FLAC, WAV, AIFF, M4A e AAC, OGG, Opus, WMA, ALAC, APE, WavPack, MKA, AC3, DTS e MPC. MIDI: MID, MIDI, KAR (karaoke) e RMI. Video: MP4, M4V, MKV, WebM, AVI, MOV, WMV, FLV, MPG e MPEG, TS e 3GP.</p>
@@ -154,6 +154,7 @@ h2 { margin-top: 2em; }
 <li><kbd>Alt+Maiusc+O</kbd>, Aggiungi file: i file si aggiungono in fondo alla lista.</li>
 <li><kbd>Ctrl+Maiusc+C</kbd>, Apri cartella: tutti i brani della cartella, anche nelle sottocartelle, prendono il posto della lista.</li>
 <li><kbd>Alt+Maiusc+C</kbd>, Aggiungi cartella: i brani della cartella si aggiungono in fondo.</li>
+<li><kbd>Ctrl+Alt+O</kbd>, Apri indirizzo internet: scrivi o incolla l'indirizzo di una radio (vedi più sotto, Le radio).</li>
 </ul>
 <p>Lo stesso file non entra mai due volte nella lista. La lista si ricorda da sola: alla prossima apertura del programma la ritrovi com'era (si può cambiare in Impostazioni, Scaletta).</p>
 
@@ -171,8 +172,20 @@ h2 { margin-top: 2em; }
 <p>Le scalette si aprono e si salvano di partenza nella cartella <strong>Scalette</strong>, dentro la cartella Dati del programma; il programma la crea la prima volta. Puoi sceglierne un'altra in Impostazioni, categoria Scaletta.</p>
 <p>Quando apri o salvi una scaletta, il suo nome va nel titolo della finestra, per esempio "Andrea - Studio Player"; svuotando la lista torna "Studio Player". In Impostazioni, categoria Scaletta, scegli se il nome va prima o dopo, o se non va.</p>
 <p>Se cambi la scaletta aperta (aggiungi, togli, sposti o riordini dei brani) e poi apri un'altra scaletta al posto della lista, apri dei file al posto della lista, svuoti la lista o esci dal programma, Studio Player ti chiede se salvare le modifiche: Sì le salva, No va avanti senza salvarle, Annulla non fa niente. Se rimetti i brani com'erano, non chiede.</p>
-<p>Studio Player apre anche le scalette fatte con altri lettori, compresi gli indirizzi "file:///" che scrivono alcuni programmi. Gli indirizzi internet (radio e flussi) vengono saltati.</p>
+<p>Studio Player apre anche le scalette fatte con altri lettori, compresi gli indirizzi "file:///" che scrivono alcuni programmi. Se dentro ci sono indirizzi di radio, entrano nella lista come i brani (vedi più sotto, Le radio).</p>
 <p>Una scaletta riaperta riprende dal brano a cui eri arrivato, anche se nel frattempo l'hai riordinata.</p>
+
+<h3>Le radio</h3>
+<p>Studio Player riproduce anche le radio e gli altri flussi da internet. Si aprono in due modi:</p>
+<ul>
+<li>con un file M3U o M3U8 che contiene l'indirizzo della radio, come quelli che si scaricano dai siti delle radio: lo apri con <kbd>Ctrl+O</kbd> o da Esplora risorse, con Apri con. Se nel file c'è solo una radio, parte subito; se ce ne sono di più, o ci sono anche dei brani, si apre come una scaletta;</li>
+<li>con <kbd>Ctrl+Alt+O</kbd>, Apri indirizzo internet, nel menu File: scrivi o incolla l'indirizzo e premi Invio. Va come quando apri un brano da Windows: prende il posto della lista o si aggiunge, come hai scelto nelle Impostazioni.</li>
+</ul>
+<p>Serve l'indirizzo della trasmissione, non quello della pagina del sito. La radio resta nella lista come un brano, e puoi salvarla in una scaletta, da sola o insieme ai brani.</p>
+<p>Il nome nella lista è quello scritto nel file M3U; se non c'è, quello che manda la radio; altrimenti il nome del file o l'indirizzo. Alcune radio mandano il nome solo insieme alla prima canzone. Per dare a una radio il nome che vuoi, nel menu contestuale della lista scegli <strong>Rinomina radio</strong>; se lasci il campo vuoto torna il nome originale.</p>
+<p>Se la radio lo trasmette, Studio Player ti dice anche che cosa va in onda: lo senti con <kbd>Ctrl+T</kbd>, insieme al nome della radio e a quanto tempo l'hai ascoltata, e lo trovi nel titolo della finestra e nei controlli multimediali di Windows. In Impostazioni, categoria Scaletta, puoi farti dire la canzone ogni volta che cambia. Non tutte le radio mandano il titolo, e alcune mandano uno slogan o la parola pubblicità.</p>
+<p>Dopo una pausa la radio riprende dalla diretta, non da dove l'avevi fermata. Se il collegamento cade, Studio Player lo dice e riprova da solo per circa un minuto; se non ci riesce si ferma e ti spiega perché.</p>
+<p>Con una radio funzionano il volume, l'equalizzatore, gli effetti e il metronomo con i BPM scelti da te. Non ci sono spostamento, velocità e tono, loop, marcatori, stem, accordi, note, registrazioni, editor ed esportazione: il programma ti dice "Non disponibile con una radio". Entrando nel karaoke la radio si ferma. Lo stesso vale per un file audio aperto dal suo indirizzo internet: per studiarlo, scaricalo e aprilo dal computer.</p>
 
 <h3>Mettere in ordine</h3>
 <ul>
@@ -205,6 +218,7 @@ h2 { margin-top: 2em; }
 <ul>
 <li><strong>Aggiungi alla scaletta</strong>: l'elenco delle tue scalette salvate (quelle nella cartella delle scalette e le recenti). Scegline una e i brani vanno in fondo, senza aprirla; quelli che c'erano già non si aggiungono due volte, e il programma ti dice com'è andata. La scaletta aperta in quel momento non c'è, perché i suoi brani sono già nella lista. In fondo, <strong>Nuova scaletta</strong> crea una scaletta con i soli brani scelti, lasciando la lista com'è. Il file della scaletta non si riscrive: si aggiungono solo le righe nuove, e tutto quello che c'era resta com'era.</li>
 <li><strong>Riproduci</strong>, <strong>Suona dopo</strong> e <strong>Apri la cartella del brano</strong>.</li>
+<li><strong>Rinomina radio</strong>: solo sulle radio, al posto delle voci che non le riguardano.</li>
 <li><strong>Separa gli stem</strong>: mette in coda la separazione dei brani scelti (vedi il capitolo sugli stem).</li>
 <li><strong>Cerca il testo e mettilo a tempo</strong>: per i brani scelti che hanno già la voce separata, cerca il testo (sul computer e, se lo permetti nel karaoke con Cerca i testi su internet, su LRCLIB) e lo mette a tempo con l'allineatore preciso, in sottofondo, un brano alla volta e mai insieme a una separazione. Visto che poi il testo si rimette a tempo sulla voce, su internet va bene anche quello di una registrazione un po' più lunga o più corta della tua (fino a 30 secondi), e la ricerca si rifà anche se pochi giorni prima non aveva trovato niente. All'inizio senti quanti brani sono in coda; alla fine il riepilogo: quanti messi a tempo, quanti già pronti, quanti senza testo trovato, quanti senza voce separata. <kbd>Ctrl+Maiusc+E</kbd> dice anche quanti testi restano. Da quel momento il testo si legge a tempo anche fuori dal karaoke. Se l'allineatore preciso non è acceso, il programma prima ti chiede di accenderlo, perché scarica un modello per lingua.</li>
 <li><strong>Togli dalla lista</strong>: come <kbd>Canc</kbd>, con la domanda.</li>
@@ -666,7 +680,7 @@ h2 { margin-top: 2em; }
 
 <h3>Accordatore</h3>
 <p><kbd>Ctrl+U</kbd> entra ed esce dall'accordatore (anche dal menu Studio). Entrando la musica si ferma e il programma ascolta l'ingresso scelto in Impostazioni, categoria Dispositivi audio: il microfono o la scheda audio, con il suo canale.</p>
-<p>Suona una corda e senti un piccolo tic: a sinistra se è calante, a destra se è crescente, tanto più di lato quanto più sei lontano; al centro quando sei vicino. Quando resta intonata per mezzo secondo, entro la precisione scelta (di partenza 2 cent), senti il suono di conferma e il tic si ferma; riparte se la nota si sposta o se pizzichi di nuovo. Quello che dice e il suono di conferma si scelgono in Impostazioni, categoria Annunci, gruppo Studio: "Accordatore: la corda o la nota riconosciuta" (di partenza la voce) e "Accordatore: corda intonata" (di partenza il suono). Precisione, La di riferimento e volumi sono nella categoria Accordatore delle Impostazioni.</p>
+<p>Suona una corda e senti un piccolo tic: a sinistra se è calante, a destra se è crescente, tanto più di lato quanto più sei lontano; al centro quando ci sei. Il tic cambia anche tono: più grave se la corda è calante, più acuto se è crescente. Se preferisci un'altra guida, la scegli in Impostazioni, categoria Accordatore, Suoni guida. Quando resta intonata per mezzo secondo, entro la precisione scelta (di partenza 2 cent), senti il suono di conferma e il tic si ferma; riparte se la nota si sposta o se pizzichi di nuovo. Quello che dice e il suono di conferma si scelgono in Impostazioni, categoria Annunci, gruppo Studio: "Accordatore: la corda o la nota riconosciuta" (di partenza la voce) e "Accordatore: corda intonata" (di partenza il suono). Precisione, La di riferimento, suoni guida e volumi sono nella categoria Accordatore delle Impostazioni.</p>
 <p>Il giro di <kbd>Tab</kbd> ha tre fermate: l'Accordatore, dove valgono i tasti qui sotto; l'Accordatura; la Corda.</p>
 <ul>
 <li><strong>Accordatura</strong>: chitarra standard, Drop D, mezzo tono e un tono sotto, Drop C, DADGAD, Open G, D ed E, chitarra a 7 corde, basso a 4 e a 5 corde, ukulele. Se nella sessione hai aperto una tablatura, c'è anche l'accordatura della sua traccia. La prima voce è il <strong>cromatico</strong>: qualsiasi nota, per qualsiasi strumento o per la voce. Il programma ricorda l'ultima scelta.</li>
@@ -940,7 +954,7 @@ h2 { margin-top: 2em; }
 <p><strong>Controlla se ci sono aggiornamenti all'avvio</strong>: accesa di base (vedi "Gli aggiornamenti", nel primo capitolo).</p>
 <p>Sotto ci sono due pulsanti per la <strong>copia di sicurezza</strong>:</p>
 <ul>
-<li><strong>Salva una copia di sicurezza...</strong>: salva in un file solo, dove vuoi tu, le impostazioni, la memoria dei brani (marcatori, loop, mixer, velocità e tutto il resto), la lista e le scalette recenti. Gli stem e i banchi MIDI non ci sono, perché sono troppo grandi: per quelli copia la cartella Dati.</li>
+<li><strong>Salva una copia di sicurezza...</strong>: salva in un file solo, dove vuoi tu, le impostazioni, la memoria dei brani (marcatori, loop, mixer, velocità e tutto il resto), la lista, le scalette recenti e i nomi delle radio. Gli stem e i banchi MIDI non ci sono, perché sono troppo grandi: per quelli copia la cartella Dati.</li>
 <li><strong>Ripristina da una copia di sicurezza...</strong>: rimette tutto come nella copia e riavvia Studio Player. Quello che avevi prima non si perde: resta in una copia "Prima del ripristino" nella cartella Dati, che puoi ripristinare a sua volta. Non si può fare mentre una separazione degli stem è in corso.</li>
 </ul>
 <p>L'icona nell'area di notifica dice il brano che suona. Invio, o il doppio clic, riporta su la finestra. Il suo menu (Applicazioni, o il clic destro) ha: Mostra Studio Player, Pausa e Ferma (o Riproduci, se nessun brano suona), Brano successivo e precedente, ed Esci. In Windows, l'area di notifica si raggiunge con <kbd>Windows+B</kbd>.</p>
@@ -1000,6 +1014,7 @@ h2 { margin-top: 2em; }
 <li><strong>Forma della sfumatura</strong>: a volume costante (a metà del passaggio il volume non cala) o lineare.</li>
 <li><strong>Salta il silenzio all'inizio e alla fine dei brani</strong>.</li>
 <li><strong>A 10 secondi dalla fine, dimmi il brano dopo</strong>.</li>
+<li><strong>Con una radio, dimmi la canzone quando cambia</strong>: se la radio manda i titoli. Di partenza è spenta.</li>
 <li><strong>Mostra la durata nella riga del brano</strong>.</li>
 <li><strong>Mostra il formato nella riga del brano</strong>: MP3, WAV, FLAC, MIDI e così via. Di partenza è spenta.</li>
 <li><strong>Mostra nella riga se il brano ha stem e testo</strong>: in fondo alla riga "stem", se il brano ha almeno una separazione pronta, e "testo", se ha un testo che si legge a tempo anche fuori dal karaoke. Per saperlo il programma riconosce ogni brano dal contenuto, in sottofondo: la prima volta le parole arrivano dopo qualche istante, poi se lo ricorda finché il file non cambia. Di partenza è spenta.</li>
@@ -1035,6 +1050,15 @@ h2 { margin-top: 2em; }
 <ul>
 <li><strong>Precisione per il suono di conferma</strong>: molto preciso (1 cent), preciso (2 cent, di partenza) o normale (3 cent). Molto preciso va bene con la scheda audio in un posto silenzioso; con il microfono del computer è meglio normale.</li>
 <li><strong>La di riferimento</strong>: da 430 a 450 Hz; lo standard è 440.</li>
+<li><strong>Suoni guida</strong>: come il tic ti fa capire se la corda è calante o crescente.
+<ul>
+<li><strong>Solo lati</strong>: a sinistra se è calante, a destra se è crescente, sempre con lo stesso tono.</li>
+<li><strong>Lati e tono graduale</strong>: il tic diventa anche più grave se è calante e più acuto se è crescente, poco per volta.</li>
+<li><strong>Lati e tono con scalino</strong> (di partenza): come il precedente, ma la differenza di tono si sente bene anche quando manca poco.</li>
+<li><strong>Lati, tono con scalino e ritmo</strong>: in più i tic sono più veloci man mano che ti avvicini.</li>
+<li><strong>Solo tono</strong>: il tic resta sempre al centro e cambia solo il tono. Va bene con una cassa sola o se senti da un orecchio solo.</li>
+</ul></li>
+<li><strong>Ascolta un esempio</strong>: senti i suoni guida scelti, prima con una corda calante che arriva a essere intonata, poi con una crescente.</li>
 <li><strong>Suono della nota di riferimento</strong> (Spazio): con armoniche, che si sente bene anche sulle corde del basso, oppure puro.</li>
 <li><strong>Volume del tic e della nota di riferimento</strong>.</li>
 <li><strong>Entrando, se c'è una tablatura aperta, usa la sua accordatura</strong>: accesa di partenza.</li>
