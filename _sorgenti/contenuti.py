@@ -229,8 +229,8 @@ PROGRAMMI = [
             'en': 'YouTube made simple and accessible: search, listen to, watch and download videos with your screen reader.',
         },
         'breve': {
-            'it': 'YouTube accessibile: ricerca, canali, playlist, lettore, download e raccolte.',
-            'en': 'Accessible YouTube: search, channels, playlists, player, downloads and collections.',
+            'it': 'YouTube accessibile: ricerca, canali, playlist, lettore, download e raccolte. E le radio di tutto il mondo.',
+            'en': 'Accessible YouTube: search, channels, playlists, player, downloads and collections. Plus radio stations from all over the world.',
         },
         'introduzione': {
             'it': [
@@ -258,6 +258,7 @@ PROGRAMMI = [
                 'La scheda di ogni video, con la descrizione e i capitoli da cui farlo partire.',
                 'Download di video e audio in tanti formati (MP3, M4A, Opus, FLAC, MP4, MKV e il formato originale), anche di playlist e canali interi.',
                 'Le raccolte: i tuoi elenchi di video, canali e playlist, ognuno con il nome che vuoi.',
+                'Le radio di tutto il mondo, nella stessa finestra: ricerca per nome, paese, genere e lingua, preferiti divisi in gruppi, radio recenti, e la canzone in onda da cercare subito su YouTube.',
                 'Annunci a voce o con suoni, a scelta, e scorciatoie tutte modificabili.',
                 'Aggiornamenti automatici, e in italiano, inglese e spagnolo.',
             ],
@@ -270,6 +271,7 @@ PROGRAMMI = [
                 'The details of every video, with the description and the chapters to start it from.',
                 'Video and audio downloads in many formats (MP3, M4A, Opus, FLAC, MP4, MKV and the original format), whole playlists and channels too.',
                 'Collections: your own lists of videos, channels and playlists, each with the name you want.',
+                'Radio stations from all over the world, in the same window: search by name, country, genre and language, favorites sorted into groups, recent stations, and the song on air to look up on YouTube right away.',
                 'Announcements by voice or with sounds, as you choose, and fully customizable shortcuts.',
                 'Automatic updates, in Italian, English and Spanish.',
             ],

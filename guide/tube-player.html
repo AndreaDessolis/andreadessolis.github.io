@@ -39,12 +39,14 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><a href="#scorciatoie">Tutte le scorciatoie</a></li>
 <li><a href="#problemi">Problemi e domande</a></li>
 <li><a href="#ia">L'intelligenza artificiale</a></li>
+<li><a href="#radio">Le radio</a></li>
 </ol>
 
 <h2 id="cominciare">1. Cos'è Tube Player e come si comincia</h2>
 
 <h3>Che cos'è</h3>
 <p>Tube Player è un programma tutto accessibile per usare YouTube con NVDA o JAWS: cerchi video, canali e playlist, li ascolti o li guardi con un lettore fatto di pulsanti veri, li scarichi in tanti formati e ti tieni le cose che ti piacciono in raccolte fatte da te. Niente pagine web da esplorare: un elenco di risultati e i tasti di Windows che conosci già.</p>
+<p>Con <kbd>Ctrl+W</kbd> la stessa finestra passa alle radio di tutto il mondo: vedi <a href="#radio">Le radio</a>.</p>
 <p>Tube Player non è un programma di YouTube né di Google: è un programma indipendente che legge le pagine pubbliche di YouTube. Non serve un account.</p>
 
 <h3>Cosa serve</h3>
@@ -77,7 +79,8 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>l'elenco</strong>: i risultati della ricerca, oppure quello che c'è nel canale, nella playlist o nella raccolta in cui sei. Il suo nome dice dove sei, per esempio "Video per: musica rilassante" o "Raccolta: Documentari";</li>
 <li><strong>i pulsanti</strong> sotto l'elenco, solo quando servono: "Torna a..." (che dice dove ti riporta) e i comandi delle raccolte.</li>
 </ol>
-<p>In alto c'è la barra dei menu (<kbd>Alt</kbd>): File, Vai, Raccolte, Riproduzione, Aiuto. Ogni voce dei menu dice anche la sua scorciatoia, e i menu mostrano solo le voci che si possono usare in quel momento. Il tasto <kbd>Applicazioni</kbd> (o <kbd>Maiusc+F10</kbd>) su una riga dell'elenco apre il menu con tutti i comandi di quella riga.</p>
+<p>Nelle raccolte, nella cronologia e nei canali seguiti la ricerca e le sue caselle non ci sono: il Tab va solo tra l'elenco e i pulsanti. <kbd>Ctrl+F</kbd> ti riporta alla ricerca.</p>
+<p>In alto c'è la barra dei menu (<kbd>Alt</kbd>): File, Vai, Raccolte, Seguiti, Riproduzione, Aiuto (tra le radio, Preferiti al posto di Raccolte e Seguiti). Ogni voce dei menu dice anche la sua scorciatoia, e i menu mostrano solo le voci che si possono usare in quel momento. Il tasto <kbd>Applicazioni</kbd> (o <kbd>Maiusc+F10</kbd>) su una riga dell'elenco apre il menu con tutti i comandi di quella riga.</p>
 
 <h3>Uscire</h3>
 <p>File, Esci, oppure <kbd>Ctrl+Q</kbd> o <kbd>Alt+F4</kbd>. Se ci sono download in corso o in coda, Tube Player chiede prima se uscire lo stesso: uscendo, i download si interrompono.</p>
@@ -333,7 +336,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 
 <h2 id="link">9. I link</h2>
 <ul>
-<li><kbd>Ctrl+L</kbd> (menu File, Apri link YouTube): incolla un link di YouTube che ti hanno mandato e premi Invio. Se negli appunti c'è già un link di YouTube, il campo è già riempito.</li>
+<li><kbd>Ctrl+L</kbd> (menu File, Apri link YouTube): incolla un link di YouTube che ti hanno mandato e premi Invio. Se negli appunti c'è già un link di YouTube, il campo è già riempito. Tra le radio, lo stesso tasto apre l'<a href="#radio">indirizzo di una radio</a>.</li>
 <li><kbd>Ctrl+C</kbd> sull'elenco: copia il link del risultato scelto, da mandare a chi vuoi.</li>
 <li><kbd>Ctrl+B</kbd> sull'elenco: apre il risultato nel browser.</li>
 </ul>
@@ -462,10 +465,10 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <h3>Riprendi da dove eri rimasto</h3>
 <p>Se riapri un video che avevi lasciato a metà, riparte da dove ti eri fermato e la voce lo dice: "In riproduzione: titolo. Riprende da 12:34". Per ricominciarlo dall'inizio premi <kbd>Alt+Inizio</kbd>. Succede solo se ti eri fermato dopo almeno 30 secondi e non negli ultimi 30 (un video quasi finito riparte dall'inizio), e non quando scegli tu un punto (un capitolo, un minuto nei commenti o nella trascrizione). Vale anche nella riproduzione continua e con i link aperti con <kbd>Ctrl+L</kbd>. Si spegne con la casella "Riprendi i video da dove eri rimasto" in Impostazioni, Riproduzione.</p>
 
-<p>Un video entra nella cronologia quando parte davvero; il punto in cui ti fermi si scrive quando fermi il video, ne fai partire un altro o chiudi il programma. La cronologia sta nel file cronologia.json, nella cartella Dati. Se non la vuoi, togli la casella "Ricorda i video guardati" in Impostazioni, Riproduzione: i video non si aggiungono più (quelli già presenti restano finché non li cancelli).</p>
+<p>Un video entra nella cronologia quando parte davvero; il punto in cui ti fermi si scrive quando fermi il video, ne fai partire un altro o chiudi il programma. La cronologia sta nel file cronologia.json, nella cartella Dati. Se non la vuoi, togli la casella "Ricorda i video guardati e le radio ascoltate" in Impostazioni, Riproduzione: i video non si aggiungono più (quelli già presenti restano finché non li cancelli).</p>
 
 <h2 id="dati">14. Portare i dati su un altro computer</h2>
-<p>Tutto quello che Tube Player ricorda sta nella cartella Dati: le impostazioni (anche le scorciatoie e gli annunci), le raccolte, i canali seguiti e la cronologia con i punti in cui ti eri fermato. Per portarlo su un altro computer, o tenerne una copia:</p>
+<p>Tutto quello che Tube Player ricorda sta nella cartella Dati: le impostazioni (anche le scorciatoie e gli annunci), le raccolte, i canali seguiti, la cronologia con i punti in cui ti eri fermato e le radio preferite. Per portarlo su un altro computer, o tenerne una copia:</p>
 <ul>
 <li><strong>File, Esporta i dati</strong>: si apre la finestra di Windows per salvare, con il nome già proposto ("Tube Player - dati" e la data). Tutto finisce in un solo file, da copiare su una chiavetta o mandarti per mail. Alla fine senti "Dati esportati".</li>
 <li><strong>File, Importa i dati</strong> (sull'altro computer): scegli il file esportato. Tube Player controlla che sia davvero un suo file e lo confronta con i dati di questo computer; poi si apre la finestra <strong>Importa i dati</strong>, dove scegli che cosa prendere.</li>
@@ -473,12 +476,12 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <h3 id="importa">La finestra Importa i dati</h3>
 <p>Il primo campo dice quando è stato esportato il file e quali parti sono già uguali a quelle di qui. Poi, una per ogni parte diversa, c'è una casella a elenco che si cambia con le frecce; il suo nome dice quante cose sono diverse, per esempio "Canali seguiti (nuovi nel file: 3, solo qui: 2)". Le parti uguali non si chiedono.</p>
 <ul>
-<li><strong>Canali seguiti</strong>, <strong>Raccolte</strong> e <strong>Cronologia</strong>: "Aggiungi quello che manca" (di partenza) tiene tutto quello che hai qui e aggiunge quello che c'è solo nel file; "Rendi uguale al file" fa diventare quella parte come nel file, togliendo anche quello che c'è solo qui; "Lascia com'è" non la tocca.</li>
+<li><strong>Canali seguiti</strong>, <strong>Raccolte</strong>, <strong>Cronologia</strong> e <strong>Radio preferite</strong>: "Aggiungi quello che manca" (di partenza) tiene tutto quello che hai qui e aggiunge quello che c'è solo nel file; "Rendi uguale al file" fa diventare quella parte come nel file, togliendo anche quello che c'è solo qui; "Lascia com'è" non la tocca.</li>
 <li>Le raccolte si riconoscono dal nome: in una raccolta che c'è su tutti e due i computer si aggiungono gli elementi che mancano; una raccolta che qui non c'è arriva intera.</li>
 <li>Nella cronologia, se un video c'è su tutti e due i computer, "Aggiungi" tiene la visione più recente con il suo punto: riprendi da dove eri arrivato sull'altro computer. Restano al massimo 500 video, i più recenti.</li>
 <li><strong>Impostazioni</strong>: "Tieni quelle di questo computer" (di partenza) o "Usa quelle del file". Di partenza si tengono perché alcune scelte dipendono dal computer (i dispositivi audio, le cartelle).</li>
 </ul>
-<p><strong>Il controllo completo: i Dettagli.</strong> Dopo le caselle, per ogni parte diversa c'è un pulsante: <strong>Dettagli dei canali...</strong>, <strong>Dettagli delle raccolte...</strong>, <strong>Dettagli della cronologia...</strong>. Apre l'elenco delle differenze di quella parte, una per riga, ognuna con la sua casella: spuntata vuol dire che si fa. Ogni riga dice prima che cosa succede, per esempio "Aggiungi: Barbascura X", "Togli: Elisa True Crime (solo qui)", "Musica, aggiungi: titolo del video", "Punto del file: titolo del video (qui 3:20, nel file 12:40)". Con la <kbd>barra spaziatrice</kbd> spunti o togli la spunta; i pulsanti <strong>Spunta tutte</strong> e <strong>Togli tutte le spunte</strong> servono con gli elenchi lunghi. All'apertura le righe sono spuntate come dice la casella della parte (con "Aggiungi quello che manca" sono spuntate le aggiunte, non le cose da togliere). Con <strong>OK</strong> la casella della parte diventa "Scelta a mano" e dice quante cose farai; scegliendo poi un'altra voce della casella, le scelte a mano non valgono più. Chi non apre i Dettagli non vede mai l'elenco.</p>
+<p><strong>Il controllo completo: i Dettagli.</strong> Dopo le caselle, per ogni parte diversa c'è un pulsante: <strong>Dettagli dei canali...</strong>, <strong>Dettagli delle raccolte...</strong>, <strong>Dettagli della cronologia...</strong>, <strong>Dettagli delle radio...</strong>. Apre l'elenco delle differenze di quella parte, una per riga, ognuna con la sua casella: spuntata vuol dire che si fa. Ogni riga dice prima che cosa succede, per esempio "Aggiungi: Barbascura X", "Togli: Elisa True Crime (solo qui)", "Musica, aggiungi: titolo del video", "Punto del file: titolo del video (qui 3:20, nel file 12:40)". Con la <kbd>barra spaziatrice</kbd> spunti o togli la spunta; i pulsanti <strong>Spunta tutte</strong> e <strong>Togli tutte le spunte</strong> servono con gli elenchi lunghi. All'apertura le righe sono spuntate come dice la casella della parte (con "Aggiungi quello che manca" sono spuntate le aggiunte, non le cose da togliere). Con <strong>OK</strong> la casella della parte diventa "Scelta a mano" e dice quante cose farai; scegliendo poi un'altra voce della casella, le scelte a mano non valgono più. Chi non apre i Dettagli non vede mai l'elenco.</p>
 <p><strong>Importa</strong> (anche con <kbd>Invio</kbd>) fa le scelte e Tube Player si riavvia da solo; <strong>Annulla</strong> non cambia niente. Se tutto è già uguale, Tube Player lo dice e non apre la finestra. Per sicurezza i dati di prima non si perdono: finiscono nella cartella Dati, in una sottocartella "Prima dell'importazione" con la data e l'ora. Se hai sbagliato, puoi riprenderli da lì.</p>
 <p><strong>Due computer sempre uguali.</strong> Dopo un'importazione con "Aggiungi", Tube Player chiede se vuoi esportare subito i dati uniti: porti quel file sull'altro computer, lo importi, e i due computer hanno le stesse cose. Attenzione: con "Aggiungi" quello che hai tolto su un computer (un canale che non segui più, un elemento di una raccolta) non sparisce dall'altro, e anzi torna alla prossima unione, perché il file non sa che l'hai tolto. Per togliere davvero una cosa da tutti e due usa "Rendi uguale al file".</p>
 <p>Con dei download in corso non si può importare (il programma si deve riavviare): aspetta che finiscano. Alcune scelte dipendono dal computer: se sull'altro PC non c'è il dispositivo audio scelto per i video o per i suoni, si usa quello predefinito di Windows; se non c'è la cartella dei download scelta, si torna a "Scaricati".</p>
@@ -491,6 +494,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>Lingua</strong>: come Windows, italiano, inglese o spagnolo.</li>
 <li><strong>Lingua dei contenuti di YouTube</strong>: in che lingua chiedere a YouTube titoli e descrizioni dei video, e i risultati delle ricerche. Di partenza è "Come il programma"; si può scegliere anche italiano, inglese, spagnolo, francese, tedesco o portoghese. Molti canali hanno i titoli tradotti in altre lingue: con questa scelta li ricevi nella lingua che vuoi (anche nei nomi dei file scaricati). Cambia anche l'ordine dei risultati, che diventa quello che YouTube dà a chi parla quella lingua. Vale alla chiusura delle Impostazioni.</li>
 <li><strong>Aspetto</strong>: <strong>Moderno, con i colori di Tube Player</strong> (la scelta di partenza: il blu notte e il bianco del logo, i pulsanti petrolio e il corallo del tasto play per la riga scelta, le barre, le caselle spuntate e il pulsante Pausa del lettore) oppure <strong>Classico di Windows</strong>. Vale subito su tutte le finestre aperte. Cambia solo come si vede: per lo screen reader i controlli restano gli stessi, con gli stessi nomi e lo stesso ordine del Tab. Con il contrasto elevato di Windows l'aspetto resta sempre quello classico.</li>
+<li><strong>All'avvio apri</strong>: YouTube (di partenza), Radio o L'ultima usata (vedi <a href="#radio-impostazioni">le impostazioni delle radio</a>).</li>
 <li><strong>Icona sul desktop</strong>: spuntandola compare subito l'icona di Tube Player sul desktop; togliendo la spunta l'icona va via.</li>
 <li><strong>Controlla gli aggiornamenti del programma all'avvio</strong>: vedi <a href="#aiuto">il menu Aiuto e gli aggiornamenti</a>.</li>
 <li><strong>All'avvio avvisa dei video nuovi dei canali seguiti</strong>: vedi <a href="#seguiti">i canali seguiti</a>.</li>
@@ -503,7 +507,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <li><strong>Qualità massima delle immagini</strong>: la migliore disponibile, oppure un massimo da 2160p a 240p. Vale dal prossimo video; una qualità più bassa consuma meno internet.</li>
 <li><strong>Audio dei video doppiati</strong>: alcuni video hanno, oltre all'audio originale, tracce doppiate in altre lingue (doppiaggi fatti da persone o automatici di YouTube). Di partenza Tube Player sceglie quella nella lingua dei contenuti, se il video ce l'ha; altrimenti l'audio originale. Si può scegliere invece "Sempre la lingua originale", oppure una lingua precisa dall'elenco (italiano, inglese, spagnolo, francese, tedesco, portoghese, polacco, russo, turco, arabo, giapponese, coreano, cinese e altre). Vale anche per i download, dal prossimo video. Quando un video parte doppiato lo dice la voce ("Audio doppiato: Italiano") e il riquadro In riproduzione del lettore.</li>
 <li><strong>Esc nel lettore</strong>: ferma il video e torna all'elenco, oppure chiude il lettore e il video continua.</li>
-<li><strong>Ricorda i video guardati (cronologia)</strong>: vedi <a href="#cronologia">la cronologia</a>. Di partenza è accesa.</li>
+<li><strong>Ricorda i video guardati e le radio ascoltate</strong>: vedi <a href="#cronologia">la cronologia</a> e <a href="#radio">le radio</a>. Di partenza è accesa.</li>
 <li><strong>Alla fine del video chiudi il lettore e torna all'elenco</strong>: finito un video aperto da solo (con Invio), il lettore si chiude, torni sulla riga dell'elenco e senti "Video finito". Non vale nella riproduzione continua (lì parte il video dopo) né per i link aperti con <kbd>Ctrl+L</kbd>. Di partenza è spenta.</li>
 <li><strong>Apri il video a schermo intero</strong>: il lettore si apre con le immagini su tutto lo schermo (vale quando le immagini sono accese). <kbd>F11</kbd> lo toglie e lo rimette quando vuoi. Di partenza è spenta.</li>
 <li><strong>Volume uniforme tra i video</strong>: porta tutti i video allo stesso volume, così non ce n'è uno troppo basso e il successivo che urla. Usa la misura del volume che YouTube fa di ogni video (la stessa che usa sul sito): i video forti si abbassano quanto serve, quelli deboli si alzano un poco (al massimo 3 dB, per non far gracchiare l'audio). È una correzione fissa per ogni video, non un filtro: non rallenta l'avvio né gli spostamenti e non cambia la musica (le parti piano restano piano). Vale subito; per i video già preparati prima di accenderla, dal successivo. Non vale per i link aperti con <kbd>Ctrl+L</kbd>, di cui YouTube non dà la misura. Di partenza è spenta.</li>
@@ -515,6 +519,9 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <p><strong>Risultati da chiedere ogni volta</strong>: 10, 20, 30 o 50. L'elenco poi si allunga da solo.</p>
 <p><strong>Suggerimenti di YouTube mentre scrivi la ricerca</strong>: i suggerimenti da scorrere con le frecce nella casella di ricerca (vedi <a href="#cercare">Cercare su YouTube</a>). Accesa di partenza; vale subito. Spegnendola, quello che scrivi non va a YouTube finché non premi Invio.</p>
 <p><strong>Preparazione anticipata dei video</strong>: Nessuna, Leggera, Primi cinque (la scelta di partenza) o Primi dieci (vedi <a href="#cercare">Video pronti prima</a>). Vale subito.</p>
+
+<h3>Radio</h3>
+<p><strong>Le radio si aprono su</strong> (Ricerca o Preferiti) e <strong>Annuncia la canzone quando cambia</strong>: vedi <a href="#radio-impostazioni">le impostazioni delle radio</a>.</p>
 
 <h3>Download</h3>
 <p>Ogni quanto annunciare l'avanzamento dei download e la cartella predefinita, con il pulsante <strong>Usa la cartella Scaricati di Tube Player</strong> per tornare a quella di partenza.</p>
@@ -609,6 +616,7 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <h3>Vai</h3>
 <table>
 <tr><th>Tasto</th><th>Cosa fa</th></tr>
+<tr><td><kbd>Ctrl+W</kbd></td><td>Passa alle radio, o torna a YouTube</td></tr>
 <tr><td><kbd>Ctrl+F</kbd></td><td>Vai alla casella di ricerca</td></tr>
 <tr><td><kbd>Ctrl+Maiusc+C</kbd></td><td>Vai al canale del video scelto</td></tr>
 <tr><td><kbd>Ctrl+Maiusc+R</kbd></td><td>Video correlati al video scelto (dal lettore: a quello che stai ascoltando)</td></tr>
@@ -660,6 +668,28 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 <tr><td><kbd>Ctrl+Maiusc+V</kbd></td><td>Mostra o nascondi le immagini</td></tr>
 <tr><td><kbd>F11</kbd></td><td>Schermo intero sì o no (accende le immagini se sono spente)</td></tr>
 <tr><td><kbd>Ctrl+Maiusc+L</kbd></td><td>Leggi i sottotitoli mentre il video va, sì o no</td></tr>
+</table>
+
+<h3>Radio</h3>
+<p>Tra le radio alcuni tasti hanno un significato loro:</p>
+<table>
+<tr><th>Tasto</th><th>Cosa fa</th></tr>
+<tr><td><kbd>Invio</kbd></td><td>Ascolta la radio; su un gruppo: entra</td></tr>
+<tr><td><kbd>Ctrl+Pagina giù</kbd> / <kbd>Ctrl+Pagina su</kbd></td><td>Radio successiva / precedente</td></tr>
+<tr><td><kbd>Ctrl+T</kbd></td><td>Che radio è in onda, e la canzone</td></tr>
+<tr><td><kbd>Ctrl+Maiusc+F</kbd></td><td>Cerca su YouTube la canzone in onda</td></tr>
+<tr><td><kbd>Alt+Invio</kbd></td><td>Scheda della radio</td></tr>
+<tr><td><kbd>Ctrl+L</kbd></td><td>Apri l'indirizzo di una radio</td></tr>
+<tr><td><kbd>Ctrl+C</kbd></td><td>Copia l'indirizzo della radio (nell'elenco)</td></tr>
+<tr><td><kbd>Ctrl+B</kbd></td><td>Apri il sito della radio (nell'elenco)</td></tr>
+<tr><td><kbd>Ctrl+S</kbd></td><td>Aggiungi ai preferiti</td></tr>
+<tr><td><kbd>Ctrl+K</kbd></td><td>Vai ai preferiti</td></tr>
+<tr><td><kbd>Ctrl+Maiusc+G</kbd></td><td>Metti la radio in un gruppo</td></tr>
+<tr><td><kbd>Ctrl+N</kbd></td><td>Nuovo gruppo</td></tr>
+<tr><td><kbd>F2</kbd></td><td>Rinomina la radio preferita o il gruppo (nell'elenco)</td></tr>
+<tr><td><kbd>Canc</kbd></td><td>Togli la radio dai preferiti o dalle recenti, o elimina il gruppo (nell'elenco)</td></tr>
+<tr><td><kbd>Alt+Maiusc+Freccia su</kbd> / <kbd>giù</kbd></td><td>Sposta la radio preferita o il gruppo (nell'elenco)</td></tr>
+<tr><td><kbd>Ctrl+H</kbd></td><td>Radio recenti</td></tr>
 </table>
 
 <h3>Aiuto</h3>
@@ -724,6 +754,74 @@ th, td { border: 1px solid #888; padding: 0.3em 0.6em; text-align: left; vertica
 
 <p>La risposta arriva in una finestra: la leggi riga per riga, sotto puoi fare altre domande sullo stesso video, <strong>Copia risposta</strong> la mette negli appunti, <kbd>Esc</kbd> chiude. Mentre aspetti si sente un tic leggero: per un video lungo può volerci qualche minuto.</p>
 <p>Tube Player manda a Gemini solo il link del video, le tue domande e, per Cosa si vede adesso, l'immagine di quel momento: il video lo guarda Google, da qui non si scarica niente. Funziona solo con i video pubblici. Con una chiave gratuita c'è un limite di ore di video al giorno. L'intelligenza artificiale può sbagliare: prendi le risposte come un aiuto, non come una certezza.</p>
+
+<h2 id="radio">21. Le radio</h2>
+<p>Tube Player fa ascoltare anche le radio di tutto il mondo che trasmettono su internet. Le trova nell'archivio pubblico e gratuito Radio Browser, dove sono gli utenti ad aggiungerle: qualcuna può avere il nome scritto male o non funzionare più.</p>
+<p><kbd>Ctrl+W</kbd> (menu Vai, Passa alle radio) passa da YouTube alle radio, e di nuovo <kbd>Ctrl+W</kbd> torna a YouTube. La finestra è la stessa: cambiano la ricerca, l'elenco e i menu. Quello che stai ascoltando continua, e ogni volta ritrovi tutto come l'avevi lasciato. Si può anche partire direttamente dalle radio: si sceglie nelle <a href="#radio-impostazioni">Impostazioni</a>.</p>
+
+<h3>Cercare una radio</h3>
+<p>La prima volta l'elenco ha già le radio più popolari del tuo paese. Con <kbd>Tab</kbd>, dall'alto:</p>
+<ul>
+<li><strong>Cerca una radio</strong>: scrivi il nome, o una parte, e premi <kbd>Invio</kbd>. Puoi anche lasciarla vuota e usare solo i filtri;</li>
+<li><strong>Paese</strong>: di partenza il tuo; "Tutti i paesi" per cercare ovunque;</li>
+<li><strong>Genere</strong>: scegli dall'elenco (notizie, jazz, musica classica...) oppure scrivi tu un genere e premi <kbd>Invio</kbd>;</li>
+<li><strong>Lingua</strong>: la lingua in cui trasmette;</li>
+<li><strong>Ordina per</strong>: le più popolari, le più ascoltate oggi, il nome o la qualità dell'audio;</li>
+<li><strong>l'elenco</strong> delle radio, che si allunga da solo quando arrivi vicino al fondo.</li>
+</ul>
+<p>Ogni riga dice il nome, i generi, il formato e la qualità, per esempio "Rai Radio 1, news, MP3 256 kbps"; il paese c'è quando serve. Tube Player si ricorda il paese e l'ordine scelti.</p>
+
+<h3>Ascoltare</h3>
+<ul>
+<li><kbd>Invio</kbd> fa partire la radio. Il lettore non si apre: resti nell'elenco e puoi provarne subito un'altra. Se lo vuoi, <kbd>Ctrl+R</kbd> lo mostra.</li>
+<li><kbd>Spazio</kbd> nell'elenco, o <kbd>Ctrl+P</kbd> ovunque: pausa. Quando riprendi, la radio riparte da quello che trasmette in quel momento.</li>
+<li><kbd>Esc</kbd> ferma la radio.</li>
+<li><kbd>Ctrl+Pagina giù</kbd> e <kbd>Ctrl+Pagina su</kbd>: la radio successiva e la precedente dell'elenco da cui sei partito.</li>
+<li><kbd>Alt+Freccia su</kbd> e <kbd>Alt+Freccia giù</kbd>: il volume, come per i video.</li>
+<li><kbd>Ctrl+T</kbd> dice che radio è in onda e, se la radio lo comunica, la canzone.</li>
+<li><kbd>Ctrl+Maiusc+F</kbd> (menu Riproduzione, Cerca la canzone su YouTube) torna a YouTube e cerca la canzone in onda. La radio continua.</li>
+<li>Il <a href="#timer">timer di spegnimento</a> funziona anche con le radio, con i minuti.</li>
+</ul>
+<p>I comandi che con una radio non hanno senso, come la velocità, i capitoli o andare avanti e indietro, dicono "Non disponibile con le radio".</p>
+<p><strong>Se il collegamento cade</strong> senti "Collegamento perso, mi ricollego": Tube Player riprova da solo per circa due minuti e, quando ci riesce, dice "Ricollegata" con il nome. Se una radio dell'archivio ha cambiato indirizzo, cerca da solo quello nuovo.</p>
+
+<h3>La scheda della radio</h3>
+<p><kbd>Alt+Invio</kbd> apre la scheda: paese, lingua, generi, formato, qualità, sito e indirizzo dell'audio, con i pulsanti per ascoltarla, aggiungerla ai preferiti, aprire il suo sito e copiare l'indirizzo. Dall'elenco, <kbd>Ctrl+B</kbd> apre il sito e <kbd>Ctrl+C</kbd> copia l'indirizzo.</p>
+
+<h3>Le radio preferite</h3>
+<ul>
+<li><kbd>Ctrl+S</kbd> aggiunge ai preferiti la radio scelta (dal lettore, quella che ascolti).</li>
+<li><kbd>Ctrl+K</kbd> apre le radio preferite. <kbd>Backspace</kbd> torna all'elenco di prima, <kbd>Ctrl+F</kbd> alla ricerca.</li>
+<li><kbd>F2</kbd> cambia il nome della radio; lasciandolo vuoto torna quello originale.</li>
+<li><kbd>Canc</kbd> toglie la radio dai preferiti, dopo una domanda.</li>
+<li>Con <kbd>Tab</kbd>, dopo l'elenco, la casella <strong>Ordina</strong>: Manuale, Nome o Ultima aggiunta.</li>
+<li><kbd>Alt+Maiusc+Freccia su</kbd> e <kbd>Alt+Maiusc+Freccia giù</kbd> spostano la radio nell'elenco. Si può solo con l'ordine Manuale.</li>
+</ul>
+
+<h3>I gruppi</h3>
+<p>Le radio preferite si possono dividere in gruppi, per esempio "Notizie" e "Musica". I gruppi stanno in cima ai preferiti e dicono quante radio hanno; con <kbd>Invio</kbd> ci entri, con <kbd>Backspace</kbd> esci. Una radio sta in un gruppo solo.</p>
+<ul>
+<li><kbd>Ctrl+Maiusc+G</kbd> su una radio la mette in un gruppo. Se non hai ancora gruppi, chiede il nome del primo; se ne hai, li mostra in un elenco e con <kbd>Invio</kbd> scegli. Il pulsante <strong>Nuovo gruppo</strong> ne crea uno e ci mette subito la radio. Funziona anche dai risultati della ricerca: la radio si aggiunge ai preferiti già nel gruppo.</li>
+<li>Per togliere una radio dal suo gruppo, lo stesso tasto e poi <strong>Nessun gruppo</strong>, in fondo all'elenco.</li>
+<li><kbd>Ctrl+N</kbd> crea un gruppo vuoto.</li>
+<li>Su un gruppo, <kbd>F2</kbd> lo rinomina, <kbd>Alt+Maiusc+Freccia su</kbd> e <kbd>giù</kbd> lo spostano e <kbd>Canc</kbd> lo elimina: le sue radio restano nei preferiti, senza gruppo.</li>
+</ul>
+
+<h3>Le radio recenti</h3>
+<p><kbd>Ctrl+H</kbd> (menu Vai, Radio recenti) apre le ultime radio ascoltate, al massimo 100, dalla più recente. <kbd>Canc</kbd> ne toglie una; il pulsante <strong>Cancella le radio recenti</strong> le toglie tutte, dopo una domanda. Se non le vuoi, togli la casella "Ricorda i video guardati e le radio ascoltate" in Impostazioni, Riproduzione.</p>
+
+<h3>Una radio che non è nell'archivio</h3>
+<p><kbd>Ctrl+L</kbd>, quando sei tra le radio (menu File, Apri l'indirizzo di una radio): scrivi o incolla l'indirizzo dell'audio e, se vuoi, un nome. Poi scegli <strong>Ascolta</strong> o <strong>Aggiungi ai preferiti</strong>. Se sei dentro un gruppo, la radio si aggiunge a quel gruppo. Serve l'indirizzo dell'audio, non quello del sito della radio; vanno bene anche gli indirizzi che finiscono in .m3u o .pls.</p>
+
+<h3>Importare ed esportare in M3U</h3>
+<p>M3U è il tipo di file che molti programmi usano per gli elenchi di radio. Nel menu Preferiti, <strong>Importa da un file M3U</strong> aggiunge le radio del file ai tuoi preferiti, con i loro gruppi; quelle che hai già restano come sono. <strong>Esporta in un file M3U</strong> scrive tutte le tue preferite in un file, da usare in un altro programma o da dare a qualcuno. Per portare tutto su un altro Tube Player conviene invece <a href="#dati">Esporta i dati</a>.</p>
+
+<h3 id="radio-impostazioni">Le impostazioni delle radio</h3>
+<ul>
+<li>In Generale, <strong>All'avvio apri</strong>: YouTube (di partenza), Radio, oppure L'ultima usata, cioè quella in cui eri quando hai chiuso Tube Player.</li>
+<li>In Radio, <strong>Le radio si aprono su</strong>: Ricerca (di partenza) o Preferiti. Vale la prima volta che vai alle radio dopo aver aperto Tube Player; poi, con <kbd>Ctrl+W</kbd>, ritrovi l'elenco che avevi lasciato. Se non hai ancora radio preferite, si aprono sulla ricerca.</li>
+<li>In Radio, <strong>Annuncia la canzone quando cambia</strong>: senti da solo il titolo di ogni canzone nuova, anche mentre usi un altro programma. Funziona con le radio che comunicano la canzone; alcune al suo posto mandano il nome del programma o la pubblicità. Di partenza è spenta.</li>
+</ul>
 
 </body>
 </html>
