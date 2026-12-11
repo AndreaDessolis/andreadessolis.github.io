@@ -6,23 +6,19 @@
         "it": "Navigazione web",
         "en": "Web Navigation"
       },
-      "versione": "1.6.4",
+      "versione": "1.6.5",
       "url": "https://github.com/AndreaDessolis/NVDA-Navigazione-Web/releases/latest/download/navigazioneWeb.nvda-addon",
-      "sha256": "34001f9444108e95cfb9338e5ec196e46e9d0a2cdd9af8f2cfbae612d9605b89",
+      "sha256": "868c422ed3d6fbf87fac8b27062d8bce035683d9a4ac226a555363ec9b7a8caf",
       "pagina": {
         "it": "https://andreadessolis.com/addon-nvda.html#navigazione-web",
         "en": "https://andreadessolis.com/en/addon-nvda.html#navigazione-web"
       },
       "novita": {
         "it": [
-          "Tabelle: dopo Ctrl+Alt+frecce, se la casella comincia con una parte vuota (per esempio la copertina nascosta dei libri su Bookshare), il cursore va sulla prima riga piena della casella. Così NVDA+freccia su legge quello che si è sentito e Invio apre il link.",
-          "Con la virgola (fine del contenitore, per esempio dopo una citazione) non ci si ferma più su una riga vuota: si va alla prima riga piena dopo il contenitore.",
-          "J e Maiusc+J sono molto più veloci sulle pagine lunghe con segnaposti \"Ogni volta che il testo compare\" (per esempio una parola che c'è in ogni commento di Reddit): si cerca solo la volta più vicina al cursore."
+          "Tabelle: la correzione della 1.6.4 ora funziona davvero con le versioni recenti di NVDA. Dopo Ctrl+Alt+frecce il cursore va sul primo carattere pieno della casella, anche quando prima del testo ci sono solo spazi (per esempio la copertina nascosta dei libri su Bookshare): così Invio apre subito il link del titolo."
         ],
         "en": [
-          "Tables: after Control+Alt+arrows, if the cell starts with an empty part (for example the hidden book cover on Bookshare), the cursor goes to the first line of the cell that is not blank. So NVDA+Up arrow reads what you heard and Enter opens the link.",
-          "With comma (move past the end of a container, for example after a block quote) you no longer stop on a blank line: you go to the first line after the container that contains something.",
-          "J and Shift+J are much faster on long pages with \"Every time the text appears\" placemarkers (for example a word that is in every Reddit comment): only the occurrence nearest to the cursor is searched."
+          "Tables: the 1.6.4 fix now really works with recent NVDA versions. After Control+Alt+arrows the cursor goes to the first character of the cell that is not blank, also when only spaces come before the text (for example the hidden book cover on Bookshare): so Enter opens the title link straight away."
         ]
       }
     },
