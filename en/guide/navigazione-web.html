@@ -83,7 +83,8 @@
 <ul>
 <li>A line with a graphic, a field, a button, a separator or another element that NVDA announces is not blank: it is always read.</li>
 <li>Every line on which NVDA would only say "blank" is skipped, including lines made of hidden elements with no text (for example at the top of GitHub pages).</li>
-<li>In tables, an empty cell is a blank line and the arrows skip it. NVDA's table commands (Control+Alt+arrows) also stop on empty cells.</li>
+<li>In tables, an empty cell is a blank line and the arrows skip it. NVDA's table commands (Control+Alt+arrows) also stop on empty cells; inside a cell, though, the cursor goes to the first line that is not blank, so NVDA+Up arrow and Enter act on what you heard (for example a book title on Bookshare, after the hidden cover).</li>
+<li>With comma (move past the end of a container, for example after a block quote) you do not stop on a blank line: you go to the first line after the container that contains something.</li>
 <li>At the top and bottom of the page, if only blank lines follow, you stay where you are, as in NVDA.</li>
 <li>Say all, text selection and other documents (Word, Outlook...) stay as in NVDA. If NVDA's paragraph style is "multi-line break", Control+Up and Down arrow follow that setting.</li>
 </ul>

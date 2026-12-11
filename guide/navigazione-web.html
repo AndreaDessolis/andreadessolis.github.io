@@ -82,7 +82,8 @@
 <ul>
 <li>Una riga con un'immagine, un campo, un pulsante, un separatore o un altro elemento che NVDA annuncia non è vuota: si legge sempre.</li>
 <li>Si salta ogni riga su cui NVDA direbbe solo "vuoto", anche quelle fatte di elementi nascosti e senza testo (per esempio in cima alle pagine di GitHub).</li>
-<li>Nelle tabelle, una casella vuota è una riga vuota e le frecce la saltano. I comandi delle tabelle di NVDA (Ctrl+Alt+frecce) si fermano anche sulle caselle vuote.</li>
+<li>Nelle tabelle, una casella vuota è una riga vuota e le frecce la saltano. I comandi delle tabelle di NVDA (Ctrl+Alt+frecce) si fermano anche sulle caselle vuote; dentro una casella, però, il cursore va sulla prima riga piena, così NVDA+freccia su e Invio agiscono su quello che si è sentito (per esempio il titolo di un libro su Bookshare, dopo la copertina nascosta).</li>
+<li>Con la virgola (fine del contenitore, per esempio dopo una citazione) non ci si ferma su una riga vuota: si va alla prima riga piena dopo il contenitore.</li>
 <li>In cima e in fondo alla pagina, se dopo ci sono solo righe vuote, si resta dove si è, come in NVDA.</li>
 <li>La lettura continua, la selezione del testo e le altre pagine (Word, Outlook...) restano come in NVDA. Se nelle Impostazioni di NVDA i paragrafi sono "a righe vuote multiple", Ctrl+freccia su e giù seguono quell'impostazione.</li>
 </ul>
