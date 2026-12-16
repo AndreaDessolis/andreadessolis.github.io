@@ -6,19 +6,21 @@
         "it": "Navigazione web",
         "en": "Web Navigation"
       },
-      "versione": "1.6.5",
+      "versione": "1.6.6",
       "url": "https://github.com/AndreaDessolis/NVDA-Navigazione-Web/releases/latest/download/navigazioneWeb.nvda-addon",
-      "sha256": "868c422ed3d6fbf87fac8b27062d8bce035683d9a4ac226a555363ec9b7a8caf",
+      "sha256": "b3c02a192e0fa352dd0beacc59ccf448d073fe56aba55dbb92cab284c54613be",
       "pagina": {
         "it": "https://andreadessolis.com/addon-nvda.html#navigazione-web",
         "en": "https://andreadessolis.com/en/addon-nvda.html#navigazione-web"
       },
       "novita": {
         "it": [
-          "Tabelle: la correzione della 1.6.4 ora funziona davvero con le versioni recenti di NVDA. Dopo Ctrl+Alt+frecce il cursore va sul primo carattere pieno della casella, anche quando prima del testo ci sono solo spazi (per esempio la copertina nascosta dei libri su Bookshare): così Invio apre subito il link del titolo."
+          "Segnaposti con \"Poi spostati di paragrafi\": J porta sul primo testo del paragrafo, non più su una riga vuota quando il paragrafo comincia con uno spazio (per esempio il titolo del primo libro nella tabella di Bookshare).",
+          "J e Maiusc+J dicono subito \"Nessun segnaposto successivo\" e \"Nessun segnaposto precedente\" anche sulle pagine lunghe con segnaposti \"Ogni volta che il testo compare\": prima c'era un ritardo."
         ],
         "en": [
-          "Tables: the 1.6.4 fix now really works with recent NVDA versions. After Control+Alt+arrows the cursor goes to the first character of the cell that is not blank, also when only spaces come before the text (for example the hidden book cover on Bookshare): so Enter opens the title link straight away."
+          "Placemarkers with paragraph movement: J goes to the first text of the paragraph, no longer to a blank line when the paragraph starts with a space (for example the title of the first book in the Bookshare table).",
+          "J and Shift+J say \"No next placemarker\" and \"No previous placemarker\" straight away, also on long pages with \"Every time the text appears\" placemarkers: before, there was a delay."
         ]
       }
     },
