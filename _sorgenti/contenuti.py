@@ -471,6 +471,7 @@ PROGRAMMI = [
         'repository': 'HDX-Video-Edit',
         'setup': 'HDX-Video-Edit-Setup.exe',
         'guida': r'D:\Software Portable\Sviluppo Software\HDX Video Edit\documenti\Guida.html',
+        'guida_en': r'D:\Software Portable\Sviluppo Software\HDX Video Edit\documenti\Guide.html',
         'novita': ('hdx-json', r'D:\Software Portable\Sviluppo Software\HDX Video Edit\rilascio\changelog.json'),
         'frase': {
             'it': 'Montare i video con lo screen reader: tagliare, unire, aggiungere musica, transizioni, effetti e scritte, ed esportare il video finito, tutto con la tastiera.',
