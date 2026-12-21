@@ -292,6 +292,7 @@ PROGRAMMI = [
         # La guida come la distribuisce il programma (con ASIO dalla 1.1.4:
         # l'accordo di Steinberg e' controfirmato dal 7 nov 2026).
         'guida': r'D:\Software Portable\Sviluppo Software\HDX Recorder\Programma\Documenti\Guida.html',
+        'guida_en': r'D:\Software Portable\Sviluppo Software\HDX Recorder\Programma\Documenti\Guide.html',
         # Usa il kit ASIO di Steinberg: il logo "ASIO Compatible" e la nota sul
         # marchio vanno in ogni pagina che parla del programma (regole d'uso).
         'asio': True,
